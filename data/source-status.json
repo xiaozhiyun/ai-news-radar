@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-28T20:58:00.588539Z",
+  "generated_at": "2026-11-29T02:05:21.897359Z",
   "sites": [
     {
       "site_id": "official_ai",
       "site_name": "Official AI Updates",
       "ok": true,
-      "item_count": 262,
-      "duration_ms": 3176,
+      "item_count": 257,
+      "duration_ms": 4087,
       "error": null
     },
     {
@@ -14,23 +14,23 @@
       "site_name": "Curated Media",
       "ok": true,
       "item_count": 32,
-      "duration_ms": 11977,
+      "duration_ms": 12099,
       "error": null
     },
     {
       "site_id": "aibreakfast",
       "site_name": "AI Breakfast",
-      "ok": true,
-      "item_count": 9,
-      "duration_ms": 305,
-      "error": null
+      "ok": false,
+      "item_count": 0,
+      "duration_ms": 146,
+      "error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://aibreakfast.beehiiv.com/"
     },
     {
       "site_id": "followbuilders",
       "site_name": "Follow Builders",
       "ok": true,
       "item_count": 23,
-      "duration_ms": 167,
+      "duration_ms": 259,
       "error": null
     },
     {
@@ -38,7 +38,7 @@
       "site_name": "TechURLs",
       "ok": true,
       "item_count": 405,
-      "duration_ms": 411,
+      "duration_ms": 296,
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "site_name": "Buzzing",
       "ok": true,
       "item_count": 744,
-      "duration_ms": 284,
+      "duration_ms": 405,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "site_name": "Info Flow",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 180822,
+      "duration_ms": 180863,
       "error": "HTTPSConnectionPool(host='iris.findtruman.io', port=443): Max retries exceeded with url: /web/info_flow (Caused by ResponseError('too many 502 error responses'))"
     },
     {
@@ -62,23 +62,23 @@
       "site_name": "BestBlogs",
       "ok": true,
       "item_count": 1,
-      "duration_ms": 509,
+      "duration_ms": 523,
       "error": null
     },
     {
       "site_id": "tophub",
       "site_name": "TopHub",
       "ok": true,
-      "item_count": 3023,
-      "duration_ms": 1497,
+      "item_count": 3027,
+      "duration_ms": 1733,
       "error": null
     },
     {
       "site_id": "zeli",
       "site_name": "Zeli",
       "ok": true,
-      "item_count": 58,
-      "duration_ms": 2202,
+      "item_count": 60,
+      "duration_ms": 429,
       "error": null
     },
     {
@@ -86,7 +86,7 @@
       "site_name": "Hacker News",
       "ok": true,
       "item_count": 1,
-      "duration_ms": 22646,
+      "duration_ms": 5552,
       "error": null
     },
     {
@@ -94,7 +94,7 @@
       "site_name": "AI HubToday",
       "ok": true,
       "item_count": 41,
-      "duration_ms": 404,
+      "duration_ms": 590,
       "error": null
     },
     {
@@ -102,7 +102,7 @@
       "site_name": "AIbase",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 2117,
+      "duration_ms": 1685,
       "error": null
     },
     {
@@ -110,37 +110,37 @@
       "site_name": "AI HOT",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 2319,
+      "duration_ms": 2868,
       "error": "404 Client Error: Not Found for url: https://aihot.news/api/public/items?mode=selected&take=100"
     },
     {
       "site_id": "newsnow",
       "site_name": "NewsNow",
-      "ok": false,
-      "item_count": 0,
-      "duration_ms": 12219,
-      "error": "HTTPSConnectionPool(host='newsnow.busiyi.world', port=443): Max retries exceeded with url: /api/s?id=36kr (Caused by ResponseError('too many 500 error responses'))"
+      "ok": true,
+      "item_count": 126,
+      "duration_ms": 1159,
+      "error": null
     },
     {
       "site_id": "waytoagi",
       "site_name": "WaytoAGI",
       "ok": true,
       "item_count": 7,
-      "duration_ms": 7095,
+      "duration_ms": 6735,
       "error": null
     }
   ],
   "successful_sites": 13,
   "failed_sites": [
+    "aibreakfast",
     "iris",
-    "aihot",
-    "newsnow"
+    "aihot"
   ],
   "zero_item_sites": [],
   "empty_advanced_sources": [],
-  "fetched_raw_items": 4626,
-  "items_before_topic_filter": 3070,
-  "items_in_24h": 219,
+  "fetched_raw_items": 4744,
+  "items_before_topic_filter": 2720,
+  "items_in_24h": 212,
   "rss_opml": {
     "enabled": false,
     "path": null,
@@ -175,7 +175,7 @@
     "effective_result_cap": 20,
     "estimated_max_cost_usd_per_run": 0.1,
     "run_utc_hour": 0,
-    "generated_date_utc": "2026-11-28",
+    "generated_date_utc": "2026-11-29",
     "disabled_reason": "no_bearer_token"
   },
   "socialdata": {
@@ -200,7 +200,7 @@
     "run_utc_minute_max": 10,
     "last_run_at": null,
     "last_success_at": null,
-    "generated_date_utc": "2026-11-28",
+    "generated_date_utc": "2026-11-29",
     "disabled_reason": "no_api_key"
   },
   "tikhub": {
@@ -225,7 +225,7 @@
     "run_utc_minute_max": 10,
     "last_run_at": null,
     "last_success_at": null,
-    "generated_date_utc": "2026-11-28",
+    "generated_date_utc": "2026-11-29",
     "disabled_reason": "no_api_key"
   }
 }
