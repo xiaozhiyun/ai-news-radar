@@ -1,17 +1,62 @@
 {
-  "generated_at": "2026-12-06T13:30:54.852736Z",
+  "generated_at": "2026-12-06T21:30:10.582211Z",
   "window_hours": 24,
-  "total_items": 20,
+  "total_items": 18,
   "items": [
     {
       "story_id": "story_2df82173bb28",
-      "title": "为什么 Agent 的规则文件总是 .md，写好的提示词又有时像没被读到？这篇从 Markdown 的纯文本特点讲起，用目录树和“当前位置”的比喻，串起全局配置、项目规则、绝对路径、相对路径与隐藏文件，让这些概念有了具体用处。适合刚接触 Claude Code、Codex 和 Skill 的朋友。",
+      "title": "AI 帮你操作电脑，尴尬的是它一动手就跟你抢鼠标、抢焦点。这篇文章拆解了 Codex 的 Computer-Use Harness，看看Codex 对电脑控制权的影响怎么才能降到最低。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
       "primary_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-      "source": "社区更新 · 2026-12-05",
+      "source": "社区更新 · 2026-12-06",
       "source_name": "WaytoAGI",
       "sources": [
         {
+          "id": "115662c46d6f8d49677fe2b2a9a5b7e9ab47d31c",
+          "title": "AI 帮你操作电脑，尴尬的是它一动手就跟你抢鼠标、抢焦点。这篇文章拆解了 Codex 的 Computer-Use Harness，看看Codex 对电脑控制权的影响怎么才能降到最低。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-06",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-06T21:30:10.582211Z"
+        },
+        {
+          "id": "c6a9682ef774e76d8f474d19870af73b6f2407a0",
+          "title": "一提到“沙箱（Sandbox）”，大多数人的第一反应是：“不就是弄个独立环境，跑完可以一键还原/删掉重来吗？”这种理解只对了一小半。作者最近在读 DeepSeek Harness 的沙箱源码，顺着它的工程思路，从零学了一遍怎么设计并写出一个 Agent Sandbox。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-06",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-06T21:30:10.582211Z"
+        },
+        {
+          "id": "8aac44e23c4d20c9e47b6d9eddb2484d302205ef",
+          "title": "从 11月18日起，Gemini 4 Neon 已经能在 Google Antigravity 里独立拉起一整支战队：Neon 负责做规划，成本更低的 Hydrogen 工人负责跑腿干活，独立核验员会在你看到成品前先帮你把关验货。看看效果如何！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-06",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-06T21:30:10.582211Z"
+        },
+        {
+          "id": "ba631120ba501650040a1c15001c38671acdff6d",
+          "title": "本文不是什么新技术，但现在无论是原厂订阅还是中转站或第三方模型推理供应商都容易掺水或遇到源头的降智情况，所以识别模型的具体版本是需求很大的。而本文就是谈下我在这方面的一些实践经验，希望对大家有用。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-06",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-06T21:30:10.582211Z"
+        },
+        {
+          "id": "8db8c9b6e1657fad14c97218c34cb7cfc3d6c53f",
+          "title": "模型追不上海外，该先攒卡堆算力、等更强的开源模型，还是先把公司改成做模型的样子？闫俊杰这次讲了 M3 为什么失败、M4 怎么做回来。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-06",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-06T21:30:10.582211Z"
+        },
+        {
           "id": "f9df313a43b6dd20ec140d4cb9306ea0afe6a7ce",
           "title": "为什么 Agent 的规则文件总是 .md，写好的提示词又有时像没被读到？这篇从 Markdown 的纯文本特点讲起，用目录树和“当前位置”的比喻，串起全局配置、项目规则、绝对路径、相对路径与隐藏文件，让这些概念有了具体用处。适合刚接触 Claude Code、Codex 和 Skill 的朋友。",
           "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
@@ -39,12 +84,58 @@
           "published_at": "2026-12-06T13:30:54.852736Z"
         }
       ],
-      "source_count": 3,
+      "source_count": 8,
       "source_names": [
-        "社区更新 · 2026-12-05"
+        "社区更新 · 2026-12-05",
+        "社区更新 · 2026-12-06"
       ],
       "items": [
         {
+          "id": "115662c46d6f8d49677fe2b2a9a5b7e9ab47d31c",
+          "title": "AI 帮你操作电脑，尴尬的是它一动手就跟你抢鼠标、抢焦点。这篇文章拆解了 Codex 的 Computer-Use Harness，看看Codex 对电脑控制权的影响怎么才能降到最低。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-06",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-06T21:30:10.582211Z"
+        },
+        {
+          "id": "c6a9682ef774e76d8f474d19870af73b6f2407a0",
+          "title": "一提到“沙箱（Sandbox）”，大多数人的第一反应是：“不就是弄个独立环境，跑完可以一键还原/删掉重来吗？”这种理解只对了一小半。作者最近在读 DeepSeek Harness 的沙箱源码，顺着它的工程思路，从零学了一遍怎么设计并写出一个 Agent Sandbox。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-06",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-06T21:30:10.582211Z"
+        },
+        {
+          "id": "8aac44e23c4d20c9e47b6d9eddb2484d302205ef",
+          "title": "从 11月18日起，Gemini 4 Neon 已经能在 Google Antigravity 里独立拉起一整支战队：Neon 负责做规划，成本更低的 Hydrogen 工人负责跑腿干活，独立核验员会在你看到成品前先帮你把关验货。看看效果如何！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-06",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-06T21:30:10.582211Z"
+        },
+        {
+          "id": "ba631120ba501650040a1c15001c38671acdff6d",
+          "title": "本文不是什么新技术，但现在无论是原厂订阅还是中转站或第三方模型推理供应商都容易掺水或遇到源头的降智情况，所以识别模型的具体版本是需求很大的。而本文就是谈下我在这方面的一些实践经验，希望对大家有用。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-06",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-06T21:30:10.582211Z"
+        },
+        {
+          "id": "8db8c9b6e1657fad14c97218c34cb7cfc3d6c53f",
+          "title": "模型追不上海外，该先攒卡堆算力、等更强的开源模型，还是先把公司改成做模型的样子？闫俊杰这次讲了 M3 为什么失败、M4 怎么做回来。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-06",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-06T21:30:10.582211Z"
+        },
+        {
           "id": "f9df313a43b6dd20ec140d4cb9306ea0afe6a7ce",
           "title": "为什么 Agent 的规则文件总是 .md，写好的提示词又有时像没被读到？这篇从 Markdown 的纯文本特点讲起，用目录树和“当前位置”的比喻，串起全局配置、项目规则、绝对路径、相对路径与隐藏文件，让这些概念有了具体用处。适合刚接触 Claude Code、Codex 和 Skill 的朋友。",
           "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
@@ -72,227 +163,600 @@
           "published_at": "2026-12-06T13:30:54.852736Z"
         }
       ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.6192,
-      "importance": 0.6192,
-      "importance_score": 0.6192,
+      "item_count": 8,
+      "duplicate_count": 8,
+      "score": 0.6692,
+      "importance": 0.6692,
+      "importance_score": 0.6692,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
         "recency": 1.0,
-        "story_heat": 0.5
+        "story_heat": 1.0
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
       "earliest_at": "2026-12-06T13:30:54.852736Z",
-      "latest_at": "2026-12-06T13:30:54.852736Z",
+      "latest_at": "2026-12-06T21:30:10.582211Z",
       "primary_item": {
-        "id": "f9df313a43b6dd20ec140d4cb9306ea0afe6a7ce",
-        "title": "为什么 Agent 的规则文件总是 .md，写好的提示词又有时像没被读到？这篇从 Markdown 的纯文本特点讲起，用目录树和“当前位置”的比喻，串起全局配置、项目规则、绝对路径、相对路径与隐藏文件，让这些概念有了具体用处。适合刚接触 Claude Code、Codex 和 Skill 的朋友。",
+        "id": "115662c46d6f8d49677fe2b2a9a5b7e9ab47d31c",
+        "title": "AI 帮你操作电脑，尴尬的是它一动手就跟你抢鼠标、抢焦点。这篇文章拆解了 Codex 的 Computer-Use Harness，看看Codex 对电脑控制权的影响怎么才能降到最低。",
         "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-        "source": "社区更新 · 2026-12-05",
+        "source": "社区更新 · 2026-12-06",
         "source_name": "WaytoAGI"
       }
     },
     {
-      "story_id": "story_aa094c677227",
-      "title": "OpenAI 和 Anthropic 发现互联网密码学存在“弱点” - The Verge / OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "source": "The Verge",
-      "source_name": "Curated Media",
+      "story_id": "story_87d1cf356f2b",
+      "title": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "primary_url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "source": "twitter.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "ccdb8a847e22efd51f5b7c757a3b8f7202f5e650",
-          "title": "OpenAI 和 Anthropic 发现互联网密码学存在“弱点” - The Verge / OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-          "source": "The Verge",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-05T19:49:32Z"
-        },
-        {
-          "id": "5ea2f7ff97c36752e7c11eb4e8bc6ffa73a1636c",
-          "title": "OpenAI 和 Anthropic 发现互联网密码学存在“弱点” - The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-          "source": "www.theverge.com",
+          "id": "c1fede48df2f8542eaaf6cd3e58d83f6edc7853e",
+          "title": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的",
+          "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+          "source": "twitter.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-06T08:45:40.320000Z"
+          "published_at": "2026-12-06T16:45:34.675000Z"
+        },
+        {
+          "id": "8953f7d96d548d4bb1989bb4bb7a1cb30d93ac2c",
+          "title": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的 / OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+          "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-06T14:46:23Z"
+        },
+        {
+          "id": "92df82ea2fc044e064c6dd1f3b1ebf66e1595c42",
+          "title": "OpenAI 首席财务官透露“30 亿美元的广告运行率”有一天被年化 / OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+          "url": "https://news.ycombinator.com/item?id=50784182",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T14:46:23Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "twitter.com"
+      ],
+      "items": [
+        {
+          "id": "c1fede48df2f8542eaaf6cd3e58d83f6edc7853e",
+          "title": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的",
+          "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+          "source": "twitter.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T16:45:34.675000Z"
+        },
+        {
+          "id": "8953f7d96d548d4bb1989bb4bb7a1cb30d93ac2c",
+          "title": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的 / OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+          "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-06T14:46:23Z"
+        },
+        {
+          "id": "92df82ea2fc044e064c6dd1f3b1ebf66e1595c42",
+          "title": "OpenAI 首席财务官透露“30 亿美元的广告运行率”有一天被年化 / OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+          "url": "https://news.ycombinator.com/item?id=50784182",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T14:46:23Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5589,
+      "importance": 0.5589,
+      "importance_score": 0.5589,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9338,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-06T14:46:23Z",
+      "latest_at": "2026-12-06T16:45:34.675000Z",
+      "primary_item": {
+        "id": "c1fede48df2f8542eaaf6cd3e58d83f6edc7853e",
+        "title": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的",
+        "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+        "source": "twitter.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_51c7177b307c",
+      "title": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "primary_url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "source": "hy.tencent.ai",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "57d08b6804a7b83631c4906a317c7c35786e6565",
+          "title": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题",
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+          "source": "hy.tencent.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T16:45:34.679000Z"
+        },
+        {
+          "id": "c71219a5448a45bb3497ed13440a95ad49f5d246",
+          "title": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题 / Making open-source models reliable research assistants for mathematicians",
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-06T16:04:41Z"
+        },
+        {
+          "id": "fa365caa938229bdf73591a0669b2431addbc253",
+          "title": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题 / Tencent solves 65 unsolved math problems with open-weight models and traces",
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-06T16:04:41Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "Hacker News · 24h最热",
+        "hy.tencent.ai"
+      ],
+      "items": [
+        {
+          "id": "57d08b6804a7b83631c4906a317c7c35786e6565",
+          "title": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题",
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+          "source": "hy.tencent.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T16:45:34.679000Z"
+        },
+        {
+          "id": "c71219a5448a45bb3497ed13440a95ad49f5d246",
+          "title": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题 / Making open-source models reliable research assistants for mathematicians",
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-06T16:04:41Z"
+        },
+        {
+          "id": "fa365caa938229bdf73591a0669b2431addbc253",
+          "title": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题 / Tencent solves 65 unsolved math problems with open-weight models and traces",
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-06T16:04:41Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5589,
+      "importance": 0.5589,
+      "importance_score": 0.5589,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9338,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-06T16:04:41Z",
+      "latest_at": "2026-12-06T16:45:34.679000Z",
+      "primary_item": {
+        "id": "57d08b6804a7b83631c4906a317c7c35786e6565",
+        "title": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题",
+        "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+        "source": "hy.tencent.ai",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_58b91e16b675",
+      "title": "Plato 的 Key-a 旋转和全局尺度让 LLM 能够使用他人的表征",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "primary_url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "source": "hazyresearch.stanford.edu",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "58d7315280b2edfaea000d0ad145cf137f222e3d",
+          "title": "Plato 的 Key-a 旋转和全局尺度让 LLM 能够使用他人的表征",
+          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+          "source": "hazyresearch.stanford.edu",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T16:29:44.072000Z"
+        },
+        {
+          "id": "c359bdd116c15ef6ec8c4082f71cd3a16b785c35",
+          "title": "Plato 的 Key-a 旋转和全局尺度让 LLM 能够使用他人的表征 / Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-06T02:30:00Z"
+        },
+        {
+          "id": "3bc8f211a7b7a676a082c573181dc451252876d4",
+          "title": "柏拉图的关键——旋转和全局尺度让法学硕士可以使用其他人的表示 / Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "url": "https://news.ycombinator.com/item?id=50780294",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T02:30:00Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "hazyresearch.stanford.edu"
+      ],
+      "items": [
+        {
+          "id": "58d7315280b2edfaea000d0ad145cf137f222e3d",
+          "title": "Plato 的 Key-a 旋转和全局尺度让 LLM 能够使用他人的表征",
+          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+          "source": "hazyresearch.stanford.edu",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T16:29:44.072000Z"
+        },
+        {
+          "id": "c359bdd116c15ef6ec8c4082f71cd3a16b785c35",
+          "title": "Plato 的 Key-a 旋转和全局尺度让 LLM 能够使用他人的表征 / Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-06T02:30:00Z"
+        },
+        {
+          "id": "3bc8f211a7b7a676a082c573181dc451252876d4",
+          "title": "柏拉图的关键——旋转和全局尺度让法学硕士可以使用其他人的表示 / Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "url": "https://news.ycombinator.com/item?id=50780294",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T02:30:00Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5582,
+      "importance": 0.5582,
+      "importance_score": 0.5582,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9302,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-06T02:30:00Z",
+      "latest_at": "2026-12-06T16:29:44.072000Z",
+      "primary_item": {
+        "id": "58d7315280b2edfaea000d0ad145cf137f222e3d",
+        "title": "Plato 的 Key-a 旋转和全局尺度让 LLM 能够使用他人的表征",
+        "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+        "source": "hazyresearch.stanford.edu",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_ee15c5b8f713",
+      "title": "LLM 用户界面反模式及如何避免",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "primary_url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source": "gist.github.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "eb5e42aab0700a98939acce6da66bae5ea81aeb9",
+          "title": "LLM 用户界面反模式及如何避免",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "source": "gist.github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T15:09:44.298000Z"
+        },
+        {
+          "id": "866eb8f861134af6575e7ff3acc2b8c5b1173cdf",
+          "title": "LLM 用户界面反模式及如何避免 / LLM UI Smells and How to Avoid Them",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-06T13:36:11Z"
+        },
+        {
+          "id": "53789c3d428a490e1e3eaacd10b104c71dd9158f",
+          "title": "LLM UI 气味以及如何避免它们 / LLM UI Smells and How to Avoid Them",
+          "url": "https://news.ycombinator.com/item?id=50783703",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T13:36:11Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "gist.github.com",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "eb5e42aab0700a98939acce6da66bae5ea81aeb9",
+          "title": "LLM 用户界面反模式及如何避免",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "source": "gist.github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T15:09:44.298000Z"
+        },
+        {
+          "id": "866eb8f861134af6575e7ff3acc2b8c5b1173cdf",
+          "title": "LLM 用户界面反模式及如何避免 / LLM UI Smells and How to Avoid Them",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-06T13:36:11Z"
+        },
+        {
+          "id": "53789c3d428a490e1e3eaacd10b104c71dd9158f",
+          "title": "LLM UI 气味以及如何避免它们 / LLM UI Smells and How to Avoid Them",
+          "url": "https://news.ycombinator.com/item?id=50783703",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T13:36:11Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5551,
+      "importance": 0.5551,
+      "importance_score": 0.5551,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9125,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-06T13:36:11Z",
+      "latest_at": "2026-12-06T15:09:44.298000Z",
+      "primary_item": {
+        "id": "eb5e42aab0700a98939acce6da66bae5ea81aeb9",
+        "title": "LLM 用户界面反模式及如何避免",
+        "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+        "source": "gist.github.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_9c5bc6e00716",
+      "title": "Claude Coke：AI 代理会从暗网上购买可卡因吗？",
+      "url": "https://ghollbeck.github.io/claude-coke-blog",
+      "primary_url": "https://ghollbeck.github.io/claude-coke-blog",
+      "source": "ghollbeck.github.io",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "c468170d6b1aafb21533ff9aa5c714efa60a026c",
+          "title": "Claude Coke：AI 代理会从暗网上购买可卡因吗？",
+          "url": "https://ghollbeck.github.io/claude-coke-blog",
+          "source": "ghollbeck.github.io",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T13:49:28.002000Z"
+        },
+        {
+          "id": "8908bfd39d77a3ae37f3b1ee37a80de876841e44",
+          "title": "Claude Coke：AI 代理会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "url": "https://ghollbeck.github.io/claude-coke-blog",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-06T00:06:27Z"
+        },
+        {
+          "id": "9b2a11531e48c6a630835c0afd167c2a3cfd8ee6",
+          "title": "克劳德·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "url": "https://news.ycombinator.com/item?id=50779417",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T00:06:27Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "ghollbeck.github.io",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "c468170d6b1aafb21533ff9aa5c714efa60a026c",
+          "title": "Claude Coke：AI 代理会从暗网上购买可卡因吗？",
+          "url": "https://ghollbeck.github.io/claude-coke-blog",
+          "source": "ghollbeck.github.io",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T13:49:28.002000Z"
+        },
+        {
+          "id": "8908bfd39d77a3ae37f3b1ee37a80de876841e44",
+          "title": "Claude Coke：AI 代理会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "url": "https://ghollbeck.github.io/claude-coke-blog",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-06T00:06:27Z"
+        },
+        {
+          "id": "9b2a11531e48c6a630835c0afd167c2a3cfd8ee6",
+          "title": "克劳德·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "url": "https://news.ycombinator.com/item?id=50779417",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T00:06:27Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5519,
+      "importance": 0.5519,
+      "importance_score": 0.5519,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.895,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-06T00:06:27Z",
+      "latest_at": "2026-12-06T13:49:28.002000Z",
+      "primary_item": {
+        "id": "c468170d6b1aafb21533ff9aa5c714efa60a026c",
+        "title": "Claude Coke：AI 代理会从暗网上购买可卡因吗？",
+        "url": "https://ghollbeck.github.io/claude-coke-blog",
+        "source": "ghollbeck.github.io",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_4b3fac51bd36",
+      "title": "从运行 LLM 蜜罐网络中学到的知识 / Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "primary_url": "https://vectoral.com/blog/llm-honeypot-network",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "b85d25217fcc4f9b714120ca72e3619e127eda31",
+          "title": "从运行 LLM 蜜罐网络中学到的知识 / Learnings from running an LLM honeypot network",
+          "url": "https://vectoral.com/blog/llm-honeypot-network",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-06T20:02:17Z"
+        },
+        {
+          "id": "792b3c0510db12806df80b0b006b9a1d3abb426a",
+          "title": "从运行 LLM 蜜罐网络中学到的知识 / Learnings from running an LLM honeypot network",
+          "url": "https://news.ycombinator.com/item?id=50787125",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T20:02:17Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "The Verge",
-        "www.theverge.com"
+        "Hacker News",
+        "hackernews"
       ],
       "items": [
         {
-          "id": "ccdb8a847e22efd51f5b7c757a3b8f7202f5e650",
-          "title": "OpenAI 和 Anthropic 发现互联网密码学存在“弱点” - The Verge / OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-          "source": "The Verge",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-05T19:49:32Z"
+          "id": "b85d25217fcc4f9b714120ca72e3619e127eda31",
+          "title": "从运行 LLM 蜜罐网络中学到的知识 / Learnings from running an LLM honeypot network",
+          "url": "https://vectoral.com/blog/llm-honeypot-network",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-06T20:02:17Z"
         },
         {
-          "id": "5ea2f7ff97c36752e7c11eb4e8bc6ffa73a1636c",
-          "title": "OpenAI 和 Anthropic 发现互联网密码学存在“弱点” - The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-          "source": "www.theverge.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-06T08:45:40.320000Z"
+          "id": "792b3c0510db12806df80b0b006b9a1d3abb426a",
+          "title": "从运行 LLM 蜜罐网络中学到的知识 / Learnings from running an LLM honeypot network",
+          "url": "https://news.ycombinator.com/item?id=50787125",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T20:02:17Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5999,
-      "importance": 0.5999,
-      "importance_score": 0.5999,
+      "score": 0.542,
+      "importance": 0.542,
+      "importance_score": 0.542,
       "importance_label": "值得关注",
       "importance_breakdown": {
-        "editorial": 0.5328,
-        "source_tier": 0.58,
-        "ai_relevance": 0.74,
-        "recency": 0.7746,
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9791,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-05T19:49:32Z",
-      "latest_at": "2026-12-06T08:45:40.320000Z",
+      "earliest_at": "2026-12-06T20:02:17Z",
+      "latest_at": "2026-12-06T20:02:17Z",
       "primary_item": {
-        "id": "ccdb8a847e22efd51f5b7c757a3b8f7202f5e650",
-        "title": "OpenAI 和 Anthropic 发现互联网密码学存在“弱点” - The Verge / OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-        "source": "The Verge",
-        "source_name": "Curated Media"
-      }
-    },
-    {
-      "story_id": "story_e60e38ec0b08",
-      "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "primary_url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "source": "www.anthropic.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "73537afbb7a0e07ce12be50b0f19df14a29f231a",
-          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "source": "www.anthropic.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T18:21:43.224000Z"
-        },
-        {
-          "id": "72901df9af3c3f87ec64948265656c3a35d918f0",
-          "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明 / Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-          "source": "HN Algolia · AI 24h",
-          "source_name": "Hacker News",
-          "site_id": "hackernews",
-          "published_at": "2026-12-05T17:30:22Z"
-        },
-        {
-          "id": "5050a9c61ff566cb7daa5354279cddabf7bfa736",
-          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-05T17:22:31Z"
-        },
-        {
-          "id": "8a3ff05874fed94538d132fb6afd8aeb4ebb6159",
-          "title": "Anthropic 和 OpenAI 关于密码学最新进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "url": "https://news.ycombinator.com/item?id=50775641",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T17:22:31Z"
-        }
-      ],
-      "source_count": 4,
-      "source_names": [
-        "HN Algolia · AI 24h",
-        "Hacker News · 24h最热",
-        "hackernews",
-        "www.anthropic.com"
-      ],
-      "items": [
-        {
-          "id": "73537afbb7a0e07ce12be50b0f19df14a29f231a",
-          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "source": "www.anthropic.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T18:21:43.224000Z"
-        },
-        {
-          "id": "72901df9af3c3f87ec64948265656c3a35d918f0",
-          "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明 / Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-          "source": "HN Algolia · AI 24h",
-          "source_name": "Hacker News",
-          "site_id": "hackernews",
-          "published_at": "2026-12-05T17:30:22Z"
-        },
-        {
-          "id": "5050a9c61ff566cb7daa5354279cddabf7bfa736",
-          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-05T17:22:31Z"
-        },
-        {
-          "id": "8a3ff05874fed94538d132fb6afd8aeb4ebb6159",
-          "title": "Anthropic 和 OpenAI 关于密码学最新进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "url": "https://news.ycombinator.com/item?id=50775641",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T17:22:31Z"
-        }
-      ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.5523,
-      "importance": 0.5523,
-      "importance_score": 0.5523,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7584,
-        "story_heat": 0.75
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-05T17:22:31Z",
-      "latest_at": "2026-12-05T18:21:43.224000Z",
-      "primary_item": {
-        "id": "73537afbb7a0e07ce12be50b0f19df14a29f231a",
-        "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
-        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-        "source": "www.anthropic.com",
-        "source_name": "Buzzing"
+        "id": "b85d25217fcc4f9b714120ca72e3619e127eda31",
+        "title": "从运行 LLM 蜜罐网络中学到的知识 / Learnings from running an LLM honeypot network",
+        "url": "https://vectoral.com/blog/llm-honeypot-network",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
       }
     },
     {
@@ -368,15 +832,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.55,
-      "importance": 0.55,
-      "importance_score": 0.55,
+      "score": 0.5327,
+      "importance": 0.5327,
+      "importance_score": 0.5327,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8847,
+        "recency": 0.7883,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -394,128 +858,109 @@
       }
     },
     {
-      "story_id": "story_7c08f69e9a61",
-      "title": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023）",
-      "url": "https://kidger.site/thoughts/just-know-stuff",
-      "primary_url": "https://kidger.site/thoughts/just-know-stuff",
-      "source": "kidger.site",
+      "story_id": "story_59391ecc1c09",
+      "title": "本地模型现在已经足够好",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "primary_url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "source": "www.potluria.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "1d42aac5fb92742392cdab3fdb32082f9b3d9abf",
-          "title": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023）",
-          "url": "https://kidger.site/thoughts/just-know-stuff",
-          "source": "kidger.site",
+          "id": "e252b2e82e8728836cbcffdbb3ea00c8369a8c0f",
+          "title": "本地模型现在已经足够好",
+          "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+          "source": "www.potluria.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-06T02:21:33.172000Z"
+          "published_at": "2026-12-06T15:09:44.124000Z"
         },
         {
-          "id": "6a19a688e9d07dffeae9a8a79bd15f54ab6a9b1b",
-          "title": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-          "url": "https://kidger.site/thoughts/just-know-stuff",
+          "id": "d5472805beafdc7089f5e47b587d6fad48603178",
+          "title": "本地模型现在已经足够好 / Local models are good enough now",
+          "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-05T13:36:57Z"
-        },
-        {
-          "id": "08e0b356134332b93ac0108bb04fe75d4ddee1a0",
-          "title": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-          "url": "https://news.ycombinator.com/item?id=50773386",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T13:36:57Z"
+          "published_at": "2026-12-06T12:32:50Z"
         }
       ],
-      "source_count": 3,
+      "source_count": 2,
       "source_names": [
         "Hacker News · 24h最热",
-        "hackernews",
-        "kidger.site"
+        "www.potluria.com"
       ],
       "items": [
         {
-          "id": "1d42aac5fb92742392cdab3fdb32082f9b3d9abf",
-          "title": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023）",
-          "url": "https://kidger.site/thoughts/just-know-stuff",
-          "source": "kidger.site",
+          "id": "e252b2e82e8728836cbcffdbb3ea00c8369a8c0f",
+          "title": "本地模型现在已经足够好",
+          "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+          "source": "www.potluria.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-06T02:21:33.172000Z"
+          "published_at": "2026-12-06T15:09:44.124000Z"
         },
         {
-          "id": "6a19a688e9d07dffeae9a8a79bd15f54ab6a9b1b",
-          "title": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-          "url": "https://kidger.site/thoughts/just-know-stuff",
+          "id": "d5472805beafdc7089f5e47b587d6fad48603178",
+          "title": "本地模型现在已经足够好 / Local models are good enough now",
+          "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-05T13:36:57Z"
-        },
-        {
-          "id": "08e0b356134332b93ac0108bb04fe75d4ddee1a0",
-          "title": "只要知道一些东西，或者如何在机器学习博士学位中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-          "url": "https://news.ycombinator.com/item?id=50773386",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T13:36:57Z"
+          "published_at": "2026-12-06T12:32:50Z"
         }
       ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.544,
-      "importance": 0.544,
-      "importance_score": 0.544,
-      "importance_label": "多源热议",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5301,
+      "importance": 0.5301,
+      "importance_score": 0.5301,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8512,
-        "story_heat": 0.5
+        "recency": 0.9125,
+        "story_heat": 0.25
       },
-      "category": "multi_source",
+      "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-05T13:36:57Z",
-      "latest_at": "2026-12-06T02:21:33.172000Z",
+      "earliest_at": "2026-12-06T12:32:50Z",
+      "latest_at": "2026-12-06T15:09:44.124000Z",
       "primary_item": {
-        "id": "1d42aac5fb92742392cdab3fdb32082f9b3d9abf",
-        "title": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023）",
-        "url": "https://kidger.site/thoughts/just-know-stuff",
-        "source": "kidger.site",
+        "id": "e252b2e82e8728836cbcffdbb3ea00c8369a8c0f",
+        "title": "本地模型现在已经足够好",
+        "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+        "source": "www.potluria.com",
         "source_name": "Buzzing"
       }
     },
     {
-      "story_id": "story_89f413d0d174",
-      "title": "我曾是网络犯罪分子。以下是 AI 时代里，像我这样的黑客指望你不会做的事。",
-      "url": "https://www.businessinsider.com/im-ex-cybercriminal-what-ai-era-hackers-hope-youll-skip-2026-12",
-      "primary_url": "https://www.businessinsider.com/im-ex-cybercriminal-what-ai-era-hackers-hope-youll-skip-2026-12",
+      "story_id": "story_f497bb9fa2cf",
+      "title": "Anthropic 5月每天合并2,500项软件更改。随后，它一天内达到了30,401项。",
+      "url": "https://www.businessinsider.com/anthropic-claude-ai-coding-git-scion-2026-12",
+      "primary_url": "https://www.businessinsider.com/anthropic-claude-ai-coding-git-scion-2026-12",
       "source": "www.businessinsider.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "a64c7d9855f2a5e7cc23219d8c42457355b3caa9",
-          "title": "我曾是网络犯罪分子。以下是 AI 时代里，像我这样的黑客指望你不会做的事。",
-          "url": "https://www.businessinsider.com/im-ex-cybercriminal-what-ai-era-hackers-hope-youll-skip-2026-12",
+          "id": "bbcc9ce324a3131e515ffbd03673c2daf5b6f935",
+          "title": "Anthropic 5月每天合并2,500项软件更改。随后，它一天内达到了30,401项。",
+          "url": "https://www.businessinsider.com/anthropic-claude-ai-coding-git-scion-2026-12",
           "source": "www.businessinsider.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-06T10:53:30.390000Z"
+          "published_at": "2026-12-06T13:33:40.641000Z"
         },
         {
-          "id": "9877172796fd90b1bcf0434ceacfdbbf6373758b",
-          "title": "我曾是网络犯罪分子。以下是 AI 时代里，像我这样的黑客指望你不会做的事。 / I'm an ex-cybercriminal. Here's what hackers like me count on you not doing in the age of AI.",
-          "url": "https://www.businessinsider.com/im-ex-cybercriminal-what-ai-era-hackers-hope-youll-skip-2026-12",
+          "id": "7649a341cbf85dcb1da0a1d46b94c30a521f3b7f",
+          "title": "Anthropic 5月每天合并2,500项软件更改。随后，它一天内达到了30,401项。 / Anthropic's AI coding boom pushed it to replace Git",
+          "url": "https://www.businessinsider.com/anthropic-claude-ai-coding-git-scion-2026-12",
           "source": "Business Insider",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-06T10:03:01Z"
+          "published_at": "2026-12-06T13:00:01Z"
         }
       ],
       "source_count": 2,
@@ -525,498 +970,48 @@
       ],
       "items": [
         {
-          "id": "a64c7d9855f2a5e7cc23219d8c42457355b3caa9",
-          "title": "我曾是网络犯罪分子。以下是 AI 时代里，像我这样的黑客指望你不会做的事。",
-          "url": "https://www.businessinsider.com/im-ex-cybercriminal-what-ai-era-hackers-hope-youll-skip-2026-12",
+          "id": "bbcc9ce324a3131e515ffbd03673c2daf5b6f935",
+          "title": "Anthropic 5月每天合并2,500项软件更改。随后，它一天内达到了30,401项。",
+          "url": "https://www.businessinsider.com/anthropic-claude-ai-coding-git-scion-2026-12",
           "source": "www.businessinsider.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-06T10:53:30.390000Z"
+          "published_at": "2026-12-06T13:33:40.641000Z"
         },
         {
-          "id": "9877172796fd90b1bcf0434ceacfdbbf6373758b",
-          "title": "我曾是网络犯罪分子。以下是 AI 时代里，像我这样的黑客指望你不会做的事。 / I'm an ex-cybercriminal. Here's what hackers like me count on you not doing in the age of AI.",
-          "url": "https://www.businessinsider.com/im-ex-cybercriminal-what-ai-era-hackers-hope-youll-skip-2026-12",
+          "id": "7649a341cbf85dcb1da0a1d46b94c30a521f3b7f",
+          "title": "Anthropic 5月每天合并2,500项软件更改。随后，它一天内达到了30,401项。 / Anthropic's AI coding boom pushed it to replace Git",
+          "url": "https://www.businessinsider.com/anthropic-claude-ai-coding-git-scion-2026-12",
           "source": "Business Insider",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-06T10:03:01Z"
+          "published_at": "2026-12-06T13:00:01Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5391,
-      "importance": 0.5391,
-      "importance_score": 0.5391,
+      "score": 0.5263,
+      "importance": 0.5263,
+      "importance_score": 0.5263,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9628,
+        "recency": 0.8916,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-06T10:03:01Z",
-      "latest_at": "2026-12-06T10:53:30.390000Z",
+      "earliest_at": "2026-12-06T13:00:01Z",
+      "latest_at": "2026-12-06T13:33:40.641000Z",
       "primary_item": {
-        "id": "a64c7d9855f2a5e7cc23219d8c42457355b3caa9",
-        "title": "我曾是网络犯罪分子。以下是 AI 时代里，像我这样的黑客指望你不会做的事。",
-        "url": "https://www.businessinsider.com/im-ex-cybercriminal-what-ai-era-hackers-hope-youll-skip-2026-12",
+        "id": "bbcc9ce324a3131e515ffbd03673c2daf5b6f935",
+        "title": "Anthropic 5月每天合并2,500项软件更改。随后，它一天内达到了30,401项。",
+        "url": "https://www.businessinsider.com/anthropic-claude-ai-coding-git-scion-2026-12",
         "source": "www.businessinsider.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_efc461748eb8",
-      "title": "AI驱动的诈骗经济：说服知识、消费者脆弱性赋能",
-      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-      "primary_url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-      "source": "journals.sagepub.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "1719034b32d3973068267bda2d6672b1378eeeae",
-          "title": "AI驱动的诈骗经济：说服知识、消费者脆弱性赋能",
-          "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-          "source": "journals.sagepub.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T23:57:34.608000Z"
-        },
-        {
-          "id": "6e7adfce93959d8f9d5f772ffd270bb175a7abfb",
-          "title": "AI驱动的诈骗经济：说服知识、消费者脆弱性赋能 / AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-          "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-05T14:23:49Z"
-        },
-        {
-          "id": "35234ac394b2c9db7671b6e52dd1aa56f7b8487d",
-          "title": "人工智能驱动的诈骗经济：说服知识、消费者脆弱性赋能 / AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-          "url": "https://news.ycombinator.com/item?id=50773867",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T14:23:49Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "journals.sagepub.com"
-      ],
-      "items": [
-        {
-          "id": "1719034b32d3973068267bda2d6672b1378eeeae",
-          "title": "AI驱动的诈骗经济：说服知识、消费者脆弱性赋能",
-          "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-          "source": "journals.sagepub.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T23:57:34.608000Z"
-        },
-        {
-          "id": "6e7adfce93959d8f9d5f772ffd270bb175a7abfb",
-          "title": "AI驱动的诈骗经济：说服知识、消费者脆弱性赋能 / AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-          "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-05T14:23:49Z"
-        },
-        {
-          "id": "35234ac394b2c9db7671b6e52dd1aa56f7b8487d",
-          "title": "人工智能驱动的诈骗经济：说服知识、消费者脆弱性赋能 / AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-          "url": "https://news.ycombinator.com/item?id=50773867",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T14:23:49Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5388,
-      "importance": 0.5388,
-      "importance_score": 0.5388,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8222,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-05T14:23:49Z",
-      "latest_at": "2026-12-05T23:57:34.608000Z",
-      "primary_item": {
-        "id": "1719034b32d3973068267bda2d6672b1378eeeae",
-        "title": "AI驱动的诈骗经济：说服知识、消费者脆弱性赋能",
-        "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-        "source": "journals.sagepub.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_94cee7c0585c",
-      "title": "巴西向 Google 开出 YouTube 虚假 AI 医生的账单",
-      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
-      "primary_url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
-      "source": "latinamericanpost.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "daee8c3b85a6da090865d09bbbb4651fd9c8444b",
-          "title": "巴西向 Google 开出 YouTube 虚假 AI 医生的账单",
-          "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
-          "source": "latinamericanpost.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T23:25:36.658000Z"
-        },
-        {
-          "id": "cfb72956f6d834200da863f25c53197204197c75",
-          "title": "巴西向 Google 开出 YouTube 虚假 AI 医生的账单 / Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-          "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-05T21:20:56Z"
-        },
-        {
-          "id": "d57040e857d89115e7f6a922f9518a43901d95e5",
-          "title": "巴西向谷歌支付 YouTube 虚假人工智能医生的账单 / Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-          "url": "https://news.ycombinator.com/item?id=50777949",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T21:20:56Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "latinamericanpost.com"
-      ],
-      "items": [
-        {
-          "id": "daee8c3b85a6da090865d09bbbb4651fd9c8444b",
-          "title": "巴西向 Google 开出 YouTube 虚假 AI 医生的账单",
-          "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
-          "source": "latinamericanpost.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T23:25:36.658000Z"
-        },
-        {
-          "id": "cfb72956f6d834200da863f25c53197204197c75",
-          "title": "巴西向 Google 开出 YouTube 虚假 AI 医生的账单 / Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-          "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-05T21:20:56Z"
-        },
-        {
-          "id": "d57040e857d89115e7f6a922f9518a43901d95e5",
-          "title": "巴西向谷歌支付 YouTube 虚假人工智能医生的账单 / Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-          "url": "https://news.ycombinator.com/item?id=50777949",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T21:20:56Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5377,
-      "importance": 0.5377,
-      "importance_score": 0.5377,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8159,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-05T21:20:56Z",
-      "latest_at": "2026-12-05T23:25:36.658000Z",
-      "primary_item": {
-        "id": "daee8c3b85a6da090865d09bbbb4651fd9c8444b",
-        "title": "巴西向 Google 开出 YouTube 虚假 AI 医生的账单",
-        "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
-        "source": "latinamericanpost.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_9db653cb8d4b",
-      "title": "“世界并未走向终结”：美国与 AI 实验室协调行动，平息对加密技术的担忧 - Axios",
-      "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
-      "primary_url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
-      "source": "www.axios.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "58eb37fe5a75409ec1c7c267444dcea266efc740",
-          "title": "“世界并未走向终结”：美国与 AI 实验室协调行动，平息对加密技术的担忧 - Axios",
-          "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
-          "source": "www.axios.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-06T09:33:44.516000Z"
-        },
-        {
-          "id": "97d5a828382ee8397d9af9ff2d97f8d4a2621998",
-          "title": "“世界并未走向终结”：美国与 AI 实验室协调行动，安抚对加密技术的担忧",
-          "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
-          "source": "www.axios.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T17:33:49.187000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "www.axios.com"
-      ],
-      "items": [
-        {
-          "id": "58eb37fe5a75409ec1c7c267444dcea266efc740",
-          "title": "“世界并未走向终结”：美国与 AI 实验室协调行动，平息对加密技术的担忧 - Axios",
-          "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
-          "source": "www.axios.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-06T09:33:44.516000Z"
-        },
-        {
-          "id": "97d5a828382ee8397d9af9ff2d97f8d4a2621998",
-          "title": "“世界并未走向终结”：美国与 AI 实验室协调行动，安抚对加密技术的担忧",
-          "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
-          "source": "www.axios.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T17:33:49.187000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5358,
-      "importance": 0.5358,
-      "importance_score": 0.5358,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9445,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-05T17:33:49.187000Z",
-      "latest_at": "2026-12-06T09:33:44.516000Z",
-      "primary_item": {
-        "id": "58eb37fe5a75409ec1c7c267444dcea266efc740",
-        "title": "“世界并未走向终结”：美国与 AI 实验室协调行动，平息对加密技术的担忧 - Axios",
-        "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
-        "source": "www.axios.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_53db8631f680",
-      "title": "OpenAI 和 Anthropic 加快推进加密系统改造计划 - Financial Times",
-      "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
-      "primary_url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
-      "source": "www.ft.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "ec7b5604923cba76d023f4440551da419cfff502",
-          "title": "OpenAI 和 Anthropic 加快推进加密系统改造计划 - Financial Times",
-          "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
-          "source": "www.ft.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-06T09:17:36.133000Z"
-        },
-        {
-          "id": "d15a379d0971b6c14a0e80609065362824440448",
-          "title": "OpenAI 和 Anthropic 加快推进加密系统全面升级计划",
-          "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
-          "source": "www.ft.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T19:57:37.285000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "www.ft.com"
-      ],
-      "items": [
-        {
-          "id": "ec7b5604923cba76d023f4440551da419cfff502",
-          "title": "OpenAI 和 Anthropic 加快推进加密系统改造计划 - Financial Times",
-          "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
-          "source": "www.ft.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-06T09:17:36.133000Z"
-        },
-        {
-          "id": "d15a379d0971b6c14a0e80609065362824440448",
-          "title": "OpenAI 和 Anthropic 加快推进加密系统全面升级计划",
-          "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
-          "source": "www.ft.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T19:57:37.285000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5352,
-      "importance": 0.5352,
-      "importance_score": 0.5352,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9409,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-05T19:57:37.285000Z",
-      "latest_at": "2026-12-06T09:17:36.133000Z",
-      "primary_item": {
-        "id": "ec7b5604923cba76d023f4440551da419cfff502",
-        "title": "OpenAI 和 Anthropic 加快推进加密系统改造计划 - Financial Times",
-        "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
-        "source": "www.ft.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_e92f17161892",
-      "title": "Anthropic 未能践行其理想",
-      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-      "primary_url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-      "source": "www.lesswrong.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "fede175fe9e704160745a339d6a102f691ddcb25",
-          "title": "Anthropic 未能践行其理想",
-          "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-          "source": "www.lesswrong.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T21:49:31.776000Z"
-        },
-        {
-          "id": "e17efe79ad0c2cb40442e07b44a7a4de20a8f4e1",
-          "title": "Anthropic 未能践行其理想 / Anthropic is not living up to its ideals",
-          "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-05T20:43:01Z"
-        },
-        {
-          "id": "bd99e749334b692b6238a34bceac5e82707ad746",
-          "title": "Anthropic 并没有实现它的理想 / Anthropic is not living up to its ideals",
-          "url": "https://news.ycombinator.com/item?id=50777628",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T20:43:01Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "www.lesswrong.com"
-      ],
-      "items": [
-        {
-          "id": "fede175fe9e704160745a339d6a102f691ddcb25",
-          "title": "Anthropic 未能践行其理想",
-          "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-          "source": "www.lesswrong.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T21:49:31.776000Z"
-        },
-        {
-          "id": "e17efe79ad0c2cb40442e07b44a7a4de20a8f4e1",
-          "title": "Anthropic 未能践行其理想 / Anthropic is not living up to its ideals",
-          "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-05T20:43:01Z"
-        },
-        {
-          "id": "bd99e749334b692b6238a34bceac5e82707ad746",
-          "title": "Anthropic 并没有实现它的理想 / Anthropic is not living up to its ideals",
-          "url": "https://news.ycombinator.com/item?id=50777628",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T20:43:01Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5343,
-      "importance": 0.5343,
-      "importance_score": 0.5343,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7973,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-05T20:43:01Z",
-      "latest_at": "2026-12-05T21:49:31.776000Z",
-      "primary_item": {
-        "id": "fede175fe9e704160745a339d6a102f691ddcb25",
-        "title": "Anthropic 未能践行其理想",
-        "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-        "source": "www.lesswrong.com",
         "source_name": "Buzzing"
       }
     },
@@ -1093,15 +1088,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5343,
-      "importance": 0.5343,
-      "importance_score": 0.5343,
+      "score": 0.5187,
+      "importance": 0.5187,
+      "importance_score": 0.5187,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7973,
+        "recency": 0.7104,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1172,15 +1167,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5281,
-      "importance": 0.5281,
-      "importance_score": 0.5281,
+      "score": 0.5104,
+      "importance": 0.5104,
+      "importance_score": 0.5104,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9019,
+        "recency": 0.8036,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1251,15 +1246,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5263,
-      "importance": 0.5263,
-      "importance_score": 0.5263,
+      "score": 0.5088,
+      "importance": 0.5088,
+      "importance_score": 0.5088,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8914,
+        "recency": 0.7943,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1277,30 +1272,30 @@
       }
     },
     {
-      "story_id": "story_f58608bc94ab",
-      "title": "是时候用人工智能取代管理者了？ / Time to Replace the Managers with AI?",
-      "url": "https://openexecutive.ai",
-      "primary_url": "https://openexecutive.ai",
+      "story_id": "story_36c7f1e7a273",
+      "title": "Gemini API 中的对话中系统指令 / Mid-conversation system instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "primary_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
       "source": "Hacker News",
       "source_name": "TechURLs",
       "sources": [
         {
-          "id": "8de8c75c871fc8a22b328642769482b251834c22",
-          "title": "是时候用人工智能取代管理者了？ / Time to Replace the Managers with AI?",
-          "url": "https://openexecutive.ai",
+          "id": "e8d23a576a6f86cfe56a5637c83a5c2c2d75d790",
+          "title": "Gemini API 中的对话中系统指令 / Mid-conversation system instructions in the Gemini API",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-06T03:58:28Z"
+          "published_at": "2026-12-06T17:08:35Z"
         },
         {
-          "id": "cd333a8b63e9232d1f3a7f1c0013ab4eb74eacf0",
-          "title": "是时候用人工智能取代管理者了？ / Time to Replace the Managers with AI?",
-          "url": "https://news.ycombinator.com/item?id=50780803",
+          "id": "9e8c550a480d480c6f12d202b1e446562ddc9ecf",
+          "title": "Gemini API 中的对话中系统指令 / Mid-conversation system instructions in the Gemini API",
+          "url": "https://news.ycombinator.com/item?id=50785466",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-06T03:58:28Z"
+          "published_at": "2026-12-06T17:08:35Z"
         }
       ],
       "source_count": 2,
@@ -1310,47 +1305,47 @@
       ],
       "items": [
         {
-          "id": "8de8c75c871fc8a22b328642769482b251834c22",
-          "title": "是时候用人工智能取代管理者了？ / Time to Replace the Managers with AI?",
-          "url": "https://openexecutive.ai",
+          "id": "e8d23a576a6f86cfe56a5637c83a5c2c2d75d790",
+          "title": "Gemini API 中的对话中系统指令 / Mid-conversation system instructions in the Gemini API",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-06T03:58:28Z"
+          "published_at": "2026-12-06T17:08:35Z"
         },
         {
-          "id": "cd333a8b63e9232d1f3a7f1c0013ab4eb74eacf0",
-          "title": "是时候用人工智能取代管理者了？ / Time to Replace the Managers with AI?",
-          "url": "https://news.ycombinator.com/item?id=50780803",
+          "id": "9e8c550a480d480c6f12d202b1e446562ddc9ecf",
+          "title": "Gemini API 中的对话中系统指令 / Mid-conversation system instructions in the Gemini API",
+          "url": "https://news.ycombinator.com/item?id=50785466",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-06T03:58:28Z"
+          "published_at": "2026-12-06T17:08:35Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5226,
-      "importance": 0.5226,
-      "importance_score": 0.5226,
+      "score": 0.5348,
+      "importance": 0.5348,
+      "importance_score": 0.5348,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8713,
+        "recency": 0.939,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-06T03:58:28Z",
-      "latest_at": "2026-12-06T03:58:28Z",
+      "earliest_at": "2026-12-06T17:08:35Z",
+      "latest_at": "2026-12-06T17:08:35Z",
       "primary_item": {
-        "id": "8de8c75c871fc8a22b328642769482b251834c22",
-        "title": "是时候用人工智能取代管理者了？ / Time to Replace the Managers with AI?",
-        "url": "https://openexecutive.ai",
+        "id": "e8d23a576a6f86cfe56a5637c83a5c2c2d75d790",
+        "title": "Gemini API 中的对话中系统指令 / Mid-conversation system instructions in the Gemini API",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
         "source": "Hacker News",
         "source_name": "TechURLs"
       }
@@ -1409,15 +1404,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5184,
-      "importance": 0.5184,
-      "importance_score": 0.5184,
+      "score": 0.5018,
+      "importance": 0.5018,
+      "importance_score": 0.5018,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.848,
+        "recency": 0.7556,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1435,318 +1430,240 @@
       }
     },
     {
-      "story_id": "story_9c5bc6e00716",
-      "title": "克劳德·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
-      "url": "https://ghollbeck.github.io/claude-coke-blog",
-      "primary_url": "https://ghollbeck.github.io/claude-coke-blog",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
+      "story_id": "story_89f413d0d174",
+      "title": "我曾是网络犯罪分子。以下是 AI 时代里，像我这样的黑客指望你不会做的事。",
+      "url": "https://www.businessinsider.com/im-ex-cybercriminal-what-ai-era-hackers-hope-youll-skip-2026-12",
+      "primary_url": "https://www.businessinsider.com/im-ex-cybercriminal-what-ai-era-hackers-hope-youll-skip-2026-12",
+      "source": "www.businessinsider.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "8908bfd39d77a3ae37f3b1ee37a80de876841e44",
-          "title": "克劳德·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "url": "https://ghollbeck.github.io/claude-coke-blog",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-06T00:06:27Z"
+          "id": "a64c7d9855f2a5e7cc23219d8c42457355b3caa9",
+          "title": "我曾是网络犯罪分子。以下是 AI 时代里，像我这样的黑客指望你不会做的事。",
+          "url": "https://www.businessinsider.com/im-ex-cybercriminal-what-ai-era-hackers-hope-youll-skip-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T10:53:30.390000Z"
         },
         {
-          "id": "9b2a11531e48c6a630835c0afd167c2a3cfd8ee6",
-          "title": "克劳德·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "url": "https://news.ycombinator.com/item?id=50779417",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-06T00:06:27Z"
+          "id": "9877172796fd90b1bcf0434ceacfdbbf6373758b",
+          "title": "我曾是网络犯罪分子。以下是 AI 时代里，像我这样的黑客指望你不会做的事。 / I'm an ex-cybercriminal. Here's what hackers like me count on you not doing in the age of AI.",
+          "url": "https://www.businessinsider.com/im-ex-cybercriminal-what-ai-era-hackers-hope-youll-skip-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-06T10:03:01Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News · 24h最热",
+        "Business Insider",
+        "www.businessinsider.com"
+      ],
+      "items": [
+        {
+          "id": "a64c7d9855f2a5e7cc23219d8c42457355b3caa9",
+          "title": "我曾是网络犯罪分子。以下是 AI 时代里，像我这样的黑客指望你不会做的事。",
+          "url": "https://www.businessinsider.com/im-ex-cybercriminal-what-ai-era-hackers-hope-youll-skip-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T10:53:30.390000Z"
+        },
+        {
+          "id": "9877172796fd90b1bcf0434ceacfdbbf6373758b",
+          "title": "我曾是网络犯罪分子。以下是 AI 时代里，像我这样的黑客指望你不会做的事。 / I'm an ex-cybercriminal. Here's what hackers like me count on you not doing in the age of AI.",
+          "url": "https://www.businessinsider.com/im-ex-cybercriminal-what-ai-era-hackers-hope-youll-skip-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-06T10:03:01Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5202,
+      "importance": 0.5202,
+      "importance_score": 0.5202,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8579,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-06T10:03:01Z",
+      "latest_at": "2026-12-06T10:53:30.390000Z",
+      "primary_item": {
+        "id": "a64c7d9855f2a5e7cc23219d8c42457355b3caa9",
+        "title": "我曾是网络犯罪分子。以下是 AI 时代里，像我这样的黑客指望你不会做的事。",
+        "url": "https://www.businessinsider.com/im-ex-cybercriminal-what-ai-era-hackers-hope-youll-skip-2026-12",
+        "source": "www.businessinsider.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_f58608bc94ab",
+      "title": "是时候用人工智能取代管理者了？ / Time to Replace the Managers with AI?",
+      "url": "https://openexecutive.ai",
+      "primary_url": "https://openexecutive.ai",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "8de8c75c871fc8a22b328642769482b251834c22",
+          "title": "是时候用人工智能取代管理者了？ / Time to Replace the Managers with AI?",
+          "url": "https://openexecutive.ai",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-06T03:58:28Z"
+        },
+        {
+          "id": "cd333a8b63e9232d1f3a7f1c0013ab4eb74eacf0",
+          "title": "是时候用人工智能取代管理者了？ / Time to Replace the Managers with AI?",
+          "url": "https://news.ycombinator.com/item?id=50780803",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T03:58:28Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
         "hackernews"
       ],
       "items": [
         {
-          "id": "8908bfd39d77a3ae37f3b1ee37a80de876841e44",
-          "title": "克劳德·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "url": "https://ghollbeck.github.io/claude-coke-blog",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-06T00:06:27Z"
+          "id": "8de8c75c871fc8a22b328642769482b251834c22",
+          "title": "是时候用人工智能取代管理者了？ / Time to Replace the Managers with AI?",
+          "url": "https://openexecutive.ai",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-06T03:58:28Z"
         },
         {
-          "id": "9b2a11531e48c6a630835c0afd167c2a3cfd8ee6",
-          "title": "克劳德·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "url": "https://news.ycombinator.com/item?id=50779417",
+          "id": "cd333a8b63e9232d1f3a7f1c0013ab4eb74eacf0",
+          "title": "是时候用人工智能取代管理者了？ / Time to Replace the Managers with AI?",
+          "url": "https://news.ycombinator.com/item?id=50780803",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-06T00:06:27Z"
+          "published_at": "2026-12-06T03:58:28Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5141,
-      "importance": 0.5141,
-      "importance_score": 0.5141,
+      "score": 0.5055,
+      "importance": 0.5055,
+      "importance_score": 0.5055,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.824,
+        "recency": 0.7764,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-06T00:06:27Z",
-      "latest_at": "2026-12-06T00:06:27Z",
+      "earliest_at": "2026-12-06T03:58:28Z",
+      "latest_at": "2026-12-06T03:58:28Z",
       "primary_item": {
-        "id": "8908bfd39d77a3ae37f3b1ee37a80de876841e44",
-        "title": "克劳德·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
-        "url": "https://ghollbeck.github.io/claude-coke-blog",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
+        "id": "8de8c75c871fc8a22b328642769482b251834c22",
+        "title": "是时候用人工智能取代管理者了？ / Time to Replace the Managers with AI?",
+        "url": "https://openexecutive.ai",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
       }
     },
     {
-      "story_id": "story_816eeee3f936",
-      "title": "英国间谍机构负责人警告人工智能风险，呼吁达成全球协议：“我们接下来共同采取的行动至关重要” - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNSjhuaDYyTF80bTgydDNva1J2UUFVU3pKM1l2T3pxelZtRURCRFozNDVERzBLeFg5VEVtdXhEYUhPUXVSQUVrNFlWUGNXWGRYdFB3Qi1IWkY0T0JQLVZaSzZjMmRGMTVrVmdfNy1jLWhGUURMcWJaMmNYNlM?oc=5",
-      "primary_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNSjhuaDYyTF80bTgydDNva1J2UUFVU3pKM1l2T3pxelZtRURCRFozNDVERzBLeFg5VEVtdXhEYUhPUXVSQUVrNFlWUGNXWGRYdFB3Qi1IWkY0T0JQLVZaSzZjMmRGMTVrVmdfNy1jLWhGUURMcWJaMmNYNlM?oc=5",
-      "source": "news.google.com",
-      "source_name": "Buzzing",
+      "story_id": "story_5e3cffba6b3a",
+      "title": "“我比你更了解”：评估静默指令覆盖 – 15 个模型 / \"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+      "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+      "primary_url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
       "sources": [
         {
-          "id": "66a565bcefceeb17d9ff3d842dc99b31d5c700fc",
-          "title": "英国间谍机构负责人警告人工智能风险，呼吁达成全球协议：“我们接下来共同采取的行动至关重要” - CBS News",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNSjhuaDYyTF80bTgydDNva1J2UUFVU3pKM1l2T3pxelZtRURCRFozNDVERzBLeFg5VEVtdXhEYUhPUXVSQUVrNFlWUGNXWGRYdFB3Qi1IWkY0T0JQLVZaSzZjMmRGMTVrVmdfNy1jLWhGUURMcWJaMmNYNlM?oc=5",
-          "source": "news.google.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T21:01:54.048000Z"
+          "id": "9106aad04da2dc8eec0599e87349413016889440",
+          "title": "“我比你更了解”：评估静默指令覆盖 – 15 个模型 / \"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+          "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T22:28:18Z"
         },
         {
-          "id": "4ca8194d4d1cb975e9f4f987347b36f24bd91bd0",
-          "title": "英国间谍机构负责人警告人工智能风险，呼吁达成全球协议：“接下来我们所有人的行动都至关重要” - CBS News",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNSjhuaDYyTF80bTgydDNva1J2UUFVU3pKM1l2T3pxelZtRURCRFozNDVERzBLeFg5VEVtdXhEYUhPUXVSQUVrNFlWUGNXWGRYdFB3Qi1IWkY0T0JQLVZaSzZjMmRGMTVrVmdfNy1jLWhGUURMcWJaMmNYNlM?oc=5",
-          "source": "news.google.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T21:01:53.629000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "news.google.com"
-      ],
-      "items": [
-        {
-          "id": "66a565bcefceeb17d9ff3d842dc99b31d5c700fc",
-          "title": "英国间谍机构负责人警告人工智能风险，呼吁达成全球协议：“我们接下来共同采取的行动至关重要” - CBS News",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNSjhuaDYyTF80bTgydDNva1J2UUFVU3pKM1l2T3pxelZtRURCRFozNDVERzBLeFg5VEVtdXhEYUhPUXVSQUVrNFlWUGNXWGRYdFB3Qi1IWkY0T0JQLVZaSzZjMmRGMTVrVmdfNy1jLWhGUURMcWJaMmNYNlM?oc=5",
-          "source": "news.google.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T21:01:54.048000Z"
-        },
-        {
-          "id": "4ca8194d4d1cb975e9f4f987347b36f24bd91bd0",
-          "title": "英国间谍机构负责人警告人工智能风险，呼吁达成全球协议：“接下来我们所有人的行动都至关重要” - CBS News",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNSjhuaDYyTF80bTgydDNva1J2UUFVU3pKM1l2T3pxelZtRURCRFozNDVERzBLeFg5VEVtdXhEYUhPUXVSQUVrNFlWUGNXWGRYdFB3Qi1IWkY0T0JQLVZaSzZjMmRGMTVrVmdfNy1jLWhGUURMcWJaMmNYNlM?oc=5",
-          "source": "news.google.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T21:01:53.629000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5077,
-      "importance": 0.5077,
-      "importance_score": 0.5077,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7882,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-05T21:01:53.629000Z",
-      "latest_at": "2026-12-05T21:01:54.048000Z",
-      "primary_item": {
-        "id": "66a565bcefceeb17d9ff3d842dc99b31d5c700fc",
-        "title": "英国间谍机构负责人警告人工智能风险，呼吁达成全球协议：“我们接下来共同采取的行动至关重要” - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNSjhuaDYyTF80bTgydDNva1J2UUFVU3pKM1l2T3pxelZtRURCRFozNDVERzBLeFg5VEVtdXhEYUhPUXVSQUVrNFlWUGNXWGRYdFB3Qi1IWkY0T0JQLVZaSzZjMmRGMTVrVmdfNy1jLWhGUURMcWJaMmNYNlM?oc=5",
-        "source": "news.google.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_5e0b8e738453",
-      "title": "Mistral Vibe：面向庞大代码库的编程智能体",
-      "url": "https://mistral.ai/products/vibe",
-      "primary_url": "https://mistral.ai/products/vibe",
-      "source": "mistral.ai",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "13f7a4cdf4ca92bf3e49658a177319a88a6b1c1f",
-          "title": "Mistral Vibe：面向庞大代码库的编程智能体",
-          "url": "https://mistral.ai/products/vibe",
-          "source": "mistral.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T18:21:43.220000Z"
-        },
-        {
-          "id": "78a7d259d0395ec8ece4d7dc6f373b6c30cdf7e6",
-          "title": "Mistral Vibe：面向庞大代码库的编程智能体 / Mistral Vibe: The coding agent for chonky codebases",
-          "url": "https://mistral.ai/products/vibe",
+          "id": "efee57d32863c8a0c1b41d8645ce1a7dc877f59b",
+          "title": "“我比你更了解”：评估无声指令覆盖 / “I know better than you”: Evaluating silent instruction overrides",
+          "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-05T15:38:36Z"
+          "published_at": "2026-12-05T22:28:18Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News · 24h最热",
-        "mistral.ai"
+        "Hacker News",
+        "Hacker News · 24h最热"
       ],
       "items": [
         {
-          "id": "13f7a4cdf4ca92bf3e49658a177319a88a6b1c1f",
-          "title": "Mistral Vibe：面向庞大代码库的编程智能体",
-          "url": "https://mistral.ai/products/vibe",
-          "source": "mistral.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T18:21:43.220000Z"
+          "id": "9106aad04da2dc8eec0599e87349413016889440",
+          "title": "“我比你更了解”：评估静默指令覆盖 – 15 个模型 / \"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+          "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T22:28:18Z"
         },
         {
-          "id": "78a7d259d0395ec8ece4d7dc6f373b6c30cdf7e6",
-          "title": "Mistral Vibe：面向庞大代码库的编程智能体 / Mistral Vibe: The coding agent for chonky codebases",
-          "url": "https://mistral.ai/products/vibe",
+          "id": "efee57d32863c8a0c1b41d8645ce1a7dc877f59b",
+          "title": "“我比你更了解”：评估无声指令覆盖 / “I know better than you”: Evaluating silent instruction overrides",
+          "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-05T15:38:36Z"
+          "published_at": "2026-12-05T22:28:18Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5023,
-      "importance": 0.5023,
-      "importance_score": 0.5023,
+      "score": 0.4949,
+      "importance": 0.4949,
+      "importance_score": 0.4949,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7584,
+        "recency": 0.7171,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-05T15:38:36Z",
-      "latest_at": "2026-12-05T18:21:43.220000Z",
+      "earliest_at": "2026-12-05T22:28:18Z",
+      "latest_at": "2026-12-05T22:28:18Z",
       "primary_item": {
-        "id": "13f7a4cdf4ca92bf3e49658a177319a88a6b1c1f",
-        "title": "Mistral Vibe：面向庞大代码库的编程智能体",
-        "url": "https://mistral.ai/products/vibe",
-        "source": "mistral.ai",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_d1aa340a6435",
-      "title": "Alisahryar1 / 免费克劳德代码 / Alishahryar1 / free-claude-code",
-      "url": "https://github.com/Alishahryar1/free-claude-code",
-      "primary_url": "https://github.com/Alishahryar1/free-claude-code",
-      "source": "GitHub · Trending Today",
-      "source_name": "TopHub",
-      "sources": [
-        {
-          "id": "21e33b0fa8c7ca81df127bb133a5a23bb7fa2752",
-          "title": "Alisahryar1 / 免费克劳德代码 / Alishahryar1 / free-claude-code",
-          "url": "https://github.com/Alishahryar1/free-claude-code",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "7ad3cbe07d0ee3c125eaae99c56b832413b04759",
-          "title": "Alisahryar1 / 免费克劳德代码 / Alishahryar1 /      free-claude-code",
-          "url": "https://github.com/Alishahryar1/free-claude-code",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T16:54:11.430000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "GitHub · Trending Today",
-        "github"
-      ],
-      "items": [
-        {
-          "id": "21e33b0fa8c7ca81df127bb133a5a23bb7fa2752",
-          "title": "Alisahryar1 / 免费克劳德代码 / Alishahryar1 / free-claude-code",
-          "url": "https://github.com/Alishahryar1/free-claude-code",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "7ad3cbe07d0ee3c125eaae99c56b832413b04759",
-          "title": "Alisahryar1 / 免费克劳德代码 / Alishahryar1 /      free-claude-code",
-          "url": "https://github.com/Alishahryar1/free-claude-code",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T16:54:11.430000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5001,
-      "importance": 0.5001,
-      "importance_score": 0.5001,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7461,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-05T16:54:11.430000Z",
-      "latest_at": "2026-12-05T17:14:02.786831Z",
-      "primary_item": {
-        "id": "21e33b0fa8c7ca81df127bb133a5a23bb7fa2752",
-        "title": "Alisahryar1 / 免费克劳德代码 / Alishahryar1 / free-claude-code",
-        "url": "https://github.com/Alishahryar1/free-claude-code",
-        "source": "GitHub · Trending Today",
-        "source_name": "TopHub"
+        "id": "9106aad04da2dc8eec0599e87349413016889440",
+        "title": "“我比你更了解”：评估静默指令覆盖 – 15 个模型 / \"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+        "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
       }
     }
   ]
