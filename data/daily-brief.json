@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:43:48.814021Z",
+  "generated_at": "2026-12-11T16:17:45.653297Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -74,15 +74,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.8924,
-      "importance": 0.8924,
-      "importance_score": 0.8924,
+      "score": 0.8783,
+      "importance": 0.8783,
+      "importance_score": 0.8783,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.8689,
+        "recency": 0.7903,
         "story_heat": 0.5
       },
       "category": "official",
@@ -103,166 +103,126 @@
       }
     },
     {
-      "story_id": "story_cf110853a2fa",
-      "title": "Ai2 使用 Google Cloud TPU 训练下一代 Olmo 模型 / Training the next Olmo with Google Cloud TPUs",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "primary_url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "source": "Hugging Face Blog",
+      "story_id": "story_dd771960aa9c",
+      "title": "缓解电网拥堵 / Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "primary_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "source": "Google DeepMind",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "ba98fb80e1824e9db50ebc91f45cff4eb65b73fd",
-          "title": "Ai2 使用 Google Cloud TPU 训练下一代 Olmo 模型 / Training the next Olmo with Google Cloud TPUs",
-          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-          "source": "Hugging Face Blog",
+          "id": "937ae7273650b3616fb4adc277990bfb63219cbb",
+          "title": "缓解电网拥堵 / Easing power grid congestion",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+          "source": "Google DeepMind",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T15:05:52Z"
-        },
-        {
-          "id": "c4945669d7548b42985b993636c432f8e83d0312",
-          "title": "Ai2 使用 Google Cloud TPU 训练下一代 Olmo 模型",
-          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
+          "published_at": "2026-12-11T14:59:34Z"
         }
       ],
-      "source_count": 2,
+      "source_count": 1,
       "source_names": [
-        "Hugging Face Blog",
-        "Readhub · AI"
+        "Google DeepMind"
       ],
       "items": [
         {
-          "id": "ba98fb80e1824e9db50ebc91f45cff4eb65b73fd",
-          "title": "Ai2 使用 Google Cloud TPU 训练下一代 Olmo 模型 / Training the next Olmo with Google Cloud TPUs",
-          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-          "source": "Hugging Face Blog",
+          "id": "937ae7273650b3616fb4adc277990bfb63219cbb",
+          "title": "缓解电网拥堵 / Easing power grid congestion",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+          "source": "Google DeepMind",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T15:05:52Z"
-        },
-        {
-          "id": "c4945669d7548b42985b993636c432f8e83d0312",
-          "title": "Ai2 使用 Google Cloud TPU 训练下一代 Olmo 模型",
-          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
+          "published_at": "2026-12-11T14:59:34Z"
         }
       ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.8485,
-      "importance": 0.8485,
-      "importance_score": 0.8485,
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8406,
+      "importance": 0.8406,
+      "importance_score": 0.8406,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.98,
-        "recency": 0.7641,
-        "story_heat": 0.25
+        "ai_relevance": 0.87,
+        "recency": 0.9814,
+        "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "multi_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T15:05:52Z",
-      "latest_at": "2026-12-10T18:57:58.881576Z",
+      "earliest_at": "2026-12-11T14:59:34Z",
+      "latest_at": "2026-12-11T14:59:34Z",
       "primary_item": {
-        "id": "ba98fb80e1824e9db50ebc91f45cff4eb65b73fd",
-        "title": "Ai2 使用 Google Cloud TPU 训练下一代 Olmo 模型 / Training the next Olmo with Google Cloud TPUs",
-        "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-        "source": "Hugging Face Blog",
+        "id": "937ae7273650b3616fb4adc277990bfb63219cbb",
+        "title": "缓解电网拥堵 / Easing power grid congestion",
+        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+        "source": "Google DeepMind",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_6038bf24f14a",
-      "title": "OpenAI 承诺向旧金山住房加速基金提供最高 1 亿美元贷款 / Investing in San Francisco",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "primary_url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "source": "OpenAI News",
+      "story_id": "story_347d71f1c41d",
+      "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "primary_url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "e4100296cf76b9a09940d1c6c3447c6e8ec18b00",
-          "title": "OpenAI 承诺向旧金山住房加速基金提供最高 1 亿美元贷款 / Investing in San Francisco",
-          "url": "https://openai.com/index/investing-in-san-francisco-housing",
-          "source": "OpenAI News",
+          "id": "c9e3ded1020dfff4c17e43eb879e42021c0062c8",
+          "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T15:00:00Z"
-        },
-        {
-          "id": "35d046c94f77d526e61f58e8a366c8526f0cc41d",
-          "title": "OpenAI 承诺向旧金山住房加速基金提供最高 1 亿美元贷款",
-          "url": "https://openai.com/index/investing-in-san-francisco-housing",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
+          "published_at": "2026-12-11T00:00:00Z"
         }
       ],
-      "source_count": 2,
+      "source_count": 1,
       "source_names": [
-        "OpenAI News",
-        "Readhub · AI"
+        "Hugging Face Blog"
       ],
       "items": [
         {
-          "id": "e4100296cf76b9a09940d1c6c3447c6e8ec18b00",
-          "title": "OpenAI 承诺向旧金山住房加速基金提供最高 1 亿美元贷款 / Investing in San Francisco",
-          "url": "https://openai.com/index/investing-in-san-francisco-housing",
-          "source": "OpenAI News",
+          "id": "c9e3ded1020dfff4c17e43eb879e42021c0062c8",
+          "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T15:00:00Z"
-        },
-        {
-          "id": "35d046c94f77d526e61f58e8a366c8526f0cc41d",
-          "title": "OpenAI 承诺向旧金山住房加速基金提供最高 1 亿美元贷款",
-          "url": "https://openai.com/index/investing-in-san-francisco-housing",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
+          "published_at": "2026-12-11T00:00:00Z"
         }
       ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.8343,
-      "importance": 0.8343,
-      "importance_score": 0.8343,
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8223,
+      "importance": 0.8223,
+      "importance_score": 0.8223,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.763,
-        "story_heat": 0.25
+        "ai_relevance": 0.95,
+        "recency": 0.7903,
+        "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "multi_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T15:00:00Z",
-      "latest_at": "2026-12-10T18:57:58.881576Z",
+      "earliest_at": "2026-12-11T00:00:00Z",
+      "latest_at": "2026-12-11T00:00:00Z",
       "primary_item": {
-        "id": "e4100296cf76b9a09940d1c6c3447c6e8ec18b00",
-        "title": "OpenAI 承诺向旧金山住房加速基金提供最高 1 亿美元贷款 / Investing in San Francisco",
-        "url": "https://openai.com/index/investing-in-san-francisco-housing",
-        "source": "OpenAI News",
+        "id": "c9e3ded1020dfff4c17e43eb879e42021c0062c8",
+        "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+        "url": "https://huggingface.co/blog/hf-s3ream",
+        "source": "Hugging Face Blog",
         "source_name": "Official AI Updates"
       }
     },
@@ -301,15 +261,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8187,
-      "importance": 0.8187,
-      "importance_score": 0.8187,
+      "score": 0.8054,
+      "importance": 0.8054,
+      "importance_score": 0.8054,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8151,
+        "recency": 0.7414,
         "story_heat": 0.0
       },
       "category": "official",
@@ -363,15 +323,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.816,
-      "importance": 0.816,
-      "importance_score": 0.816,
+      "score": 0.8023,
+      "importance": 0.8023,
+      "importance_score": 0.8023,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8445,
+        "recency": 0.7681,
         "story_heat": 0.0
       },
       "category": "official",
@@ -387,68 +347,6 @@
         "title": "2026年5月 GitHub 安全事件最新进展 / Update on the May 2026 GitHub security incident",
         "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
         "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_2ec9060bd953",
-      "title": "准确、可靠的真实世界音频转录 / Accurate, robust transcription for real-world audio",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
-      "primary_url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
-      "source": "Google DeepMind",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "a9a529dcd98650f7f568cdb5d3e7c3adfd13029e",
-          "title": "准确、可靠的真实世界音频转录 / Accurate, robust transcription for real-world audio",
-          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
-          "source": "Google DeepMind",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T17:06:40Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google DeepMind"
-      ],
-      "items": [
-        {
-          "id": "a9a529dcd98650f7f568cdb5d3e7c3adfd13029e",
-          "title": "准确、可靠的真实世界音频转录 / Accurate, robust transcription for real-world audio",
-          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
-          "source": "Google DeepMind",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T17:06:40Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8056,
-      "importance": 0.8056,
-      "importance_score": 0.8056,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7866,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T17:06:40Z",
-      "latest_at": "2026-12-10T17:06:40Z",
-      "primary_item": {
-        "id": "a9a529dcd98650f7f568cdb5d3e7c3adfd13029e",
-        "title": "准确、可靠的真实世界音频转录 / Accurate, robust transcription for real-world audio",
-        "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
-        "source": "Google DeepMind",
         "source_name": "Official AI Updates"
       }
     },
@@ -487,15 +385,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8054,
-      "importance": 0.8054,
-      "importance_score": 0.8054,
+      "score": 0.7926,
+      "importance": 0.7926,
+      "importance_score": 0.7926,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7854,
+        "recency": 0.7143,
         "story_heat": 0.0
       },
       "category": "official",
@@ -515,21 +413,21 @@
       }
     },
     {
-      "story_id": "story_d144f5d457de",
-      "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "primary_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "story_id": "story_51f2b3cffcab",
+      "title": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？ / Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "primary_url": "https://huggingface.co/blog/training-swarms-part-2",
       "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "2bb889d26c9808c6b691f930a9aed94655d3ca72",
-          "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
-          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "id": "b90e249ec1723335395375dac52a0d68276e48d3",
+          "title": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？ / Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+          "url": "https://huggingface.co/blog/training-swarms-part-2",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T19:15:09Z"
+          "published_at": "2026-12-11T00:00:00Z"
         }
       ],
       "source_count": 1,
@@ -538,26 +436,26 @@
       ],
       "items": [
         {
-          "id": "2bb889d26c9808c6b691f930a9aed94655d3ca72",
-          "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
-          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "id": "b90e249ec1723335395375dac52a0d68276e48d3",
+          "title": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？ / Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+          "url": "https://huggingface.co/blog/training-swarms-part-2",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T19:15:09Z"
+          "published_at": "2026-12-11T00:00:00Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.826,
-      "importance": 0.826,
-      "importance_score": 0.826,
+      "score": 0.8223,
+      "importance": 0.8223,
+      "importance_score": 0.8223,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8113,
+        "recency": 0.7903,
         "story_heat": 0.0
       },
       "category": "official",
@@ -566,12 +464,12 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T19:15:09Z",
-      "latest_at": "2026-12-10T19:15:09Z",
+      "earliest_at": "2026-12-11T00:00:00Z",
+      "latest_at": "2026-12-11T00:00:00Z",
       "primary_item": {
-        "id": "2bb889d26c9808c6b691f930a9aed94655d3ca72",
-        "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
-        "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+        "id": "b90e249ec1723335395375dac52a0d68276e48d3",
+        "title": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？ / Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+        "url": "https://huggingface.co/blog/training-swarms-part-2",
         "source": "Hugging Face Blog",
         "source_name": "Official AI Updates"
       }
@@ -611,15 +509,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8153,
-      "importance": 0.8153,
-      "importance_score": 0.8153,
+      "score": 0.8024,
+      "importance": 0.8024,
+      "importance_score": 0.8024,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7962,
+        "recency": 0.7242,
         "story_heat": 0.0
       },
       "category": "official",
@@ -639,49 +537,49 @@
       }
     },
     {
-      "story_id": "story_26704865ba4f",
-      "title": "尊重人权捍卫者 / Honoring human rights defenders",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "primary_url": "https://openai.com/index/honoring-human-rights-defenders",
-      "source": "OpenAI News",
+      "story_id": "story_2ec9060bd953",
+      "title": "准确、可靠的真实世界音频转录 / Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+      "primary_url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+      "source": "Google DeepMind",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "d9aafcb67a333f25e998c709880340e27d826b37",
-          "title": "尊重人权捍卫者 / Honoring human rights defenders",
-          "url": "https://openai.com/index/honoring-human-rights-defenders",
-          "source": "OpenAI News",
+          "id": "a9a529dcd98650f7f568cdb5d3e7c3adfd13029e",
+          "title": "准确、可靠的真实世界音频转录 / Accurate, robust transcription for real-world audio",
+          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+          "source": "Google DeepMind",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T14:00:00Z"
+          "published_at": "2026-12-10T17:06:40Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "OpenAI News"
+        "Google DeepMind"
       ],
       "items": [
         {
-          "id": "d9aafcb67a333f25e998c709880340e27d826b37",
-          "title": "尊重人权捍卫者 / Honoring human rights defenders",
-          "url": "https://openai.com/index/honoring-human-rights-defenders",
-          "source": "OpenAI News",
+          "id": "a9a529dcd98650f7f568cdb5d3e7c3adfd13029e",
+          "title": "准确、可靠的真实世界音频转录 / Accurate, robust transcription for real-world audio",
+          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+          "source": "Google DeepMind",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T14:00:00Z"
+          "published_at": "2026-12-10T17:06:40Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8074,
-      "importance": 0.8074,
-      "importance_score": 0.8074,
+      "score": 0.7928,
+      "importance": 0.7928,
+      "importance_score": 0.7928,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7521,
+        "ai_relevance": 0.87,
+        "recency": 0.7155,
         "story_heat": 0.0
       },
       "category": "official",
@@ -690,13 +588,13 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T14:00:00Z",
-      "latest_at": "2026-12-10T14:00:00Z",
+      "earliest_at": "2026-12-10T17:06:40Z",
+      "latest_at": "2026-12-10T17:06:40Z",
       "primary_item": {
-        "id": "d9aafcb67a333f25e998c709880340e27d826b37",
-        "title": "尊重人权捍卫者 / Honoring human rights defenders",
-        "url": "https://openai.com/index/honoring-human-rights-defenders",
-        "source": "OpenAI News",
+        "id": "a9a529dcd98650f7f568cdb5d3e7c3adfd13029e",
+        "title": "准确、可靠的真实世界音频转录 / Accurate, robust transcription for real-world audio",
+        "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+        "source": "Google DeepMind",
         "source_name": "Official AI Updates"
       }
     },
@@ -735,15 +633,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8054,
-      "importance": 0.8054,
-      "importance_score": 0.8054,
+      "score": 0.7926,
+      "importance": 0.7926,
+      "importance_score": 0.7926,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7854,
+        "recency": 0.7143,
         "story_heat": 0.0
       },
       "category": "official",
@@ -763,49 +661,49 @@
       }
     },
     {
-      "story_id": "story_309d0c9ecfc1",
-      "title": "AlphaFold Kinome：绘制细胞内部线路图 / AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
-      "primary_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
-      "source": "Google DeepMind",
+      "story_id": "story_d144f5d457de",
+      "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "primary_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "936af501cac55a25b259cef12be4e9177a299143",
-          "title": "AlphaFold Kinome：绘制细胞内部线路图 / AlphaFold Kinome: Mapping the internal wiring of the cell",
-          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
-          "source": "Google DeepMind",
+          "id": "2bb889d26c9808c6b691f930a9aed94655d3ca72",
+          "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T13:59:25Z"
+          "published_at": "2026-12-10T19:15:09Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Google DeepMind"
+        "Hugging Face Blog"
       ],
       "items": [
         {
-          "id": "936af501cac55a25b259cef12be4e9177a299143",
-          "title": "AlphaFold Kinome：绘制细胞内部线路图 / AlphaFold Kinome: Mapping the internal wiring of the cell",
-          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
-          "source": "Google DeepMind",
+          "id": "2bb889d26c9808c6b691f930a9aed94655d3ca72",
+          "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T13:59:25Z"
+          "published_at": "2026-12-10T19:15:09Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7994,
-      "importance": 0.7994,
-      "importance_score": 0.7994,
+      "score": 0.8128,
+      "importance": 0.8128,
+      "importance_score": 0.8128,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.752,
+        "ai_relevance": 0.95,
+        "recency": 0.7379,
         "story_heat": 0.0
       },
       "category": "official",
@@ -814,13 +712,13 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T13:59:25Z",
-      "latest_at": "2026-12-10T13:59:25Z",
+      "earliest_at": "2026-12-10T19:15:09Z",
+      "latest_at": "2026-12-10T19:15:09Z",
       "primary_item": {
-        "id": "936af501cac55a25b259cef12be4e9177a299143",
-        "title": "AlphaFold Kinome：绘制细胞内部线路图 / AlphaFold Kinome: Mapping the internal wiring of the cell",
-        "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
-        "source": "Google DeepMind",
+        "id": "2bb889d26c9808c6b691f930a9aed94655d3ca72",
+        "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
+        "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+        "source": "Hugging Face Blog",
         "source_name": "Official AI Updates"
       }
     },
@@ -859,15 +757,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7513,
+      "importance": 0.7513,
+      "importance_score": 0.7513,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9095,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -883,68 +781,6 @@
         "url": "https://www.aibase.com/news/32847",
         "source": "AIbase",
         "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_ce12b257dd3a",
-      "title": "为什么开放模型很重要，以及团队何时应该定制它们 / Why Open Models Matter, and When Should Teams Customize Them",
-      "url": "https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models",
-      "primary_url": "https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "1a5d95e385ca763f4fd0a670e03e0c8948442731",
-          "title": "为什么开放模型很重要，以及团队何时应该定制它们 / Why Open Models Matter, and When Should Teams Customize Them",
-          "url": "https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T18:37:56Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "1a5d95e385ca763f4fd0a670e03e0c8948442731",
-          "title": "为什么开放模型很重要，以及团队何时应该定制它们 / Why Open Models Matter, and When Should Teams Customize Them",
-          "url": "https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T18:37:56Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8247,
-      "importance": 0.8247,
-      "importance_score": 0.8247,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.8041,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T18:37:56Z",
-      "latest_at": "2026-12-10T18:37:56Z",
-      "primary_item": {
-        "id": "1a5d95e385ca763f4fd0a670e03e0c8948442731",
-        "title": "为什么开放模型很重要，以及团队何时应该定制它们 / Why Open Models Matter, and When Should Teams Customize Them",
-        "url": "https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
       }
     },
     {
@@ -982,15 +818,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8148,
-      "importance": 0.8148,
-      "importance_score": 0.8148,
+      "score": 0.8019,
+      "importance": 0.8019,
+      "importance_score": 0.8019,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7934,
+        "recency": 0.7216,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1044,15 +880,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8054,
-      "importance": 0.8054,
-      "importance_score": 0.8054,
+      "score": 0.7926,
+      "importance": 0.7926,
+      "importance_score": 0.7926,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7854,
+        "recency": 0.7143,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1072,49 +908,49 @@
       }
     },
     {
-      "story_id": "story_869e6acd58c4",
-      "title": "Additional privacy information for Australian users",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "primary_url": "https://openai.com/policies/au-privacy-information",
-      "source": "OpenAI News",
+      "story_id": "story_ce12b257dd3a",
+      "title": "为什么开放模型很重要，以及团队何时应该定制它们 / Why Open Models Matter, and When Should Teams Customize Them",
+      "url": "https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models",
+      "primary_url": "https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models",
+      "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "b94c68d633a79bf7edc6920c76b99b5e9e6658a3",
-          "title": "Additional privacy information for Australian users",
-          "url": "https://openai.com/policies/au-privacy-information",
-          "source": "OpenAI News",
+          "id": "1a5d95e385ca763f4fd0a670e03e0c8948442731",
+          "title": "为什么开放模型很重要，以及团队何时应该定制它们 / Why Open Models Matter, and When Should Teams Customize Them",
+          "url": "https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models",
+          "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T12:00:00Z"
+          "published_at": "2026-12-10T18:37:56Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "OpenAI News"
+        "Hugging Face Blog"
       ],
       "items": [
         {
-          "id": "b94c68d633a79bf7edc6920c76b99b5e9e6658a3",
-          "title": "Additional privacy information for Australian users",
-          "url": "https://openai.com/policies/au-privacy-information",
-          "source": "OpenAI News",
+          "id": "1a5d95e385ca763f4fd0a670e03e0c8948442731",
+          "title": "为什么开放模型很重要，以及团队何时应该定制它们 / Why Open Models Matter, and When Should Teams Customize Them",
+          "url": "https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models",
+          "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T12:00:00Z"
+          "published_at": "2026-12-10T18:37:56Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8035,
-      "importance": 0.8035,
-      "importance_score": 0.8035,
+      "score": 0.8116,
+      "importance": 0.8116,
+      "importance_score": 0.8116,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7307,
+        "ai_relevance": 0.95,
+        "recency": 0.7314,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1123,13 +959,13 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T12:00:00Z",
-      "latest_at": "2026-12-10T12:00:00Z",
+      "earliest_at": "2026-12-10T18:37:56Z",
+      "latest_at": "2026-12-10T18:37:56Z",
       "primary_item": {
-        "id": "b94c68d633a79bf7edc6920c76b99b5e9e6658a3",
-        "title": "Additional privacy information for Australian users",
-        "url": "https://openai.com/policies/au-privacy-information",
-        "source": "OpenAI News",
+        "id": "1a5d95e385ca763f4fd0a670e03e0c8948442731",
+        "title": "为什么开放模型很重要，以及团队何时应该定制它们 / Why Open Models Matter, and When Should Teams Customize Them",
+        "url": "https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models",
+        "source": "Hugging Face Blog",
         "source_name": "Official AI Updates"
       }
     },
@@ -1168,15 +1004,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7513,
+      "importance": 0.7513,
+      "importance_score": 0.7513,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9095,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1229,15 +1065,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.811,
-      "importance": 0.811,
-      "importance_score": 0.811,
+      "score": 0.7977,
+      "importance": 0.7977,
+      "importance_score": 0.7977,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8168,
+        "recency": 0.7429,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1257,49 +1093,110 @@
       }
     },
     {
-      "story_id": "story_1db7d8237c51",
-      "title": "我们与农业局合作支持美国农民 / Our work with the Farm Bureau to support U.S. farmers",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
-      "primary_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
-      "source": "Google AI Blog",
-      "source_name": "Official AI Updates",
+      "story_id": "story_1706f500534a",
+      "title": "Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险",
+      "url": "https://www.aibase.com/news/32849",
+      "primary_url": "https://www.aibase.com/news/32849",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "fc069b1dc7c0aa3981d262c9a362cfecbb0424dc",
-          "title": "我们与农业局合作支持美国农民 / Our work with the Farm Bureau to support U.S. farmers",
-          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T16:00:00Z"
+          "id": "ea13140c9af4b4513ef48fbd0c13db88f53bffdb",
+          "title": "Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险",
+          "url": "https://www.aibase.com/news/32849",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-11T09:43:48.814021Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Google AI Blog"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "fc069b1dc7c0aa3981d262c9a362cfecbb0424dc",
-          "title": "我们与农业局合作支持美国农民 / Our work with the Farm Bureau to support U.S. farmers",
-          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T16:00:00Z"
+          "id": "ea13140c9af4b4513ef48fbd0c13db88f53bffdb",
+          "title": "Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险",
+          "url": "https://www.aibase.com/news/32849",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-11T09:43:48.814021Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8033,
-      "importance": 0.8033,
-      "importance_score": 0.8033,
+      "score": 0.7513,
+      "importance": 0.7513,
+      "importance_score": 0.7513,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9095,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-11T09:43:48.814021Z",
+      "latest_at": "2026-12-11T09:43:48.814021Z",
+      "primary_item": {
+        "id": "ea13140c9af4b4513ef48fbd0c13db88f53bffdb",
+        "title": "Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险",
+        "url": "https://www.aibase.com/news/32849",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_0624e1c040b9",
+      "title": "问题工件现在普遍可用 / Issue artifacts are now generally available",
+      "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "1009abb03ff16fc6960b520978f59dfb23851103",
+          "title": "问题工件现在普遍可用 / Issue artifacts are now generally available",
+          "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T18:37:50Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "1009abb03ff16fc6960b520978f59dfb23851103",
+          "title": "问题工件现在普遍可用 / Issue artifacts are now generally available",
+          "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T18:37:50Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7956,
+      "importance": 0.7956,
+      "importance_score": 0.7956,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7741,
+        "recency": 0.7314,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1308,14 +1205,75 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T16:00:00Z",
-      "latest_at": "2026-12-10T16:00:00Z",
+      "earliest_at": "2026-12-10T18:37:50Z",
+      "latest_at": "2026-12-10T18:37:50Z",
       "primary_item": {
-        "id": "fc069b1dc7c0aa3981d262c9a362cfecbb0424dc",
-        "title": "我们与农业局合作支持美国农民 / Our work with the Farm Bureau to support U.S. farmers",
-        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
-        "source": "Google AI Blog",
+        "id": "1009abb03ff16fc6960b520978f59dfb23851103",
+        "title": "问题工件现在普遍可用 / Issue artifacts are now generally available",
+        "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga",
+        "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_889deb873f93",
+      "title": "Meta FAIR发布脑感知解码器，读取30秒fMRI脑信号即可重建视听与对话",
+      "url": "https://www.aibase.com/news/32846",
+      "primary_url": "https://www.aibase.com/news/32846",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "ac5661c2d4fcce7d1e764d99ea15e743ee9e4e94",
+          "title": "Meta FAIR发布脑感知解码器，读取30秒fMRI脑信号即可重建视听与对话",
+          "url": "https://www.aibase.com/news/32846",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-11T09:43:48.814021Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "ac5661c2d4fcce7d1e764d99ea15e743ee9e4e94",
+          "title": "Meta FAIR发布脑感知解码器，读取30秒fMRI脑信号即可重建视听与对话",
+          "url": "https://www.aibase.com/news/32846",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-11T09:43:48.814021Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7513,
+      "importance": 0.7513,
+      "importance_score": 0.7513,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9095,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-11T09:43:48.814021Z",
+      "latest_at": "2026-12-11T09:43:48.814021Z",
+      "primary_item": {
+        "id": "ac5661c2d4fcce7d1e764d99ea15e743ee9e4e94",
+        "title": "Meta FAIR发布脑感知解码器，读取30秒fMRI脑信号即可重建视听与对话",
+        "url": "https://www.aibase.com/news/32846",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     }
   ]
