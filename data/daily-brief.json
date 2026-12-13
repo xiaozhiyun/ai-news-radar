@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13T07:35:15.280481Z",
+  "generated_at": "2026-12-13T14:21:11.646701Z",
   "window_hours": 24,
-  "total_items": 20,
+  "total_items": 16,
   "items": [
     {
       "story_id": "story_edd0991a2df6",
@@ -38,15 +38,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8248,
-      "importance": 0.8248,
-      "importance_score": 0.8248,
+      "score": 0.8106,
+      "importance": 0.8106,
+      "importance_score": 0.8106,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.849,
+        "recency": 0.7699,
         "story_heat": 0.0
       },
       "category": "official",
@@ -100,21 +100,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7597,
-      "importance": 0.7597,
-      "importance_score": 0.7597,
+      "score": 0.7437,
+      "importance": 0.7437,
+      "importance_score": 0.7437,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9563,
+        "recency": 0.8673,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-13T04:29:36Z",
       "latest_at": "2026-12-13T04:29:36Z",
@@ -124,6 +123,157 @@
         "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-13-ai-deep-signals-weekly-2026-w50",
         "source": "Daily Digest",
         "source_name": "AI HubToday"
+      }
+    },
+    {
+      "story_id": "story_2df82173bb28",
+      "title": "让 AI 写代码，最怕它一上来就动手，做偏了还说“测试全通过”。作者把 Lauren Tan 土豆姐的 AI 编程经验拆成 8 个做法，还附上了可直接复用的指令。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+      "primary_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+      "source": "社区更新 · 2026-12-12",
+      "source_name": "WaytoAGI",
+      "sources": [
+        {
+          "id": "1938adafb837fd5645789e855dcfacee45742bf6",
+          "title": "让 AI 写代码，最怕它一上来就动手，做偏了还说“测试全通过”。作者把 Lauren Tan 土豆姐的 AI 编程经验拆成 8 个做法，还附上了可直接复用的指令。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-12",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-13T14:21:11.646701Z"
+        },
+        {
+          "id": "cafa8f071e1350f0200fd43c89b1fac2e261a3d4",
+          "title": "AI 工具站上线了，想让第一批用户找到你，却卡在筛目录、重复填表、投完还得挨个查？作者对比了手投、外包和用通用 AI 代填的坑，适合刚把产品推向海外的独立开发者做参考。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-11",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-12T15:31:40.695639Z"
+        },
+        {
+          "id": "f55f0ab281e39d3bde3cdde71fd7231f2e7f37a7",
+          "title": "AI 生成的角色单看挺像像素画，放进游戏里却边缘发糊，跟背景也不像同一个画风？这篇文章用改造前后的对比图，拆解了 8 条像素风规则，适合第一次用 AI 做像素游戏、想把画面做得更统一的朋友做参考。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-11",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-12T15:31:40.695639Z"
+        },
+        {
+          "id": "4995d8347485b0136ee177b6d0679928c43173e8",
+          "title": "Midjourney 发布了 v9，选择持续深耕审美，牺牲一部分细节精度，走出独特路线。汗青这篇思考或许能帮你看懂不同图像模型的取舍逻辑，理解审美在 AI 产品里稀缺的价值。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-11",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-12T15:31:40.695639Z"
+        },
+        {
+          "id": "91f5c7ee9a7644e8ec3c1ce34b250528d2ac81b3",
+          "title": "OpenAI 在 2026 年 12 月 11 日发布 GPT-6.3 Astra。我们把新能力、价格和社区实测的案例整理到了一起。如果你正考虑拿它做开发或内容创作，可以先看看。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-11",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-12T15:31:40.695639Z"
+        },
+        {
+          "id": "ce853f2401c4ff42bc88d251b63a5106335e1a01",
+          "title": "你是否也遇到过AI Agent一做长任务就反复翻文件、忘了查过什么的问题？文中结合实测案例解释了为什么删得勤反而可能增加成本。下次如果遇到长任务掉链子，可以先看看哪些信息要随手可见、哪些按需查回，再决定怎么压缩。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-11",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-12T15:31:40.695639Z"
+        }
+      ],
+      "source_count": 6,
+      "source_names": [
+        "社区更新 · 2026-12-11",
+        "社区更新 · 2026-12-12"
+      ],
+      "items": [
+        {
+          "id": "1938adafb837fd5645789e855dcfacee45742bf6",
+          "title": "让 AI 写代码，最怕它一上来就动手，做偏了还说“测试全通过”。作者把 Lauren Tan 土豆姐的 AI 编程经验拆成 8 个做法，还附上了可直接复用的指令。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-12",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-13T14:21:11.646701Z"
+        },
+        {
+          "id": "cafa8f071e1350f0200fd43c89b1fac2e261a3d4",
+          "title": "AI 工具站上线了，想让第一批用户找到你，却卡在筛目录、重复填表、投完还得挨个查？作者对比了手投、外包和用通用 AI 代填的坑，适合刚把产品推向海外的独立开发者做参考。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-11",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-12T15:31:40.695639Z"
+        },
+        {
+          "id": "f55f0ab281e39d3bde3cdde71fd7231f2e7f37a7",
+          "title": "AI 生成的角色单看挺像像素画，放进游戏里却边缘发糊，跟背景也不像同一个画风？这篇文章用改造前后的对比图，拆解了 8 条像素风规则，适合第一次用 AI 做像素游戏、想把画面做得更统一的朋友做参考。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-11",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-12T15:31:40.695639Z"
+        },
+        {
+          "id": "4995d8347485b0136ee177b6d0679928c43173e8",
+          "title": "Midjourney 发布了 v9，选择持续深耕审美，牺牲一部分细节精度，走出独特路线。汗青这篇思考或许能帮你看懂不同图像模型的取舍逻辑，理解审美在 AI 产品里稀缺的价值。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-11",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-12T15:31:40.695639Z"
+        },
+        {
+          "id": "91f5c7ee9a7644e8ec3c1ce34b250528d2ac81b3",
+          "title": "OpenAI 在 2026 年 12 月 11 日发布 GPT-6.3 Astra。我们把新能力、价格和社区实测的案例整理到了一起。如果你正考虑拿它做开发或内容创作，可以先看看。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-11",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-12T15:31:40.695639Z"
+        },
+        {
+          "id": "ce853f2401c4ff42bc88d251b63a5106335e1a01",
+          "title": "你是否也遇到过AI Agent一做长任务就反复翻文件、忘了查过什么的问题？文中结合实测案例解释了为什么删得勤反而可能增加成本。下次如果遇到长任务掉链子，可以先看看哪些信息要随手可见、哪些按需查回，再决定怎么压缩。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-11",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-12T15:31:40.695639Z"
+        }
+      ],
+      "item_count": 6,
+      "duplicate_count": 6,
+      "score": 0.6692,
+      "importance": 0.6692,
+      "importance_score": 0.6692,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 1.0
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-12T15:31:40.695639Z",
+      "latest_at": "2026-12-13T14:21:11.646701Z",
+      "primary_item": {
+        "id": "1938adafb837fd5645789e855dcfacee45742bf6",
+        "title": "让 AI 写代码，最怕它一上来就动手，做偏了还说“测试全通过”。作者把 Lauren Tan 土豆姐的 AI 编程经验拆成 8 个做法，还附上了可直接复用的指令。",
+        "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+        "source": "社区更新 · 2026-12-12",
+        "source_name": "WaytoAGI"
       }
     },
     {
@@ -199,15 +349,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.653,
-      "importance": 0.653,
-      "importance_score": 0.653,
+      "score": 0.6394,
+      "importance": 0.6394,
+      "importance_score": 0.6394,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.5688,
         "source_tier": 0.58,
         "ai_relevance": 0.79,
-        "recency": 0.8155,
+        "recency": 0.7396,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -222,138 +372,6 @@
         "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
         "source": "TechCrunch AI",
         "source_name": "Curated Media"
-      }
-    },
-    {
-      "story_id": "story_2df82173bb28",
-      "title": "AI 工具站上线了，想让第一批用户找到你，却卡在筛目录、重复填表、投完还得挨个查？作者对比了手投、外包和用通用 AI 代填的坑，适合刚把产品推向海外的独立开发者做参考。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-      "primary_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-      "source": "社区更新 · 2026-12-11",
-      "source_name": "WaytoAGI",
-      "sources": [
-        {
-          "id": "cafa8f071e1350f0200fd43c89b1fac2e261a3d4",
-          "title": "AI 工具站上线了，想让第一批用户找到你，却卡在筛目录、重复填表、投完还得挨个查？作者对比了手投、外包和用通用 AI 代填的坑，适合刚把产品推向海外的独立开发者做参考。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-11",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-12T15:31:40.695639Z"
-        },
-        {
-          "id": "f55f0ab281e39d3bde3cdde71fd7231f2e7f37a7",
-          "title": "AI 生成的角色单看挺像像素画，放进游戏里却边缘发糊，跟背景也不像同一个画风？这篇文章用改造前后的对比图，拆解了 8 条像素风规则，适合第一次用 AI 做像素游戏、想把画面做得更统一的朋友做参考。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-11",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-12T15:31:40.695639Z"
-        },
-        {
-          "id": "4995d8347485b0136ee177b6d0679928c43173e8",
-          "title": "Midjourney 发布了 v9，选择持续深耕审美，牺牲一部分细节精度，走出独特路线。汗青这篇思考或许能帮你看懂不同图像模型的取舍逻辑，理解审美在 AI 产品里稀缺的价值。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-11",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-12T15:31:40.695639Z"
-        },
-        {
-          "id": "91f5c7ee9a7644e8ec3c1ce34b250528d2ac81b3",
-          "title": "OpenAI 在 2026 年 12 月 11 日发布 GPT-6.3 Astra。我们把新能力、价格和社区实测的案例整理到了一起。如果你正考虑拿它做开发或内容创作，可以先看看。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-11",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-12T15:31:40.695639Z"
-        },
-        {
-          "id": "ce853f2401c4ff42bc88d251b63a5106335e1a01",
-          "title": "你是否也遇到过AI Agent一做长任务就反复翻文件、忘了查过什么的问题？文中结合实测案例解释了为什么删得勤反而可能增加成本。下次如果遇到长任务掉链子，可以先看看哪些信息要随手可见、哪些按需查回，再决定怎么压缩。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-11",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-12T15:31:40.695639Z"
-        }
-      ],
-      "source_count": 5,
-      "source_names": [
-        "社区更新 · 2026-12-11"
-      ],
-      "items": [
-        {
-          "id": "cafa8f071e1350f0200fd43c89b1fac2e261a3d4",
-          "title": "AI 工具站上线了，想让第一批用户找到你，却卡在筛目录、重复填表、投完还得挨个查？作者对比了手投、外包和用通用 AI 代填的坑，适合刚把产品推向海外的独立开发者做参考。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-11",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-12T15:31:40.695639Z"
-        },
-        {
-          "id": "f55f0ab281e39d3bde3cdde71fd7231f2e7f37a7",
-          "title": "AI 生成的角色单看挺像像素画，放进游戏里却边缘发糊，跟背景也不像同一个画风？这篇文章用改造前后的对比图，拆解了 8 条像素风规则，适合第一次用 AI 做像素游戏、想把画面做得更统一的朋友做参考。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-11",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-12T15:31:40.695639Z"
-        },
-        {
-          "id": "4995d8347485b0136ee177b6d0679928c43173e8",
-          "title": "Midjourney 发布了 v9，选择持续深耕审美，牺牲一部分细节精度，走出独特路线。汗青这篇思考或许能帮你看懂不同图像模型的取舍逻辑，理解审美在 AI 产品里稀缺的价值。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-11",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-12T15:31:40.695639Z"
-        },
-        {
-          "id": "91f5c7ee9a7644e8ec3c1ce34b250528d2ac81b3",
-          "title": "OpenAI 在 2026 年 12 月 11 日发布 GPT-6.3 Astra。我们把新能力、价格和社区实测的案例整理到了一起。如果你正考虑拿它做开发或内容创作，可以先看看。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-11",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-12T15:31:40.695639Z"
-        },
-        {
-          "id": "ce853f2401c4ff42bc88d251b63a5106335e1a01",
-          "title": "你是否也遇到过AI Agent一做长任务就反复翻文件、忘了查过什么的问题？文中结合实测案例解释了为什么删得勤反而可能增加成本。下次如果遇到长任务掉链子，可以先看看哪些信息要随手可见、哪些按需查回，再决定怎么压缩。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-11",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-12T15:31:40.695639Z"
-        }
-      ],
-      "item_count": 5,
-      "duplicate_count": 5,
-      "score": 0.6319,
-      "importance": 0.6319,
-      "importance_score": 0.6319,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.793,
-        "story_heat": 1.0
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-12T15:31:40.695639Z",
-      "latest_at": "2026-12-12T15:31:40.695639Z",
-      "primary_item": {
-        "id": "cafa8f071e1350f0200fd43c89b1fac2e261a3d4",
-        "title": "AI 工具站上线了，想让第一批用户找到你，却卡在筛目录、重复填表、投完还得挨个查？作者对比了手投、外包和用通用 AI 代填的坑，适合刚把产品推向海外的独立开发者做参考。",
-        "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-        "source": "社区更新 · 2026-12-11",
-        "source_name": "WaytoAGI"
       }
     },
     {
@@ -390,11 +408,21 @@
           "source_name": "NewsNow",
           "site_id": "newsnow",
           "published_at": "2026-12-12T22:48:46Z"
+        },
+        {
+          "id": "78c79dbf31c014547337d80081dd7ef25466b0b4",
+          "title": "OpenAI 对广义黎曼假设的证明通过了 Lean 检查 / The extended Riemann hypothesis",
+          "url": "https://math.mit.edu/~drew/erh",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-12T22:48:46Z"
         }
       ],
-      "source_count": 3,
+      "source_count": 4,
       "source_names": [
         "Hacker News",
+        "Hacker News · 24h最热",
         "hackernews",
         "math.mit.edu"
       ],
@@ -425,20 +453,29 @@
           "source_name": "NewsNow",
           "site_id": "newsnow",
           "published_at": "2026-12-12T22:48:46Z"
+        },
+        {
+          "id": "78c79dbf31c014547337d80081dd7ef25466b0b4",
+          "title": "OpenAI 对广义黎曼假设的证明通过了 Lean 检查 / The extended Riemann hypothesis",
+          "url": "https://math.mit.edu/~drew/erh",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-12T22:48:46Z"
         }
       ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5543,
-      "importance": 0.5543,
-      "importance_score": 0.5543,
+      "item_count": 4,
+      "duplicate_count": 4,
+      "score": 0.5641,
+      "importance": 0.5641,
+      "importance_score": 0.5641,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9083,
-        "story_heat": 0.5
+        "recency": 0.8237,
+        "story_heat": 0.75
       },
       "category": "multi_source",
       "reasons": [
@@ -455,98 +492,237 @@
       }
     },
     {
-      "story_id": "story_a52eae059359",
-      "title": "一名工程师让 AI 代理代他运营 Hinge 个人资料 48 小时。它帮他获得了 49 个匹配，但有 2 名女性识破了。 - Business Insider",
-      "url": "https://www.businessinsider.com/engineer-built-ai-agent-run-hinge-dating-profile-matches-2026-12",
-      "primary_url": "https://www.businessinsider.com/engineer-built-ai-agent-run-hinge-dating-profile-matches-2026-12",
+      "story_id": "story_9eb0b2fa15a1",
+      "title": "AlexsJones / llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "primary_url": "https://github.com/AlexsJones/llmfit",
+      "source": "GitHub · Trending Today",
+      "source_name": "TopHub",
+      "sources": [
+        {
+          "id": "027d3412f4073a3f46ace586c754056dd2af7009",
+          "title": "AlexsJones / llmfit",
+          "url": "https://github.com/AlexsJones/llmfit",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "69e96b91552f5a09de216d4948aab174a73d92c3",
+          "title": "AlexsJones /      llmfit",
+          "url": "https://github.com/AlexsJones/llmfit",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-13T14:01:20.782000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub · Trending Today",
+        "github"
+      ],
+      "items": [
+        {
+          "id": "027d3412f4073a3f46ace586c754056dd2af7009",
+          "title": "AlexsJones / llmfit",
+          "url": "https://github.com/AlexsJones/llmfit",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "69e96b91552f5a09de216d4948aab174a73d92c3",
+          "title": "AlexsJones /      llmfit",
+          "url": "https://github.com/AlexsJones/llmfit",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-13T14:01:20.782000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5458,
+      "importance": 0.5458,
+      "importance_score": 0.5458,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-13T14:01:20.782000Z",
+      "latest_at": "2026-12-13T14:21:11.646701Z",
+      "primary_item": {
+        "id": "027d3412f4073a3f46ace586c754056dd2af7009",
+        "title": "AlexsJones / llmfit",
+        "url": "https://github.com/AlexsJones/llmfit",
+        "source": "GitHub · Trending Today",
+        "source_name": "TopHub"
+      }
+    },
+    {
+      "story_id": "story_7867e0c9538a",
+      "title": "错题本系列1 ——做了二十年 ERP， 我给高三孩子写了个 AI 错题工具",
+      "url": "https://juejin.cn/post/7717591358976229419",
+      "primary_url": "https://juejin.cn/post/7717591358976229419",
+      "source": "掘金 · 人工智能本周最热",
+      "source_name": "TopHub",
+      "sources": [
+        {
+          "id": "106386424d338be17021563262e160dd829357d1",
+          "title": "错题本系列1 ——做了二十年 ERP， 我给高三孩子写了个 AI 错题工具",
+          "url": "https://juejin.cn/post/7717591358976229419",
+          "source": "掘金 · 人工智能本周最热",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "22a568ec9e7b39ed3c816a78e3fe385310e6d269",
+          "title": "做了二十年 ERP， 我给高三孩子写了个 AI 错题工具",
+          "url": "https://juejin.cn/post/7717591358976229419",
+          "source": "掘金 · 人工智能本周最热",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "掘金 · 人工智能本周最热"
+      ],
+      "items": [
+        {
+          "id": "106386424d338be17021563262e160dd829357d1",
+          "title": "错题本系列1 ——做了二十年 ERP， 我给高三孩子写了个 AI 错题工具",
+          "url": "https://juejin.cn/post/7717591358976229419",
+          "source": "掘金 · 人工智能本周最热",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "22a568ec9e7b39ed3c816a78e3fe385310e6d269",
+          "title": "做了二十年 ERP， 我给高三孩子写了个 AI 错题工具",
+          "url": "https://juejin.cn/post/7717591358976229419",
+          "source": "掘金 · 人工智能本周最热",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5458,
+      "importance": 0.5458,
+      "importance_score": 0.5458,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-12T15:31:40.695639Z",
+      "latest_at": "2026-12-13T14:21:11.646701Z",
+      "primary_item": {
+        "id": "106386424d338be17021563262e160dd829357d1",
+        "title": "错题本系列1 ——做了二十年 ERP， 我给高三孩子写了个 AI 错题工具",
+        "url": "https://juejin.cn/post/7717591358976229419",
+        "source": "掘金 · 人工智能本周最热",
+        "source_name": "TopHub"
+      }
+    },
+    {
+      "story_id": "story_6706ce26bf91",
+      "title": "我在路易斯安那州乡村待了4天，看看人工智能热潮对美国小镇意味着什么",
+      "url": "https://www.businessinsider.com/meta-data-center-rural-louisiana-economy-2026-12",
+      "primary_url": "https://www.businessinsider.com/meta-data-center-rural-louisiana-economy-2026-12",
       "source": "www.businessinsider.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "d9fd208ac66380739fd111bbdfd1f28d4a287b9b",
-          "title": "一名工程师让 AI 代理代他运营 Hinge 个人资料 48 小时。它帮他获得了 49 个匹配，但有 2 名女性识破了。 - Business Insider",
-          "url": "https://www.businessinsider.com/engineer-built-ai-agent-run-hinge-dating-profile-matches-2026-12",
+          "id": "5e6c70909f5ad73fd498bf8172113cc4c7e5be2c",
+          "title": "我在路易斯安那州乡村待了4天，看看人工智能热潮对美国小镇意味着什么",
+          "url": "https://www.businessinsider.com/meta-data-center-rural-louisiana-economy-2026-12",
           "source": "www.businessinsider.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-12T20:39:39.528000Z"
+          "published_at": "2026-12-13T09:59:36.332000Z"
         },
         {
-          "id": "10f000cf437d4bc0d144c50d8769c9a10b0861f1",
-          "title": "一名工程师让 AI 智能体代为运营他的 Hinge 个人资料。它帮他获得了 49 个匹配，但有两名女性识破了这一点。",
-          "url": "https://www.businessinsider.com/engineer-built-ai-agent-run-hinge-dating-profile-matches-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T11:03:42.326000Z"
-        },
-        {
-          "id": "889c459a1cabc88a36011a8be635052860ba7a54",
-          "title": "一名工程师让 AI 智能体代为运营他的 Hinge 个人资料。它帮他获得了 49 个匹配，但有两名女性识破了这一点。 / An engineer let an AI agent run his Hinge profile for 48 hours. It got him 49 matches, but 2 women called it out.",
-          "url": "https://www.businessinsider.com/engineer-built-ai-agent-run-hinge-dating-profile-matches-2026-12",
+          "id": "9fd294050d52ec81184dd9fbd3adb68d926d036f",
+          "title": "我在路易斯安那州乡村待了4天，看看人工智能热潮对美国小镇意味着什么 / I spent 4 days in rural Louisiana to see what the AI boom means for small-town America",
+          "url": "https://www.businessinsider.com/meta-data-center-rural-louisiana-economy-2026-12",
           "source": "Business Insider",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-12T10:43:01Z"
+          "published_at": "2026-12-13T09:01:01Z"
         }
       ],
-      "source_count": 3,
+      "source_count": 2,
       "source_names": [
         "Business Insider",
         "www.businessinsider.com"
       ],
       "items": [
         {
-          "id": "d9fd208ac66380739fd111bbdfd1f28d4a287b9b",
-          "title": "一名工程师让 AI 代理代他运营 Hinge 个人资料 48 小时。它帮他获得了 49 个匹配，但有 2 名女性识破了。 - Business Insider",
-          "url": "https://www.businessinsider.com/engineer-built-ai-agent-run-hinge-dating-profile-matches-2026-12",
+          "id": "5e6c70909f5ad73fd498bf8172113cc4c7e5be2c",
+          "title": "我在路易斯安那州乡村待了4天，看看人工智能热潮对美国小镇意味着什么",
+          "url": "https://www.businessinsider.com/meta-data-center-rural-louisiana-economy-2026-12",
           "source": "www.businessinsider.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-12T20:39:39.528000Z"
+          "published_at": "2026-12-13T09:59:36.332000Z"
         },
         {
-          "id": "10f000cf437d4bc0d144c50d8769c9a10b0861f1",
-          "title": "一名工程师让 AI 智能体代为运营他的 Hinge 个人资料。它帮他获得了 49 个匹配，但有两名女性识破了这一点。",
-          "url": "https://www.businessinsider.com/engineer-built-ai-agent-run-hinge-dating-profile-matches-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T11:03:42.326000Z"
-        },
-        {
-          "id": "889c459a1cabc88a36011a8be635052860ba7a54",
-          "title": "一名工程师让 AI 智能体代为运营他的 Hinge 个人资料。它帮他获得了 49 个匹配，但有两名女性识破了这一点。 / An engineer let an AI agent run his Hinge profile for 48 hours. It got him 49 matches, but 2 women called it out.",
-          "url": "https://www.businessinsider.com/engineer-built-ai-agent-run-hinge-dating-profile-matches-2026-12",
+          "id": "9fd294050d52ec81184dd9fbd3adb68d926d036f",
+          "title": "我在路易斯安那州乡村待了4天，看看人工智能热潮对美国小镇意味着什么 / I spent 4 days in rural Louisiana to see what the AI boom means for small-town America",
+          "url": "https://www.businessinsider.com/meta-data-center-rural-louisiana-economy-2026-12",
           "source": "Business Insider",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-12T10:43:01Z"
+          "published_at": "2026-12-13T09:01:01Z"
         }
       ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5445,
-      "importance": 0.5445,
-      "importance_score": 0.5445,
-      "importance_label": "多源热议",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5348,
+      "importance": 0.5348,
+      "importance_score": 0.5348,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.854,
-        "story_heat": 0.5
+        "recency": 0.939,
+        "story_heat": 0.25
       },
-      "category": "multi_source",
+      "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-12T10:43:01Z",
-      "latest_at": "2026-12-12T20:39:39.528000Z",
+      "earliest_at": "2026-12-13T09:01:01Z",
+      "latest_at": "2026-12-13T09:59:36.332000Z",
       "primary_item": {
-        "id": "d9fd208ac66380739fd111bbdfd1f28d4a287b9b",
-        "title": "一名工程师让 AI 代理代他运营 Hinge 个人资料 48 小时。它帮他获得了 49 个匹配，但有 2 名女性识破了。 - Business Insider",
-        "url": "https://www.businessinsider.com/engineer-built-ai-agent-run-hinge-dating-profile-matches-2026-12",
+        "id": "5e6c70909f5ad73fd498bf8172113cc4c7e5be2c",
+        "title": "我在路易斯安那州乡村待了4天，看看人工智能热潮对美国小镇意味着什么",
+        "url": "https://www.businessinsider.com/meta-data-center-rural-louisiana-economy-2026-12",
         "source": "www.businessinsider.com",
         "source_name": "Buzzing"
       }
@@ -623,15 +799,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5404,
-      "importance": 0.5404,
-      "importance_score": 0.5404,
+      "score": 0.5265,
+      "importance": 0.5265,
+      "importance_score": 0.5265,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8313,
+        "recency": 0.7539,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -645,85 +821,6 @@
         "title": "OpenAI 证明了 abc 猜想 [pdf]",
         "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
         "source": "github.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_479ed8e748ce",
-      "title": "我们探访了正在重塑美国能源版图的巨型人工智能数据中心",
-      "url": "https://www.businessinsider.com/giant-ai-data-centers-reshaping-americas-energy-map-2026-12",
-      "primary_url": "https://www.businessinsider.com/giant-ai-data-centers-reshaping-americas-energy-map-2026-12",
-      "source": "www.businessinsider.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "33cd685bea294e4327d2d6260ed027e9e8ec7720",
-          "title": "我们探访了正在重塑美国能源版图的巨型人工智能数据中心",
-          "url": "https://www.businessinsider.com/giant-ai-data-centers-reshaping-americas-energy-map-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-13T06:31:46.165000Z"
-        },
-        {
-          "id": "241707730e5ac31d2c7b323869d25c3db0512215",
-          "title": "我们探访了正在重塑美国能源版图的巨型人工智能数据中心 / How giant AI data centers are reshaping America's energy map and dividing local opinion",
-          "url": "https://www.businessinsider.com/giant-ai-data-centers-reshaping-americas-energy-map-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-13T06:10:47Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Business Insider",
-        "www.businessinsider.com"
-      ],
-      "items": [
-        {
-          "id": "33cd685bea294e4327d2d6260ed027e9e8ec7720",
-          "title": "我们探访了正在重塑美国能源版图的巨型人工智能数据中心",
-          "url": "https://www.businessinsider.com/giant-ai-data-centers-reshaping-americas-energy-map-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-13T06:31:46.165000Z"
-        },
-        {
-          "id": "241707730e5ac31d2c7b323869d25c3db0512215",
-          "title": "我们探访了正在重塑美国能源版图的巨型人工智能数据中心 / How giant AI data centers are reshaping America's energy map and dividing local opinion",
-          "url": "https://www.businessinsider.com/giant-ai-data-centers-reshaping-americas-energy-map-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-13T06:10:47Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5431,
-      "importance": 0.5431,
-      "importance_score": 0.5431,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9848,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-13T06:10:47Z",
-      "latest_at": "2026-12-13T06:31:46.165000Z",
-      "primary_item": {
-        "id": "33cd685bea294e4327d2d6260ed027e9e8ec7720",
-        "title": "我们探访了正在重塑美国能源版图的巨型人工智能数据中心",
-        "url": "https://www.businessinsider.com/giant-ai-data-centers-reshaping-americas-energy-map-2026-12",
-        "source": "www.businessinsider.com",
         "source_name": "Buzzing"
       }
     },
@@ -781,15 +878,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5109,
-      "importance": 0.5109,
-      "importance_score": 0.5109,
+      "score": 0.4974,
+      "importance": 0.4974,
+      "importance_score": 0.4974,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8061,
+        "recency": 0.7311,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -803,6 +900,85 @@
         "title": "Show HN: 我让 AI 智能体连续运行 15 天来开发一种视频编解码器",
         "url": "https://cribbinsb.github.io/nanocodec",
         "source": "cribbinsb.github.io",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_479ed8e748ce",
+      "title": "我们探访了正在重塑美国能源版图的巨型人工智能数据中心",
+      "url": "https://www.businessinsider.com/giant-ai-data-centers-reshaping-americas-energy-map-2026-12",
+      "primary_url": "https://www.businessinsider.com/giant-ai-data-centers-reshaping-americas-energy-map-2026-12",
+      "source": "www.businessinsider.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "33cd685bea294e4327d2d6260ed027e9e8ec7720",
+          "title": "我们探访了正在重塑美国能源版图的巨型人工智能数据中心",
+          "url": "https://www.businessinsider.com/giant-ai-data-centers-reshaping-americas-energy-map-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-13T06:31:46.165000Z"
+        },
+        {
+          "id": "241707730e5ac31d2c7b323869d25c3db0512215",
+          "title": "我们探访了正在重塑美国能源版图的巨型人工智能数据中心 / How giant AI data centers are reshaping America's energy map and dividing local opinion",
+          "url": "https://www.businessinsider.com/giant-ai-data-centers-reshaping-americas-energy-map-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-13T06:10:47Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Business Insider",
+        "www.businessinsider.com"
+      ],
+      "items": [
+        {
+          "id": "33cd685bea294e4327d2d6260ed027e9e8ec7720",
+          "title": "我们探访了正在重塑美国能源版图的巨型人工智能数据中心",
+          "url": "https://www.businessinsider.com/giant-ai-data-centers-reshaping-americas-energy-map-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-13T06:31:46.165000Z"
+        },
+        {
+          "id": "241707730e5ac31d2c7b323869d25c3db0512215",
+          "title": "我们探访了正在重塑美国能源版图的巨型人工智能数据中心 / How giant AI data centers are reshaping America's energy map and dividing local opinion",
+          "url": "https://www.businessinsider.com/giant-ai-data-centers-reshaping-americas-energy-map-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-13T06:10:47Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5266,
+      "importance": 0.5266,
+      "importance_score": 0.5266,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8932,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-13T06:10:47Z",
+      "latest_at": "2026-12-13T06:31:46.165000Z",
+      "primary_item": {
+        "id": "33cd685bea294e4327d2d6260ed027e9e8ec7720",
+        "title": "我们探访了正在重塑美国能源版图的巨型人工智能数据中心",
+        "url": "https://www.businessinsider.com/giant-ai-data-centers-reshaping-americas-energy-map-2026-12",
+        "source": "www.businessinsider.com",
         "source_name": "Buzzing"
       }
     },
@@ -860,15 +1036,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5087,
-      "importance": 0.5087,
-      "importance_score": 0.5087,
+      "score": 0.4954,
+      "importance": 0.4954,
+      "importance_score": 0.4954,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7937,
+        "recency": 0.7198,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -938,15 +1114,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5085,
-      "importance": 0.5085,
-      "importance_score": 0.5085,
+      "score": 0.4953,
+      "importance": 0.4953,
+      "importance_score": 0.4953,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.793,
+        "recency": 0.7192,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -961,398 +1137,6 @@
         "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651080199&idx=2&sn=1a0e78b218b9d3f8aa36a0a144d4950f",
         "source": "Readhub · AI",
         "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_c870324fbc98",
-      "title": "人工智能引发的混乱正步入日常生活 - Axios",
-      "url": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life",
-      "primary_url": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life",
-      "source": "www.axios.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "46a665e52cba77ca40db06cb8ac29fd2bf2dac18",
-          "title": "人工智能引发的混乱正步入日常生活 - Axios",
-          "url": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life",
-          "source": "www.axios.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T13:27:38.703000Z"
-        },
-        {
-          "id": "2e869da5ab4faefda88ee47fd859e3cb94533e33",
-          "title": "AI助长的混乱正步入日常生活",
-          "url": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life",
-          "source": "www.axios.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T11:03:42.364000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "www.axios.com"
-      ],
-      "items": [
-        {
-          "id": "46a665e52cba77ca40db06cb8ac29fd2bf2dac18",
-          "title": "人工智能引发的混乱正步入日常生活 - Axios",
-          "url": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life",
-          "source": "www.axios.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T13:27:38.703000Z"
-        },
-        {
-          "id": "2e869da5ab4faefda88ee47fd859e3cb94533e33",
-          "title": "AI助长的混乱正步入日常生活",
-          "url": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life",
-          "source": "www.axios.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T11:03:42.364000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5043,
-      "importance": 0.5043,
-      "importance_score": 0.5043,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7697,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-12T11:03:42.364000Z",
-      "latest_at": "2026-12-12T13:27:38.703000Z",
-      "primary_item": {
-        "id": "46a665e52cba77ca40db06cb8ac29fd2bf2dac18",
-        "title": "人工智能引发的混乱正步入日常生活 - Axios",
-        "url": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life",
-        "source": "www.axios.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_a82f5bdb68e9",
-      "title": "Show HN: 拒绝低质 AI 内容的界面",
-      "url": "https://no-slop-ui.dev",
-      "primary_url": "https://no-slop-ui.dev",
-      "source": "no-slop-ui.dev",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "0ee06e673a526a4a2154ab203fc0ed514fba61ba",
-          "title": "Show HN: 拒绝低质 AI 内容的界面",
-          "url": "https://no-slop-ui.dev",
-          "source": "no-slop-ui.dev",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T12:55:45.437000Z"
-        },
-        {
-          "id": "b004306b1db11b100ab9211da01d8f0c7d8068b3",
-          "title": "Show HN: 拒绝低质 AI 内容的界面 / Show HN: No Slop UI",
-          "url": "https://no-slop-ui.dev",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T12:34:40Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "no-slop-ui.dev"
-      ],
-      "items": [
-        {
-          "id": "0ee06e673a526a4a2154ab203fc0ed514fba61ba",
-          "title": "Show HN: 拒绝低质 AI 内容的界面",
-          "url": "https://no-slop-ui.dev",
-          "source": "no-slop-ui.dev",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T12:55:45.437000Z"
-        },
-        {
-          "id": "b004306b1db11b100ab9211da01d8f0c7d8068b3",
-          "title": "Show HN: 拒绝低质 AI 内容的界面 / Show HN: No Slop UI",
-          "url": "https://no-slop-ui.dev",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T12:34:40Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5033,
-      "importance": 0.5033,
-      "importance_score": 0.5033,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7638,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-12T12:34:40Z",
-      "latest_at": "2026-12-12T12:55:45.437000Z",
-      "primary_item": {
-        "id": "0ee06e673a526a4a2154ab203fc0ed514fba61ba",
-        "title": "Show HN: 拒绝低质 AI 内容的界面",
-        "url": "https://no-slop-ui.dev",
-        "source": "no-slop-ui.dev",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_6a652199c6ae",
-      "title": "机器挑战曾由人类专属解决的难题，AI颠覆数学领域",
-      "url": "https://reut.rs/4fz8Gdr",
-      "primary_url": "https://reut.rs/4fz8Gdr",
-      "source": "reut.rs",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "181b53bffb1c6673d2522073bd6d1d98d0c84e5a",
-          "title": "机器挑战曾由人类专属解决的难题，AI颠覆数学领域",
-          "url": "https://reut.rs/4fz8Gdr",
-          "source": "reut.rs",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T11:19:34.292000Z"
-        },
-        {
-          "id": "c74c211180ad935a6934de884679d72b87522ce0",
-          "title": "AI颠覆数学，机器开始解决曾专属于人类的问题",
-          "url": "https://reut.rs/4fz8Gdr",
-          "source": "reut.rs",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T11:19:34.261000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "reut.rs"
-      ],
-      "items": [
-        {
-          "id": "181b53bffb1c6673d2522073bd6d1d98d0c84e5a",
-          "title": "机器挑战曾由人类专属解决的难题，AI颠覆数学领域",
-          "url": "https://reut.rs/4fz8Gdr",
-          "source": "reut.rs",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T11:19:34.292000Z"
-        },
-        {
-          "id": "c74c211180ad935a6934de884679d72b87522ce0",
-          "title": "AI颠覆数学，机器开始解决曾专属于人类的问题",
-          "url": "https://reut.rs/4fz8Gdr",
-          "source": "reut.rs",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T11:19:34.261000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5001,
-      "importance": 0.5001,
-      "importance_score": 0.5001,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7463,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-12T11:19:34.261000Z",
-      "latest_at": "2026-12-12T11:19:34.292000Z",
-      "primary_item": {
-        "id": "181b53bffb1c6673d2522073bd6d1d98d0c84e5a",
-        "title": "机器挑战曾由人类专属解决的难题，AI颠覆数学领域",
-        "url": "https://reut.rs/4fz8Gdr",
-        "source": "reut.rs",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_6bbcd918e48e",
-      "title": "塞尔维亚国防设施爆炸造成约700人受伤、多人死亡 / Around 700 injured, others killed in Serbian defence facility blast",
-      "url": "https://www.reuters.com/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12",
-      "primary_url": "https://www.reuters.com/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "728e1c759bb2227c9553b89a5d619b2dd37af58d",
-          "title": "塞尔维亚国防设施爆炸造成约700人受伤、多人死亡 / Around 700 injured, others killed in Serbian defence facility blast",
-          "url": "https://www.reuters.com/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T11:00:59Z"
-        },
-        {
-          "id": "ea3dbd05f7e6486a33627e2e4b6e23ec14d7f7bf",
-          "title": "塞尔维亚炸药厂爆炸造成 11 人死亡、1,700 多人受伤 / Blasts at Serbian explosives plant kill 11, injure more than 1,700",
-          "url": "https://www.reuters.com/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T11:00:59Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "items": [
-        {
-          "id": "728e1c759bb2227c9553b89a5d619b2dd37af58d",
-          "title": "塞尔维亚国防设施爆炸造成约700人受伤、多人死亡 / Around 700 injured, others killed in Serbian defence facility blast",
-          "url": "https://www.reuters.com/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T11:00:59Z"
-        },
-        {
-          "id": "ea3dbd05f7e6486a33627e2e4b6e23ec14d7f7bf",
-          "title": "塞尔维亚炸药厂爆炸造成 11 人死亡、1,700 多人受伤 / Blasts at Serbian explosives plant kill 11, injure more than 1,700",
-          "url": "https://www.reuters.com/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T11:00:59Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4995,
-      "importance": 0.4995,
-      "importance_score": 0.4995,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.743,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-12T11:00:59Z",
-      "latest_at": "2026-12-12T11:00:59Z",
-      "primary_item": {
-        "id": "728e1c759bb2227c9553b89a5d619b2dd37af58d",
-        "title": "塞尔维亚国防设施爆炸造成约700人受伤、多人死亡 / Around 700 injured, others killed in Serbian defence facility blast",
-        "url": "https://www.reuters.com/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_eaae64db614e",
-      "title": "一次完成：15分钟游戏创作作为AI基准测试",
-      "url": "https://news.ycombinator.com/item?id=50864361",
-      "primary_url": "https://news.ycombinator.com/item?id=50864361",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "dc4718268148a111ab0762557b046ea0995839f0",
-          "title": "一次完成：15分钟游戏创作作为AI基准测试",
-          "url": "https://news.ycombinator.com/item?id=50864361",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T10:31:36.279000Z"
-        },
-        {
-          "id": "d48b3a8b797b2ecf85c271e9c8183e4008e978c9",
-          "title": "一次完成：15分钟游戏创作作为AI基准测试 / One-shot fifteen minute game creation as an AI benchmark",
-          "url": "https://news.ycombinator.com/item?id=50864361",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-12T10:19:00Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "dc4718268148a111ab0762557b046ea0995839f0",
-          "title": "一次完成：15分钟游戏创作作为AI基准测试",
-          "url": "https://news.ycombinator.com/item?id=50864361",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T10:31:36.279000Z"
-        },
-        {
-          "id": "d48b3a8b797b2ecf85c271e9c8183e4008e978c9",
-          "title": "一次完成：15分钟游戏创作作为AI基准测试 / One-shot fifteen minute game creation as an AI benchmark",
-          "url": "https://news.ycombinator.com/item?id=50864361",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-12T10:19:00Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4986,
-      "importance": 0.4986,
-      "importance_score": 0.4986,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7378,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-12T10:19:00Z",
-      "latest_at": "2026-12-12T10:31:36.279000Z",
-      "primary_item": {
-        "id": "dc4718268148a111ab0762557b046ea0995839f0",
-        "title": "一次完成：15分钟游戏创作作为AI基准测试",
-        "url": "https://news.ycombinator.com/item?id=50864361",
-        "source": "news.ycombinator.com",
-        "source_name": "Buzzing"
       }
     },
     {
@@ -1409,15 +1193,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5268,
-      "importance": 0.5268,
-      "importance_score": 0.5268,
+      "score": 0.5118,
+      "importance": 0.5118,
+      "importance_score": 0.5118,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8944,
+        "recency": 0.8112,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1432,84 +1216,6 @@
         "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
         "source": "github.com",
         "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_ffcfcddb1297",
-      "title": "Acorn Computers 联合创始人 Chris Curry 逝世，享年 80 岁 / Acorn Computers co-founder Chris Curry dies aged 80",
-      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-      "primary_url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "b6ee44ed088091da50118bd566508a05f08234e8",
-          "title": "Acorn Computers 联合创始人 Chris Curry 逝世，享年 80 岁 / Acorn Computers co-founder Chris Curry dies aged 80",
-          "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T10:24:49Z"
-        },
-        {
-          "id": "7f25d52280bbe99e4feb55d563611d781dee9875",
-          "title": "Acorn Computers 联合创始人 Chris Curry 逝世，享年 80 岁 / Acorn Computers co-founder Chris Curry has died",
-          "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T10:24:49Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "items": [
-        {
-          "id": "b6ee44ed088091da50118bd566508a05f08234e8",
-          "title": "Acorn Computers 联合创始人 Chris Curry 逝世，享年 80 岁 / Acorn Computers co-founder Chris Curry dies aged 80",
-          "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T10:24:49Z"
-        },
-        {
-          "id": "7f25d52280bbe99e4feb55d563611d781dee9875",
-          "title": "Acorn Computers 联合创始人 Chris Curry 逝世，享年 80 岁 / Acorn Computers co-founder Chris Curry has died",
-          "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T10:24:49Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4984,
-      "importance": 0.4984,
-      "importance_score": 0.4984,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7366,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-12T10:24:49Z",
-      "latest_at": "2026-12-12T10:24:49Z",
-      "primary_item": {
-        "id": "b6ee44ed088091da50118bd566508a05f08234e8",
-        "title": "Acorn Computers 联合创始人 Chris Curry 逝世，享年 80 岁 / Acorn Computers co-founder Chris Curry dies aged 80",
-        "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
       }
     },
     {
@@ -1566,15 +1272,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5231,
-      "importance": 0.5231,
-      "importance_score": 0.5231,
+      "score": 0.5085,
+      "importance": 0.5085,
+      "importance_score": 0.5085,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.874,
+        "recency": 0.7927,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1592,81 +1298,82 @@
       }
     },
     {
-      "story_id": "story_3d790f083a0e",
-      "title": "Apple Store员工未经客户同意，擅自为其注册自动续订试用服务 / Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
-      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-      "primary_url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
+      "story_id": "story_6694afa5dcc8",
+      "title": "200多名学者和业界领袖抨击 Anthropic 对密码学研究的限制：“我们都应该感到担忧”",
+      "url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12",
+      "primary_url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12",
+      "source": "www.businessinsider.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "7c60bddbf6578dde1251e14b569b4e870fcf05ad",
-          "title": "Apple Store员工未经客户同意，擅自为其注册自动续订试用服务 / Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
-          "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T10:14:16Z"
+          "id": "3a9f16121c3984fafe932791002ca134450271ef",
+          "title": "200多名学者和业界领袖抨击 Anthropic 对密码学研究的限制：“我们都应该感到担忧”",
+          "url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-12T19:03:34.538000Z"
         },
         {
-          "id": "6e2ae72e29c3d1cc073d17be17156a3093031f9c",
-          "title": "Apple Store员工未经客户同意，擅自为其注册自动续订试用服务 / Apple Store subscription trial sign-ups",
-          "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T10:14:16Z"
+          "id": "1610708f05465ba1134b23118776311e3eba59d4",
+          "title": "200多名学者和业界领袖抨击 Anthropic 对密码学研究的限制：“我们都应该感到担忧” / Over 200 academics and industry leaders slam Anthropic’s cryptography research limits: 'We should all be worried'",
+          "url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-12T18:48:23Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News · 24h最热"
+        "Business Insider",
+        "www.businessinsider.com"
       ],
       "items": [
         {
-          "id": "7c60bddbf6578dde1251e14b569b4e870fcf05ad",
-          "title": "Apple Store员工未经客户同意，擅自为其注册自动续订试用服务 / Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
-          "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T10:14:16Z"
+          "id": "3a9f16121c3984fafe932791002ca134450271ef",
+          "title": "200多名学者和业界领袖抨击 Anthropic 对密码学研究的限制：“我们都应该感到担忧”",
+          "url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-12T19:03:34.538000Z"
         },
         {
-          "id": "6e2ae72e29c3d1cc073d17be17156a3093031f9c",
-          "title": "Apple Store员工未经客户同意，擅自为其注册自动续订试用服务 / Apple Store subscription trial sign-ups",
-          "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T10:14:16Z"
+          "id": "1610708f05465ba1134b23118776311e3eba59d4",
+          "title": "200多名学者和业界领袖抨击 Anthropic 对密码学研究的限制：“我们都应该感到担忧” / Over 200 academics and industry leaders slam Anthropic’s cryptography research limits: 'We should all be worried'",
+          "url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-12T18:48:23Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.498,
-      "importance": 0.498,
-      "importance_score": 0.498,
+      "score": 0.502,
+      "importance": 0.502,
+      "importance_score": 0.502,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7347,
+        "recency": 0.7568,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-12T10:14:16Z",
-      "latest_at": "2026-12-12T10:14:16Z",
+      "earliest_at": "2026-12-12T18:48:23Z",
+      "latest_at": "2026-12-12T19:03:34.538000Z",
       "primary_item": {
-        "id": "7c60bddbf6578dde1251e14b569b4e870fcf05ad",
-        "title": "Apple Store员工未经客户同意，擅自为其注册自动续订试用服务 / Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
-        "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
+        "id": "3a9f16121c3984fafe932791002ca134450271ef",
+        "title": "200多名学者和业界领袖抨击 Anthropic 对密码学研究的限制：“我们都应该感到担忧”",
+        "url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12",
+        "source": "www.businessinsider.com",
+        "source_name": "Buzzing"
       }
     }
   ]
