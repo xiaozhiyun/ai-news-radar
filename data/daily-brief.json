@@ -1,24 +1,373 @@
 {
-  "generated_at": "2026-12-14T15:30:51.756555Z",
+  "generated_at": "2026-12-15T08:00:30.608305Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_5cfd0770b186",
-      "title": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
-      "url": "https://www.aibase.com/news/32871",
-      "primary_url": "https://www.aibase.com/news/32871",
+      "story_id": "story_250fe17bbcbb",
+      "title": "认识一下 Skydive / Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "primary_url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "58f1f36c82be3596d07b49bcff499a3c487f558e",
+          "title": "认识一下 Skydive / Meet Skydive",
+          "url": "https://openai.com/index/meet-skydive",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-14T18:00:00Z"
+        },
+        {
+          "id": "493450454d85229dd92ef69684225755a5e5abdb",
+          "title": "认识一下 Skydive",
+          "url": "https://openai.com/index/meet-skydive",
+          "source": "openai.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-14T19:34:36.064000Z"
+        },
+        {
+          "id": "f333aa7d39fb2194ce8249774a66707e9d3d5085",
+          "title": "认识一下 Skydive / Skydive",
+          "url": "https://openai.com/index/meet-skydive",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-14T19:02:44Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "OpenAI News",
+        "openai.com"
+      ],
+      "items": [
+        {
+          "id": "58f1f36c82be3596d07b49bcff499a3c487f558e",
+          "title": "认识一下 Skydive / Meet Skydive",
+          "url": "https://openai.com/index/meet-skydive",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-14T18:00:00Z"
+        },
+        {
+          "id": "493450454d85229dd92ef69684225755a5e5abdb",
+          "title": "认识一下 Skydive",
+          "url": "https://openai.com/index/meet-skydive",
+          "source": "openai.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-14T19:34:36.064000Z"
+        },
+        {
+          "id": "f333aa7d39fb2194ce8249774a66707e9d3d5085",
+          "title": "认识一下 Skydive / Skydive",
+          "url": "https://openai.com/index/meet-skydive",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-14T19:02:44Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.869,
+      "importance": 0.869,
+      "importance_score": 0.869,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.8169,
+        "story_heat": 0.5
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-14T18:00:00Z",
+      "latest_at": "2026-12-14T19:34:36.064000Z",
+      "primary_item": {
+        "id": "58f1f36c82be3596d07b49bcff499a3c487f558e",
+        "title": "认识一下 Skydive / Meet Skydive",
+        "url": "https://openai.com/index/meet-skydive",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_91f25bb73689",
+      "title": "程序推理：将请求编译成自验证程序 / Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "primary_url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "2467243610e58a8d150ab7753d0fd97e17ff78ba",
+          "title": "程序推理：将请求编译成自验证程序 / Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+          "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-14T21:49:44Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "2467243610e58a8d150ab7753d0fd97e17ff78ba",
+          "title": "程序推理：将请求编译成自验证程序 / Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+          "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-14T21:49:44Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8354,
+      "importance": 0.8354,
+      "importance_score": 0.8354,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.8633,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-14T21:49:44Z",
+      "latest_at": "2026-12-14T21:49:44Z",
+      "primary_item": {
+        "id": "2467243610e58a8d150ab7753d0fd97e17ff78ba",
+        "title": "程序推理：将请求编译成自验证程序 / Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+        "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_d32a0756e6b7",
+      "title": "npm 将结束使用绕过 2FA 代币的直接发布 / npm to end direct publishing with bypass-2FA tokens",
+      "url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "ff87931990b65214c3c5d8fa581785856695ffec",
+          "title": "npm 将结束使用绕过 2FA 代币的直接发布 / npm to end direct publishing with bypass-2FA tokens",
+          "url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-14T20:10:38Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "ff87931990b65214c3c5d8fa581785856695ffec",
+          "title": "npm 将结束使用绕过 2FA 代币的直接发布 / npm to end direct publishing with bypass-2FA tokens",
+          "url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-14T20:10:38Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8157,
+      "importance": 0.8157,
+      "importance_score": 0.8157,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8429,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-14T20:10:38Z",
+      "latest_at": "2026-12-14T20:10:38Z",
+      "primary_item": {
+        "id": "ff87931990b65214c3c5d8fa581785856695ffec",
+        "title": "npm 将结束使用绕过 2FA 代币的直接发布 / npm to end direct publishing with bypass-2FA tokens",
+        "url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_596894ac2d3e",
+      "title": "OpenAI 携手 NORAD 为“NORAD Tracks Santa”带来更多节日魔力 / OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "primary_url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "f407afe10ead310a354f7c1e5f9c619097f5a952",
+          "title": "OpenAI 携手 NORAD 为“NORAD Tracks Santa”带来更多节日魔力 / OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+          "url": "https://openai.com/index/norad-tracks-santa-2026",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-14T20:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "f407afe10ead310a354f7c1e5f9c619097f5a952",
+          "title": "OpenAI 携手 NORAD 为“NORAD Tracks Santa”带来更多节日魔力 / OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+          "url": "https://openai.com/index/norad-tracks-santa-2026",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-14T20:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8233,
+      "importance": 0.8233,
+      "importance_score": 0.8233,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.8408,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-14T20:00:00Z",
+      "latest_at": "2026-12-14T20:00:00Z",
+      "primary_item": {
+        "id": "f407afe10ead310a354f7c1e5f9c619097f5a952",
+        "title": "OpenAI 携手 NORAD 为“NORAD Tracks Santa”带来更多节日魔力 / OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+        "url": "https://openai.com/index/norad-tracks-santa-2026",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_6552f1a960d0",
+      "title": "包防火墙现在支持 Python 包 / Package firewall now supports Python packages",
+      "url": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages",
+      "primary_url": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "4f8c02fd9729757966b6d923e664c7b92170b352",
+          "title": "包防火墙现在支持 Python 包 / Package firewall now supports Python packages",
+          "url": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-14T18:23:16Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "4f8c02fd9729757966b6d923e664c7b92170b352",
+          "title": "包防火墙现在支持 Python 包 / Package firewall now supports Python packages",
+          "url": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-14T18:23:16Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8119,
+      "importance": 0.8119,
+      "importance_score": 0.8119,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8214,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-14T18:23:16Z",
+      "latest_at": "2026-12-14T18:23:16Z",
+      "primary_item": {
+        "id": "4f8c02fd9729757966b6d923e664c7b92170b352",
+        "title": "包防火墙现在支持 Python 包 / Package firewall now supports Python packages",
+        "url": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_cb8ab0f24531",
+      "title": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+      "url": "https://www.aibase.com/news/32893",
+      "primary_url": "https://www.aibase.com/news/32893",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "2f11d7a5aed9545441e5f71af0650865265fe3ea",
-          "title": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
-          "url": "https://www.aibase.com/news/32871",
+          "id": "a9639be9bbb58f79a5fc9836766622f3082227fa",
+          "title": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+          "url": "https://www.aibase.com/news/32893",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T10:45:08.093280Z"
+          "published_at": "2026-12-15T08:00:30.608305Z"
         }
       ],
       "source_count": 1,
@@ -27,26 +376,26 @@
       ],
       "items": [
         {
-          "id": "2f11d7a5aed9545441e5f71af0650865265fe3ea",
-          "title": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
-          "url": "https://www.aibase.com/news/32871",
+          "id": "a9639be9bbb58f79a5fc9836766622f3082227fa",
+          "title": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+          "url": "https://www.aibase.com/news/32893",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T10:45:08.093280Z"
+          "published_at": "2026-12-15T08:00:30.608305Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7556,
-      "importance": 0.7556,
-      "importance_score": 0.7556,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9335,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -54,32 +403,94 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-14T10:45:08.093280Z",
-      "latest_at": "2026-12-14T10:45:08.093280Z",
+      "earliest_at": "2026-12-15T08:00:30.608305Z",
+      "latest_at": "2026-12-15T08:00:30.608305Z",
       "primary_item": {
-        "id": "2f11d7a5aed9545441e5f71af0650865265fe3ea",
-        "title": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
-        "url": "https://www.aibase.com/news/32871",
+        "id": "a9639be9bbb58f79a5fc9836766622f3082227fa",
+        "title": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+        "url": "https://www.aibase.com/news/32893",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_bff91fc8573e",
-      "title": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
-      "url": "https://www.aibase.com/news/32869",
-      "primary_url": "https://www.aibase.com/news/32869",
+      "story_id": "story_6b47347d51fb",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "primary_url": "https://openai.com/index/is-insurance-the-answer",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "9a843ffa0990df1f97ed87603604c5a016f0f88d",
+          "title": "Is insurance the answer?",
+          "url": "https://openai.com/index/is-insurance-the-answer",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-14T18:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "9a843ffa0990df1f97ed87603604c5a016f0f88d",
+          "title": "Is insurance the answer?",
+          "url": "https://openai.com/index/is-insurance-the-answer",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-14T18:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.819,
+      "importance": 0.819,
+      "importance_score": 0.819,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.8169,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-14T18:00:00Z",
+      "latest_at": "2026-12-14T18:00:00Z",
+      "primary_item": {
+        "id": "9a843ffa0990df1f97ed87603604c5a016f0f88d",
+        "title": "Is insurance the answer?",
+        "url": "https://openai.com/index/is-insurance-the-answer",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_05ba6e0752d7",
+      "title": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+      "url": "https://www.aibase.com/news/32894",
+      "primary_url": "https://www.aibase.com/news/32894",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "090390bcad76afa16625edcd6dc6e5d1e8829d69",
-          "title": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
-          "url": "https://www.aibase.com/news/32869",
+          "id": "6570f808726fbff00cf123548e4378a837c075d0",
+          "title": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+          "url": "https://www.aibase.com/news/32894",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T10:44:08.093280Z"
+          "published_at": "2026-12-15T08:00:30.608305Z"
         }
       ],
       "source_count": 1,
@@ -88,26 +499,26 @@
       ],
       "items": [
         {
-          "id": "090390bcad76afa16625edcd6dc6e5d1e8829d69",
-          "title": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
-          "url": "https://www.aibase.com/news/32869",
+          "id": "6570f808726fbff00cf123548e4378a837c075d0",
+          "title": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+          "url": "https://www.aibase.com/news/32894",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T10:44:08.093280Z"
+          "published_at": "2026-12-15T08:00:30.608305Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7556,
-      "importance": 0.7556,
-      "importance_score": 0.7556,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9333,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -115,32 +526,94 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-14T10:44:08.093280Z",
-      "latest_at": "2026-12-14T10:44:08.093280Z",
+      "earliest_at": "2026-12-15T08:00:30.608305Z",
+      "latest_at": "2026-12-15T08:00:30.608305Z",
       "primary_item": {
-        "id": "090390bcad76afa16625edcd6dc6e5d1e8829d69",
-        "title": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
-        "url": "https://www.aibase.com/news/32869",
+        "id": "6570f808726fbff00cf123548e4378a837c075d0",
+        "title": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+        "url": "https://www.aibase.com/news/32894",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_5bfa9ff3af08",
-      "title": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
-      "url": "https://www.aibase.com/news/32872",
-      "primary_url": "https://www.aibase.com/news/32872",
+      "story_id": "story_763f7b94f118",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "primary_url": "https://openai.com/index/preserving-human-understanding",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "a47d0e3eb239b1b97a54aeb14d37f61c93cc12af",
+          "title": "Preserving human understanding in the age of superintelligence",
+          "url": "https://openai.com/index/preserving-human-understanding",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-14T12:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "a47d0e3eb239b1b97a54aeb14d37f61c93cc12af",
+          "title": "Preserving human understanding in the age of superintelligence",
+          "url": "https://openai.com/index/preserving-human-understanding",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-14T12:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8068,
+      "importance": 0.8068,
+      "importance_score": 0.8068,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.7491,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-14T12:00:00Z",
+      "latest_at": "2026-12-14T12:00:00Z",
+      "primary_item": {
+        "id": "a47d0e3eb239b1b97a54aeb14d37f61c93cc12af",
+        "title": "Preserving human understanding in the age of superintelligence",
+        "url": "https://openai.com/index/preserving-human-understanding",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_9cf22dff5ec1",
+      "title": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
+      "url": "https://www.aibase.com/news/32897",
+      "primary_url": "https://www.aibase.com/news/32897",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "55ccd62e46c0cbec656930ff8f1faf7e993a8712",
-          "title": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
-          "url": "https://www.aibase.com/news/32872",
+          "id": "a5e9ef86c34d7156feed18575a4d160db31f6210",
+          "title": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
+          "url": "https://www.aibase.com/news/32897",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T10:45:08.093280Z"
+          "published_at": "2026-12-15T08:00:30.608305Z"
         }
       ],
       "source_count": 1,
@@ -149,26 +622,26 @@
       ],
       "items": [
         {
-          "id": "55ccd62e46c0cbec656930ff8f1faf7e993a8712",
-          "title": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
-          "url": "https://www.aibase.com/news/32872",
+          "id": "a5e9ef86c34d7156feed18575a4d160db31f6210",
+          "title": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
+          "url": "https://www.aibase.com/news/32897",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T10:45:08.093280Z"
+          "published_at": "2026-12-15T08:00:30.608305Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7556,
-      "importance": 0.7556,
-      "importance_score": 0.7556,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9335,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -176,32 +649,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-14T10:45:08.093280Z",
-      "latest_at": "2026-12-14T10:45:08.093280Z",
+      "earliest_at": "2026-12-15T08:00:30.608305Z",
+      "latest_at": "2026-12-15T08:00:30.608305Z",
       "primary_item": {
-        "id": "55ccd62e46c0cbec656930ff8f1faf7e993a8712",
-        "title": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
-        "url": "https://www.aibase.com/news/32872",
+        "id": "a5e9ef86c34d7156feed18575a4d160db31f6210",
+        "title": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
+        "url": "https://www.aibase.com/news/32897",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_cb622b810423",
-      "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
-      "url": "https://www.aibase.com/news/32886",
-      "primary_url": "https://www.aibase.com/news/32886",
+      "story_id": "story_48ec0534c98a",
+      "title": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
+      "url": "https://www.aibase.com/news/32906",
+      "primary_url": "https://www.aibase.com/news/32906",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "169a88bb4216341b40679fb52b2acd8302e4d1e9",
-          "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
-          "url": "https://www.aibase.com/news/32886",
+          "id": "414600052af2cce023b5b1957a739da5148ca9b1",
+          "title": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
+          "url": "https://www.aibase.com/news/32906",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T10:45:08.093280Z"
+          "published_at": "2026-12-15T08:00:30.608305Z"
         }
       ],
       "source_count": 1,
@@ -210,26 +683,26 @@
       ],
       "items": [
         {
-          "id": "169a88bb4216341b40679fb52b2acd8302e4d1e9",
-          "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
-          "url": "https://www.aibase.com/news/32886",
+          "id": "414600052af2cce023b5b1957a739da5148ca9b1",
+          "title": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
+          "url": "https://www.aibase.com/news/32906",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T10:45:08.093280Z"
+          "published_at": "2026-12-15T08:00:30.608305Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7556,
-      "importance": 0.7556,
-      "importance_score": 0.7556,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9335,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -237,261 +710,164 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-14T10:45:08.093280Z",
-      "latest_at": "2026-12-14T10:45:08.093280Z",
+      "earliest_at": "2026-12-15T08:00:30.608305Z",
+      "latest_at": "2026-12-15T08:00:30.608305Z",
       "primary_item": {
-        "id": "169a88bb4216341b40679fb52b2acd8302e4d1e9",
-        "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
-        "url": "https://www.aibase.com/news/32886",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_8b5a0b0fb732",
-      "title": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
-      "url": "https://www.aibase.com/news/32881",
-      "primary_url": "https://www.aibase.com/news/32881",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "c51a69a5229d61295f964444fd1d463e2ff1163f",
-          "title": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
-          "url": "https://www.aibase.com/news/32881",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-14T10:45:08.093280Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "c51a69a5229d61295f964444fd1d463e2ff1163f",
-          "title": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
-          "url": "https://www.aibase.com/news/32881",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-14T10:45:08.093280Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7556,
-      "importance": 0.7556,
-      "importance_score": 0.7556,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9335,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-14T10:45:08.093280Z",
-      "latest_at": "2026-12-14T10:45:08.093280Z",
-      "primary_item": {
-        "id": "c51a69a5229d61295f964444fd1d463e2ff1163f",
-        "title": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
-        "url": "https://www.aibase.com/news/32881",
+        "id": "414600052af2cce023b5b1957a739da5148ca9b1",
+        "title": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
+        "url": "https://www.aibase.com/news/32906",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
       "story_id": "story_2df82173bb28",
-      "title": "AI 发展这么快，现在学什么技能，才能保证自己未来不被淘汰？刚满 30 岁的 Dan Koe 给出了一个很有意思的建议：先去做点属于自己的东西，哪怕你还没找到真正的热爱。如果你也正处于职业迷茫期，尤其推荐试试文末的 9 个问题。",
+      "title": "AI 的记忆力越好，干活就越靠谱吗？Anthropic 做了个有趣的实验，让两个模型玩《宝可梦》，一个记了 413 份文件，只拿到 1 枚徽章；另一个只记了 10 份文件，却拿到了 4 枚徽章。结果如何呢？一起来看看！",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
       "primary_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-      "source": "社区更新 · 2026-12-13",
+      "source": "社区更新 · 2026-12-14",
       "source_name": "WaytoAGI",
       "sources": [
         {
-          "id": "117cf51834602514541995fe78c64e30ac3ddc57",
-          "title": "AI 发展这么快，现在学什么技能，才能保证自己未来不被淘汰？刚满 30 岁的 Dan Koe 给出了一个很有意思的建议：先去做点属于自己的东西，哪怕你还没找到真正的热爱。如果你也正处于职业迷茫期，尤其推荐试试文末的 9 个问题。",
+          "id": "dffec2aafb3205288d22b2198b611ef4c33947a5",
+          "title": "AI 的记忆力越好，干活就越靠谱吗？Anthropic 做了个有趣的实验，让两个模型玩《宝可梦》，一个记了 413 份文件，只拿到 1 枚徽章；另一个只记了 10 份文件，却拿到了 4 枚徽章。结果如何呢？一起来看看！",
           "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-13",
+          "source": "社区更新 · 2026-12-14",
           "source_name": "WaytoAGI",
           "site_id": "waytoagi",
-          "published_at": "2026-12-13T23:09:39.263995Z"
+          "published_at": "2026-12-15T08:00:30.608305Z"
         },
         {
-          "id": "978f103c6fce324ee00ccf92e1399bf489698309",
-          "title": "为什么给 AI 的资料越多、对话越长，它反而越容易忽略关键信息？Anthropic 在这篇关于上下文工程的文章中提到，AI 和人一样，注意力也是有限的。除了写好提示词，更重要的是决定每一步该让 AI 看到什么。",
+          "id": "e23dc9ba9bc27c1cee120efff201bad93bc28a19",
+          "title": "一项针对近 1000 名高中生的研究发现，使用 AI 辅助学习的学生，平时练习成绩高出 48%，可一旦拿走 AI，考试成绩反而比没用过 AI 的学生低了 17%。我们每天都在用 AI 学习，到底学会了多少？",
           "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-13",
+          "source": "社区更新 · 2026-12-14",
           "source_name": "WaytoAGI",
           "site_id": "waytoagi",
-          "published_at": "2026-12-13T23:09:39.263995Z"
+          "published_at": "2026-12-15T08:00:30.608305Z"
         },
         {
-          "id": "a53ea0a1346a17bce964a6b36d9a7d3acf33070d",
-          "title": "同样用 GPT-6.3 Astra 做 3D 网页，为什么别人的作品更有质感？歸藏实测发现，提前给 AI 一张符合自己审美的参考图，再让它反复截图对照、打磨细节，比单纯靠文字描述效果好得多。这次歸藏一口气分享了 7 个玩法，涵盖中式 3D 交互网页、像素风游戏、科普动画、播客音频处理、音乐修音等场景，还附上了对应的提示词和制作流程。想探索 Astra 创作能力的朋友，可以挑个感兴趣的案例跟着试试！",
+          "id": "114bd6220a64cec06fe2f575c456e765122bdc26",
+          "title": "做 AI 视频时，经常能刷到让人眼前一亮的画风，却不知道叫什么，更不知道该怎么用提示词还原。继上期分享 13 种私藏画风后，作者又整理了 19 种美术风格、19 张高清参考图和 77 组中文提示词，每种画风都标注了适合的创作题材。一起来看看！",
           "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-13",
+          "source": "社区更新 · 2026-12-14",
           "source_name": "WaytoAGI",
           "site_id": "waytoagi",
-          "published_at": "2026-12-13T23:09:39.263995Z"
+          "published_at": "2026-12-15T08:00:30.608305Z"
         },
         {
-          "id": "9090203a5b99b8fd68ac5c06dc1ee091d7341877",
-          "title": "成峰花了两天时间，拿着相同的提示词，对比了 GPT-6.3 Astra、Opus 5.5 和 Gemini 在视频创作中的实际表现。实测下来，GPT-6.3 更擅长制作素材、识别声音情绪，甚至能发现视频里一闪而过的错误；而 Opus 和 Gemini 更懂得如何让画面跟着口播节奏变化。做 AI 视频的朋友可以直接看看文中的同屏对比，找出最适合自己的模型组合。",
+          "id": "a6e79f6f6fd037d9b6042f15773cd1f7aa928ffd",
+          "title": "卡尔消耗了6亿 Token，专门为GPT-6.3 Astra打磨并开源了一套交互式3D PPT Skill。从高精度建模、光影处理到旁白配音，再到让 AI 自己回看视频、检查音画错位，整套流程都能自动完成，建模时间也从 7 小时缩短到 2 小时左右。做教学课件、科普内容和产品演示的朋友，推荐看看文中的实测效果！",
           "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-13",
+          "source": "社区更新 · 2026-12-14",
           "source_name": "WaytoAGI",
           "site_id": "waytoagi",
-          "published_at": "2026-12-13T23:09:39.263995Z"
+          "published_at": "2026-12-15T08:00:30.608305Z"
         },
         {
-          "id": "29d380f85a2bba7240e9bba57187b9e9f96559f8",
-          "title": "明明已经把那些高频的 AI 词汇都删掉了，为什么文章读起来还是一股 AI 味？作者拆解了中文互联网最常见的 11 种 AI 写作套路，从生硬的句式结构、刻意制造的情绪转折，到看似有道理却经不起推敲的逻辑，每一种都附有真实案例和成因分析。",
+          "id": "44f0e9945bb8a304b1a3fdfe454223392364f8f8",
+          "title": "看到喜欢的网页或 APP，截图丢给 AI 去复刻，布局能还原个七八分，但字体、间距、交互动效总差点意思。作者结合自己从零开发产品和修改现有原型的经验，分享了 5 种让 AI 还原页面的方法。",
           "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-13",
+          "source": "社区更新 · 2026-12-14",
           "source_name": "WaytoAGI",
           "site_id": "waytoagi",
-          "published_at": "2026-12-13T23:09:39.263995Z"
-        },
-        {
-          "id": "cdbbf7c6c16f0ece521324f9c4dd7462a87e6781",
-          "title": "本周精选的 10 篇热门论文中，还有不少值得关注的发现：为什么同一个模型换个编程工具，成本能相差两倍？多个 AI 协作真的更高效吗？每篇都附有实验结果、核心结论和论文原文，推荐正在用 AI 干活的朋友看看。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-13",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-13T23:09:39.263995Z"
-        },
-        {
-          "id": "e1f5d09ed5f452165bb80ff9c551d8a588800f68",
-          "title": "这次，WaytoAGI 来到了香港世界人工智能大会（WAIC），与来自服装设计、影视创作、内容出海等领域的嘉宾，共同探讨 AI 创作的下一步。从一张设计图变成一件商品，到一部短片走向海外市场，一起来看看，AI 创作者如何跨过从作品到商业变现的那道坎。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-13",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-13T23:09:39.263995Z"
+          "published_at": "2026-12-15T08:00:30.608305Z"
         }
       ],
-      "source_count": 7,
+      "source_count": 5,
       "source_names": [
-        "社区更新 · 2026-12-13"
+        "社区更新 · 2026-12-14"
       ],
       "items": [
         {
-          "id": "117cf51834602514541995fe78c64e30ac3ddc57",
-          "title": "AI 发展这么快，现在学什么技能，才能保证自己未来不被淘汰？刚满 30 岁的 Dan Koe 给出了一个很有意思的建议：先去做点属于自己的东西，哪怕你还没找到真正的热爱。如果你也正处于职业迷茫期，尤其推荐试试文末的 9 个问题。",
+          "id": "dffec2aafb3205288d22b2198b611ef4c33947a5",
+          "title": "AI 的记忆力越好，干活就越靠谱吗？Anthropic 做了个有趣的实验，让两个模型玩《宝可梦》，一个记了 413 份文件，只拿到 1 枚徽章；另一个只记了 10 份文件，却拿到了 4 枚徽章。结果如何呢？一起来看看！",
           "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-13",
+          "source": "社区更新 · 2026-12-14",
           "source_name": "WaytoAGI",
           "site_id": "waytoagi",
-          "published_at": "2026-12-13T23:09:39.263995Z"
+          "published_at": "2026-12-15T08:00:30.608305Z"
         },
         {
-          "id": "978f103c6fce324ee00ccf92e1399bf489698309",
-          "title": "为什么给 AI 的资料越多、对话越长，它反而越容易忽略关键信息？Anthropic 在这篇关于上下文工程的文章中提到，AI 和人一样，注意力也是有限的。除了写好提示词，更重要的是决定每一步该让 AI 看到什么。",
+          "id": "e23dc9ba9bc27c1cee120efff201bad93bc28a19",
+          "title": "一项针对近 1000 名高中生的研究发现，使用 AI 辅助学习的学生，平时练习成绩高出 48%，可一旦拿走 AI，考试成绩反而比没用过 AI 的学生低了 17%。我们每天都在用 AI 学习，到底学会了多少？",
           "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-13",
+          "source": "社区更新 · 2026-12-14",
           "source_name": "WaytoAGI",
           "site_id": "waytoagi",
-          "published_at": "2026-12-13T23:09:39.263995Z"
+          "published_at": "2026-12-15T08:00:30.608305Z"
         },
         {
-          "id": "a53ea0a1346a17bce964a6b36d9a7d3acf33070d",
-          "title": "同样用 GPT-6.3 Astra 做 3D 网页，为什么别人的作品更有质感？歸藏实测发现，提前给 AI 一张符合自己审美的参考图，再让它反复截图对照、打磨细节，比单纯靠文字描述效果好得多。这次歸藏一口气分享了 7 个玩法，涵盖中式 3D 交互网页、像素风游戏、科普动画、播客音频处理、音乐修音等场景，还附上了对应的提示词和制作流程。想探索 Astra 创作能力的朋友，可以挑个感兴趣的案例跟着试试！",
+          "id": "114bd6220a64cec06fe2f575c456e765122bdc26",
+          "title": "做 AI 视频时，经常能刷到让人眼前一亮的画风，却不知道叫什么，更不知道该怎么用提示词还原。继上期分享 13 种私藏画风后，作者又整理了 19 种美术风格、19 张高清参考图和 77 组中文提示词，每种画风都标注了适合的创作题材。一起来看看！",
           "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-13",
+          "source": "社区更新 · 2026-12-14",
           "source_name": "WaytoAGI",
           "site_id": "waytoagi",
-          "published_at": "2026-12-13T23:09:39.263995Z"
+          "published_at": "2026-12-15T08:00:30.608305Z"
         },
         {
-          "id": "9090203a5b99b8fd68ac5c06dc1ee091d7341877",
-          "title": "成峰花了两天时间，拿着相同的提示词，对比了 GPT-6.3 Astra、Opus 5.5 和 Gemini 在视频创作中的实际表现。实测下来，GPT-6.3 更擅长制作素材、识别声音情绪，甚至能发现视频里一闪而过的错误；而 Opus 和 Gemini 更懂得如何让画面跟着口播节奏变化。做 AI 视频的朋友可以直接看看文中的同屏对比，找出最适合自己的模型组合。",
+          "id": "a6e79f6f6fd037d9b6042f15773cd1f7aa928ffd",
+          "title": "卡尔消耗了6亿 Token，专门为GPT-6.3 Astra打磨并开源了一套交互式3D PPT Skill。从高精度建模、光影处理到旁白配音，再到让 AI 自己回看视频、检查音画错位，整套流程都能自动完成，建模时间也从 7 小时缩短到 2 小时左右。做教学课件、科普内容和产品演示的朋友，推荐看看文中的实测效果！",
           "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-13",
+          "source": "社区更新 · 2026-12-14",
           "source_name": "WaytoAGI",
           "site_id": "waytoagi",
-          "published_at": "2026-12-13T23:09:39.263995Z"
+          "published_at": "2026-12-15T08:00:30.608305Z"
         },
         {
-          "id": "29d380f85a2bba7240e9bba57187b9e9f96559f8",
-          "title": "明明已经把那些高频的 AI 词汇都删掉了，为什么文章读起来还是一股 AI 味？作者拆解了中文互联网最常见的 11 种 AI 写作套路，从生硬的句式结构、刻意制造的情绪转折，到看似有道理却经不起推敲的逻辑，每一种都附有真实案例和成因分析。",
+          "id": "44f0e9945bb8a304b1a3fdfe454223392364f8f8",
+          "title": "看到喜欢的网页或 APP，截图丢给 AI 去复刻，布局能还原个七八分，但字体、间距、交互动效总差点意思。作者结合自己从零开发产品和修改现有原型的经验，分享了 5 种让 AI 还原页面的方法。",
           "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-13",
+          "source": "社区更新 · 2026-12-14",
           "source_name": "WaytoAGI",
           "site_id": "waytoagi",
-          "published_at": "2026-12-13T23:09:39.263995Z"
-        },
-        {
-          "id": "cdbbf7c6c16f0ece521324f9c4dd7462a87e6781",
-          "title": "本周精选的 10 篇热门论文中，还有不少值得关注的发现：为什么同一个模型换个编程工具，成本能相差两倍？多个 AI 协作真的更高效吗？每篇都附有实验结果、核心结论和论文原文，推荐正在用 AI 干活的朋友看看。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-13",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-13T23:09:39.263995Z"
-        },
-        {
-          "id": "e1f5d09ed5f452165bb80ff9c551d8a588800f68",
-          "title": "这次，WaytoAGI 来到了香港世界人工智能大会（WAIC），与来自服装设计、影视创作、内容出海等领域的嘉宾，共同探讨 AI 创作的下一步。从一张设计图变成一件商品，到一部短片走向海外市场，一起来看看，AI 创作者如何跨过从作品到商业变现的那道坎。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-13",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-13T23:09:39.263995Z"
+          "published_at": "2026-12-15T08:00:30.608305Z"
         }
       ],
-      "item_count": 7,
-      "duplicate_count": 7,
-      "score": 0.6313,
-      "importance": 0.6313,
-      "importance_score": 0.6313,
+      "item_count": 5,
+      "duplicate_count": 5,
+      "score": 0.6692,
+      "importance": 0.6692,
+      "importance_score": 0.6692,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.7897,
+        "recency": 1.0,
         "story_heat": 1.0
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-13T23:09:39.263995Z",
-      "latest_at": "2026-12-13T23:09:39.263995Z",
+      "earliest_at": "2026-12-15T08:00:30.608305Z",
+      "latest_at": "2026-12-15T08:00:30.608305Z",
       "primary_item": {
-        "id": "117cf51834602514541995fe78c64e30ac3ddc57",
-        "title": "AI 发展这么快，现在学什么技能，才能保证自己未来不被淘汰？刚满 30 岁的 Dan Koe 给出了一个很有意思的建议：先去做点属于自己的东西，哪怕你还没找到真正的热爱。如果你也正处于职业迷茫期，尤其推荐试试文末的 9 个问题。",
+        "id": "dffec2aafb3205288d22b2198b611ef4c33947a5",
+        "title": "AI 的记忆力越好，干活就越靠谱吗？Anthropic 做了个有趣的实验，让两个模型玩《宝可梦》，一个记了 413 份文件，只拿到 1 枚徽章；另一个只记了 10 份文件，却拿到了 4 枚徽章。结果如何呢？一起来看看！",
         "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-        "source": "社区更新 · 2026-12-13",
+        "source": "社区更新 · 2026-12-14",
         "source_name": "WaytoAGI"
       }
     },
     {
-      "story_id": "story_2faeeccce8d7",
-      "title": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
-      "url": "https://www.aibase.com/news/32878",
-      "primary_url": "https://www.aibase.com/news/32878",
+      "story_id": "story_3889011f509d",
+      "title": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
+      "url": "https://www.aibase.com/news/32890",
+      "primary_url": "https://www.aibase.com/news/32890",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "eb1f7b5e926732c6c12ef30f36f34f40161bf44b",
-          "title": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
-          "url": "https://www.aibase.com/news/32878",
+          "id": "c9f885c60702421cf273281098f593489d0e1524",
+          "title": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
+          "url": "https://www.aibase.com/news/32890",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T10:45:08.093280Z"
+          "published_at": "2026-12-15T08:00:30.608305Z"
         }
       ],
       "source_count": 1,
@@ -500,26 +876,26 @@
       ],
       "items": [
         {
-          "id": "eb1f7b5e926732c6c12ef30f36f34f40161bf44b",
-          "title": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
-          "url": "https://www.aibase.com/news/32878",
+          "id": "c9f885c60702421cf273281098f593489d0e1524",
+          "title": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
+          "url": "https://www.aibase.com/news/32890",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T10:45:08.093280Z"
+          "published_at": "2026-12-15T08:00:30.608305Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7556,
-      "importance": 0.7556,
-      "importance_score": 0.7556,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9335,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -527,32 +903,111 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-14T10:45:08.093280Z",
-      "latest_at": "2026-12-14T10:45:08.093280Z",
+      "earliest_at": "2026-12-15T08:00:30.608305Z",
+      "latest_at": "2026-12-15T08:00:30.608305Z",
       "primary_item": {
-        "id": "eb1f7b5e926732c6c12ef30f36f34f40161bf44b",
-        "title": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
-        "url": "https://www.aibase.com/news/32878",
+        "id": "c9f885c60702421cf273281098f593489d0e1524",
+        "title": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
+        "url": "https://www.aibase.com/news/32890",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_0ff0fea59751",
-      "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
-      "url": "https://www.aibase.com/news/32885",
-      "primary_url": "https://www.aibase.com/news/32885",
+      "story_id": "story_375bba7ee0e5",
+      "title": "甲骨文对人工智能熊嗤之以鼻，表示到 2030 年其人工智能建设的“资金充足” / Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+      "primary_url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+      "source": "TechCrunch AI",
+      "source_name": "Curated Media",
+      "sources": [
+        {
+          "id": "7be976ebe898f8a6d9bdcd77f47b0105bba4c4d1",
+          "title": "甲骨文对人工智能熊嗤之以鼻，表示到 2030 年其人工智能建设的“资金充足” / Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+          "source": "TechCrunch AI",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-15T00:46:47Z"
+        },
+        {
+          "id": "8ab9bbf1b4384f018df6bea62db27b0aa26ce5fc",
+          "title": "甲骨文对人工智能空头嗤之以鼻，表示到 2030 年其人工智能建设“资金充足” / Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+          "source": "TechCrunch",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-15T00:46:47Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "TechCrunch",
+        "TechCrunch AI"
+      ],
+      "items": [
+        {
+          "id": "7be976ebe898f8a6d9bdcd77f47b0105bba4c4d1",
+          "title": "甲骨文对人工智能熊嗤之以鼻，表示到 2030 年其人工智能建设的“资金充足” / Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+          "source": "TechCrunch AI",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-15T00:46:47Z"
+        },
+        {
+          "id": "8ab9bbf1b4384f018df6bea62db27b0aa26ce5fc",
+          "title": "甲骨文对人工智能空头嗤之以鼻，表示到 2030 年其人工智能建设“资金充足” / Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+          "source": "TechCrunch",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-15T00:46:47Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6309,
+      "importance": 0.6309,
+      "importance_score": 0.6309,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.5472,
+        "source_tier": 0.58,
+        "ai_relevance": 0.76,
+        "recency": 0.9009,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-15T00:46:47Z",
+      "latest_at": "2026-12-15T00:46:47Z",
+      "primary_item": {
+        "id": "7be976ebe898f8a6d9bdcd77f47b0105bba4c4d1",
+        "title": "甲骨文对人工智能熊嗤之以鼻，表示到 2030 年其人工智能建设的“资金充足” / Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+        "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+        "source": "TechCrunch AI",
+        "source_name": "Curated Media"
+      }
+    },
+    {
+      "story_id": "story_79c825294926",
+      "title": "Perplexity完成新一轮融资估值达350亿美元，英伟达参投",
+      "url": "https://www.aibase.com/news/32898",
+      "primary_url": "https://www.aibase.com/news/32898",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "094d7b7970a4d4619febe7f8659767d69a54dbf9",
-          "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
-          "url": "https://www.aibase.com/news/32885",
+          "id": "6559e53cecc4630d32553067e548846dd441a710",
+          "title": "Perplexity完成新一轮融资估值达350亿美元，英伟达参投",
+          "url": "https://www.aibase.com/news/32898",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T10:45:08.093280Z"
+          "published_at": "2026-12-15T08:00:30.608305Z"
         }
       ],
       "source_count": 1,
@@ -561,26 +1016,26 @@
       ],
       "items": [
         {
-          "id": "094d7b7970a4d4619febe7f8659767d69a54dbf9",
-          "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
-          "url": "https://www.aibase.com/news/32885",
+          "id": "6559e53cecc4630d32553067e548846dd441a710",
+          "title": "Perplexity完成新一轮融资估值达350亿美元，英伟达参投",
+          "url": "https://www.aibase.com/news/32898",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T10:45:08.093280Z"
+          "published_at": "2026-12-15T08:00:30.608305Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7556,
-      "importance": 0.7556,
-      "importance_score": 0.7556,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9335,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -588,32 +1043,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-14T10:45:08.093280Z",
-      "latest_at": "2026-12-14T10:45:08.093280Z",
+      "earliest_at": "2026-12-15T08:00:30.608305Z",
+      "latest_at": "2026-12-15T08:00:30.608305Z",
       "primary_item": {
-        "id": "094d7b7970a4d4619febe7f8659767d69a54dbf9",
-        "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
-        "url": "https://www.aibase.com/news/32885",
+        "id": "6559e53cecc4630d32553067e548846dd441a710",
+        "title": "Perplexity完成新一轮融资估值达350亿美元，英伟达参投",
+        "url": "https://www.aibase.com/news/32898",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_71f597a55da8",
-      "title": "火山引擎官宣Seedance新版本本周亮相:传2.6版支持45秒与70个素材",
-      "url": "https://www.aibase.com/news/32874",
-      "primary_url": "https://www.aibase.com/news/32874",
+      "story_id": "story_4764a826dffa",
+      "title": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
+      "url": "https://www.aibase.com/news/32891",
+      "primary_url": "https://www.aibase.com/news/32891",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "a2897ddef91997159fcb757c0020339d160984cc",
-          "title": "火山引擎官宣Seedance新版本本周亮相:传2.6版支持45秒与70个素材",
-          "url": "https://www.aibase.com/news/32874",
+          "id": "c8f573698817da30c3a8cb1e64499293775d06ef",
+          "title": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
+          "url": "https://www.aibase.com/news/32891",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T10:45:08.093280Z"
+          "published_at": "2026-12-15T08:00:30.608305Z"
         }
       ],
       "source_count": 1,
@@ -622,26 +1077,26 @@
       ],
       "items": [
         {
-          "id": "a2897ddef91997159fcb757c0020339d160984cc",
-          "title": "火山引擎官宣Seedance新版本本周亮相:传2.6版支持45秒与70个素材",
-          "url": "https://www.aibase.com/news/32874",
+          "id": "c8f573698817da30c3a8cb1e64499293775d06ef",
+          "title": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
+          "url": "https://www.aibase.com/news/32891",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T10:45:08.093280Z"
+          "published_at": "2026-12-15T08:00:30.608305Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7556,
-      "importance": 0.7556,
-      "importance_score": 0.7556,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9335,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -649,898 +1104,367 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-14T10:45:08.093280Z",
-      "latest_at": "2026-12-14T10:45:08.093280Z",
+      "earliest_at": "2026-12-15T08:00:30.608305Z",
+      "latest_at": "2026-12-15T08:00:30.608305Z",
       "primary_item": {
-        "id": "a2897ddef91997159fcb757c0020339d160984cc",
-        "title": "火山引擎官宣Seedance新版本本周亮相:传2.6版支持45秒与70个素材",
-        "url": "https://www.aibase.com/news/32874",
+        "id": "c8f573698817da30c3a8cb1e64499293775d06ef",
+        "title": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
+        "url": "https://www.aibase.com/news/32891",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_da8b0c8bd8ac",
-      "title": "openai / openai-食谱 / openai /      openai-cookbook",
-      "url": "https://github.com/openai/openai-cookbook",
-      "primary_url": "https://github.com/openai/openai-cookbook",
-      "source": "github",
-      "source_name": "NewsNow",
-      "sources": [
-        {
-          "id": "72a87682ed8d7d4ad6fd4ea3c6cfd198c0e6dbbb",
-          "title": "openai / openai-食谱 / openai /      openai-cookbook",
-          "url": "https://github.com/openai/openai-cookbook",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-14T15:05:24.824000Z"
-        },
-        {
-          "id": "bb5ef549f4e01f0cb53a2961b4a599781c18baea",
-          "title": "openai / openai-食谱 / openai / openai-cookbook",
-          "url": "https://github.com/openai/openai-cookbook",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "GitHub · Trending Today",
-        "github"
-      ],
-      "items": [
-        {
-          "id": "72a87682ed8d7d4ad6fd4ea3c6cfd198c0e6dbbb",
-          "title": "openai / openai-食谱 / openai /      openai-cookbook",
-          "url": "https://github.com/openai/openai-cookbook",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-14T15:05:24.824000Z"
-        },
-        {
-          "id": "bb5ef549f4e01f0cb53a2961b4a599781c18baea",
-          "title": "openai / openai-食谱 / openai / openai-cookbook",
-          "url": "https://github.com/openai/openai-cookbook",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5447,
-      "importance": 0.5447,
-      "importance_score": 0.5447,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9939,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-14T10:45:08.093280Z",
-      "latest_at": "2026-12-14T15:05:24.824000Z",
-      "primary_item": {
-        "id": "72a87682ed8d7d4ad6fd4ea3c6cfd198c0e6dbbb",
-        "title": "openai / openai-食谱 / openai /      openai-cookbook",
-        "url": "https://github.com/openai/openai-cookbook",
-        "source": "github",
-        "source_name": "NewsNow"
-      }
-    },
-    {
-      "story_id": "story_b0864f3f4110",
-      "title": "Ask HN: 你如何应对 AI 焦虑？",
-      "url": "https://news.ycombinator.com/item?id=50890747",
-      "primary_url": "https://news.ycombinator.com/item?id=50890747",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "88e343095ce835424dcd7bb0f4b62181b4f8de22",
-          "title": "Ask HN: 你如何应对 AI 焦虑？",
-          "url": "https://news.ycombinator.com/item?id=50890747",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-14T15:02:50.869000Z"
-        },
-        {
-          "id": "b7c2cd88f245074d2cf57ff21aa09f74b79e9040",
-          "title": "Ask HN: 你如何应对 AI 焦虑？ / Ask HN: How do you deal with AI anxiety?",
-          "url": "https://news.ycombinator.com/item?id=50890747",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-14T14:50:12Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "88e343095ce835424dcd7bb0f4b62181b4f8de22",
-          "title": "Ask HN: 你如何应对 AI 焦虑？",
-          "url": "https://news.ycombinator.com/item?id=50890747",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-14T15:02:50.869000Z"
-        },
-        {
-          "id": "b7c2cd88f245074d2cf57ff21aa09f74b79e9040",
-          "title": "Ask HN: 你如何应对 AI 焦虑？ / Ask HN: How do you deal with AI anxiety?",
-          "url": "https://news.ycombinator.com/item?id=50890747",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-14T14:50:12Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5446,
-      "importance": 0.5446,
-      "importance_score": 0.5446,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9933,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-14T14:50:12Z",
-      "latest_at": "2026-12-14T15:02:50.869000Z",
-      "primary_item": {
-        "id": "88e343095ce835424dcd7bb0f4b62181b4f8de22",
-        "title": "Ask HN: 你如何应对 AI 焦虑？",
-        "url": "https://news.ycombinator.com/item?id=50890747",
-        "source": "news.ycombinator.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_3253b60c24ed",
-      "title": "今日股市：随着Oracle财报出炉、AI交易备受关注，道指、标普500指数和纳斯达克指数走势震荡 - Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html",
-      "primary_url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html",
-      "source": "finance.yahoo.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "cea352e367735fd7b4cc48d76bcde6705fd80133",
-          "title": "今日股市：随着Oracle财报出炉、AI交易备受关注，道指、标普500指数和纳斯达克指数走势震荡 - Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html",
-          "source": "finance.yahoo.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-14T15:03:11.987000Z"
-        },
-        {
-          "id": "e3ca77aa3c44cf644e1ad117fd1387777baa1ad9",
-          "title": "今日股市：AI交易受关注，道指、标普500指数和纳斯达克期货震荡",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html",
-          "source": "finance.yahoo.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-14T09:26:41.998000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "finance.yahoo.com"
-      ],
-      "items": [
-        {
-          "id": "cea352e367735fd7b4cc48d76bcde6705fd80133",
-          "title": "今日股市：随着Oracle财报出炉、AI交易备受关注，道指、标普500指数和纳斯达克指数走势震荡 - Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html",
-          "source": "finance.yahoo.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-14T15:03:11.987000Z"
-        },
-        {
-          "id": "e3ca77aa3c44cf644e1ad117fd1387777baa1ad9",
-          "title": "今日股市：AI交易受关注，道指、标普500指数和纳斯达克期货震荡",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html",
-          "source": "finance.yahoo.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-14T09:26:41.998000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5446,
-      "importance": 0.5446,
-      "importance_score": 0.5446,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9934,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-14T09:26:41.998000Z",
-      "latest_at": "2026-12-14T15:03:11.987000Z",
-      "primary_item": {
-        "id": "cea352e367735fd7b4cc48d76bcde6705fd80133",
-        "title": "今日股市：随着Oracle财报出炉、AI交易备受关注，道指、标普500指数和纳斯达克指数走势震荡 - Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html",
-        "source": "finance.yahoo.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_aa1b61e8b5e6",
-      "title": "年轻观众对 AI 制作的内容兴趣正在减退",
-      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
-      "primary_url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
-      "source": "kidscreen.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "96e1cfd955927f602b19a8dff7dd491ce1dec7ad",
-          "title": "年轻观众对 AI 制作的内容兴趣正在减退",
-          "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
-          "source": "kidscreen.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-14T03:51:32.898000Z"
-        },
-        {
-          "id": "6f550fe080685d51733523a88241dcdd98a29273",
-          "title": "年轻观众对 AI 制作的内容兴趣正在减退 / Young viewers are losing interest in AI-made content",
-          "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-14T01:37:28Z"
-        },
-        {
-          "id": "0c1f285080899fb79940653d0e8be5a0ea94da23",
-          "title": "年轻观众对 AI 制作的内容兴趣正在减退 / Young viewers are rapidly losing interest in AI-made content",
-          "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-14T01:37:28Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "Hacker News · 24h最热",
-        "kidscreen.com"
-      ],
-      "items": [
-        {
-          "id": "96e1cfd955927f602b19a8dff7dd491ce1dec7ad",
-          "title": "年轻观众对 AI 制作的内容兴趣正在减退",
-          "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
-          "source": "kidscreen.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-14T03:51:32.898000Z"
-        },
-        {
-          "id": "6f550fe080685d51733523a88241dcdd98a29273",
-          "title": "年轻观众对 AI 制作的内容兴趣正在减退 / Young viewers are losing interest in AI-made content",
-          "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-14T01:37:28Z"
-        },
-        {
-          "id": "0c1f285080899fb79940653d0e8be5a0ea94da23",
-          "title": "年轻观众对 AI 制作的内容兴趣正在减退 / Young viewers are rapidly losing interest in AI-made content",
-          "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-14T01:37:28Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5429,
-      "importance": 0.5429,
-      "importance_score": 0.5429,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8451,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-14T01:37:28Z",
-      "latest_at": "2026-12-14T03:51:32.898000Z",
-      "primary_item": {
-        "id": "96e1cfd955927f602b19a8dff7dd491ce1dec7ad",
-        "title": "年轻观众对 AI 制作的内容兴趣正在减退",
-        "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
-        "source": "kidscreen.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_490421641559",
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "primary_url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "source": "api-docs.deepseek.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "d77f13582e61fa93b22033cfa5d4357b49ebace3",
-          "title": "DeepSeek-v4.1-Flash-1214",
-          "url": "https://api-docs.deepseek.com/zh-cn/updates",
-          "source": "api-docs.deepseek.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-14T13:10:40.335000Z"
-        },
-        {
-          "id": "285254dcea3eb7b97635d3c6be65e4746f3734b2",
-          "title": "DeepSeek-v4.1-Flash-1214",
-          "url": "https://news.ycombinator.com/item?id=50889013",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-14T12:40:17Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "api-docs.deepseek.com",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "d77f13582e61fa93b22033cfa5d4357b49ebace3",
-          "title": "DeepSeek-v4.1-Flash-1214",
-          "url": "https://api-docs.deepseek.com/zh-cn/updates",
-          "source": "api-docs.deepseek.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-14T13:10:40.335000Z"
-        },
-        {
-          "id": "285254dcea3eb7b97635d3c6be65e4746f3734b2",
-          "title": "DeepSeek-v4.1-Flash-1214",
-          "url": "https://news.ycombinator.com/item?id=50889013",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-14T12:40:17Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5398,
-      "importance": 0.5398,
-      "importance_score": 0.5398,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9668,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-14T12:40:17Z",
-      "latest_at": "2026-12-14T13:10:40.335000Z",
-      "primary_item": {
-        "id": "d77f13582e61fa93b22033cfa5d4357b49ebace3",
-        "title": "DeepSeek-v4.1-Flash-1214",
-        "url": "https://api-docs.deepseek.com/zh-cn/updates",
-        "source": "api-docs.deepseek.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_4e59aff4898c",
-      "title": "NSA协调使OpenAI和Anthropic的加密警告最多延迟了七周 - Axios",
-      "url": "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic",
-      "primary_url": "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic",
-      "source": "www.axios.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "76af3686a3d07fb38623444f9a3c82d6f1e05e0d",
-          "title": "NSA协调使OpenAI和Anthropic的加密警告最多延迟了七周 - Axios",
-          "url": "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic",
-          "source": "www.axios.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-14T12:38:42.058000Z"
-        },
-        {
-          "id": "56b5ac4996bd70045ee1cb07a1ff03596bc4f12a",
-          "title": "NSA协调使OpenAI和Anthropic的加密警告延迟了长达七周",
-          "url": "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic",
-          "source": "www.axios.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-14T10:14:36.044000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "www.axios.com"
-      ],
-      "items": [
-        {
-          "id": "76af3686a3d07fb38623444f9a3c82d6f1e05e0d",
-          "title": "NSA协调使OpenAI和Anthropic的加密警告最多延迟了七周 - Axios",
-          "url": "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic",
-          "source": "www.axios.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-14T12:38:42.058000Z"
-        },
-        {
-          "id": "56b5ac4996bd70045ee1cb07a1ff03596bc4f12a",
-          "title": "NSA协调使OpenAI和Anthropic的加密警告延迟了长达七周",
-          "url": "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic",
-          "source": "www.axios.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-14T10:14:36.044000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5385,
-      "importance": 0.5385,
-      "importance_score": 0.5385,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9594,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-14T10:14:36.044000Z",
-      "latest_at": "2026-12-14T12:38:42.058000Z",
-      "primary_item": {
-        "id": "76af3686a3d07fb38623444f9a3c82d6f1e05e0d",
-        "title": "NSA协调使OpenAI和Anthropic的加密警告最多延迟了七周 - Axios",
-        "url": "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic",
-        "source": "www.axios.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_47fe56ce1349",
-      "title": "AI秃鹫吞噬破产公司的残骸，靠员工数据大快朵颐",
-      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data",
-      "primary_url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data",
-      "source": "arstechnica.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "229f31126564440fe1a47b3ca3ba3e2ea85a72b7",
-          "title": "AI秃鹫吞噬破产公司的残骸，靠员工数据大快朵颐",
-          "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data",
-          "source": "arstechnica.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-14T12:22:39.561000Z"
-        },
-        {
-          "id": "38e5ac28c19a0400e05c0363c96d8ea00faea9d8",
-          "title": "AI秃鹫吞噬破产公司的残骸，靠员工数据大快朵颐 / AI vultures devour remains of bankrupt companies and feast on employee data",
-          "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data",
-          "source": "Ars Technica",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-14T12:00:59Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Ars Technica",
-        "arstechnica.com"
-      ],
-      "items": [
-        {
-          "id": "229f31126564440fe1a47b3ca3ba3e2ea85a72b7",
-          "title": "AI秃鹫吞噬破产公司的残骸，靠员工数据大快朵颐",
-          "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data",
-          "source": "arstechnica.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-14T12:22:39.561000Z"
-        },
-        {
-          "id": "38e5ac28c19a0400e05c0363c96d8ea00faea9d8",
-          "title": "AI秃鹫吞噬破产公司的残骸，靠员工数据大快朵颐 / AI vultures devour remains of bankrupt companies and feast on employee data",
-          "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data",
-          "source": "Ars Technica",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-14T12:00:59Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5378,
-      "importance": 0.5378,
-      "importance_score": 0.5378,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9557,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-14T12:00:59Z",
-      "latest_at": "2026-12-14T12:22:39.561000Z",
-      "primary_item": {
-        "id": "229f31126564440fe1a47b3ca3ba3e2ea85a72b7",
-        "title": "AI秃鹫吞噬破产公司的残骸，靠员工数据大快朵颐",
-        "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data",
-        "source": "arstechnica.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_5f3b21d352c4",
-      "title": "Radio ga ga 用模拟表盘和电子墨水显示屏取代屏幕，实现 AI 音频 / Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio",
-      "primary_url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "550d799f15a7a24ad39d38dbee56d36bed629800",
-          "title": "Radio ga ga 用模拟表盘和电子墨水显示屏取代屏幕，实现 AI 音频 / Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-          "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-14T12:20:10Z"
-        },
-        {
-          "id": "88d347f11fb5dded9519f6144ceb556873d1bf74",
-          "title": "Radio ga ga 用模拟表盘和电子墨水显示屏取代屏幕，实现 AI 音频 / Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-          "url": "https://news.ycombinator.com/item?id=50888828",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-14T12:20:10Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "550d799f15a7a24ad39d38dbee56d36bed629800",
-          "title": "Radio ga ga 用模拟表盘和电子墨水显示屏取代屏幕，实现 AI 音频 / Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-          "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-14T12:20:10Z"
-        },
-        {
-          "id": "88d347f11fb5dded9519f6144ceb556873d1bf74",
-          "title": "Radio ga ga 用模拟表盘和电子墨水显示屏取代屏幕，实现 AI 音频 / Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-          "url": "https://news.ycombinator.com/item?id=50888828",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-14T12:20:10Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5377,
-      "importance": 0.5377,
-      "importance_score": 0.5377,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9551,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-14T12:20:10Z",
-      "latest_at": "2026-12-14T12:20:10Z",
-      "primary_item": {
-        "id": "550d799f15a7a24ad39d38dbee56d36bed629800",
-        "title": "Radio ga ga 用模拟表盘和电子墨水显示屏取代屏幕，实现 AI 音频 / Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-        "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
-      }
-    },
-    {
-      "story_id": "story_9509cdd83ffc",
-      "title": "AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延",
-      "url": "https://www.air.security/blog-posts/ai-hulud",
-      "primary_url": "https://www.air.security/blog-posts/ai-hulud",
-      "source": "www.air.security",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "574dbd279206d0385825ca005dd1958832aaa6e6",
-          "title": "AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延",
-          "url": "https://www.air.security/blog-posts/ai-hulud",
-          "source": "www.air.security",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-14T11:18:44.624000Z"
-        },
-        {
-          "id": "c21d8c05dc06614fb9f0f6f7c8345791af896a3d",
-          "title": "AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延 / AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-          "url": "https://www.air.security/blog-posts/ai-hulud",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Readhub · AI",
-        "www.air.security"
-      ],
-      "items": [
-        {
-          "id": "574dbd279206d0385825ca005dd1958832aaa6e6",
-          "title": "AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延",
-          "url": "https://www.air.security/blog-posts/ai-hulud",
-          "source": "www.air.security",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-14T11:18:44.624000Z"
-        },
-        {
-          "id": "c21d8c05dc06614fb9f0f6f7c8345791af896a3d",
-          "title": "AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延 / AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-          "url": "https://www.air.security/blog-posts/ai-hulud",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5352,
-      "importance": 0.5352,
-      "importance_score": 0.5352,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9411,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-13T23:09:39.263995Z",
-      "latest_at": "2026-12-14T11:18:44.624000Z",
-      "primary_item": {
-        "id": "574dbd279206d0385825ca005dd1958832aaa6e6",
-        "title": "AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延",
-        "url": "https://www.air.security/blog-posts/ai-hulud",
-        "source": "www.air.security",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_04beb3fdfc23",
-      "title": "世界不再等待中美达成AI协议",
-      "url": "https://www.politico.com/news/2026/12/14/us-china-ai-g20-florida-01209156",
-      "primary_url": "https://www.politico.com/news/2026/12/14/us-china-ai-g20-florida-01209156",
-      "source": "www.politico.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "f7dac59e5ff8337b848aee67c6d614db1357b8a3",
-          "title": "世界不再等待中美达成AI协议",
-          "url": "https://www.politico.com/news/2026/12/14/us-china-ai-g20-florida-01209156",
-          "source": "www.politico.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-14T11:02:47.864000Z"
-        },
-        {
-          "id": "a90ec005e5e0543595930498a433f7c28905cc37",
-          "title": "世界不再等待美中达成AI协议 - Politico",
-          "url": "https://www.politico.com/news/2026/12/14/us-china-ai-g20-florida-01209156",
-          "source": "www.politico.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-14T11:00:00Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "www.politico.com"
-      ],
-      "items": [
-        {
-          "id": "f7dac59e5ff8337b848aee67c6d614db1357b8a3",
-          "title": "世界不再等待中美达成AI协议",
-          "url": "https://www.politico.com/news/2026/12/14/us-china-ai-g20-florida-01209156",
-          "source": "www.politico.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-14T11:02:47.864000Z"
-        },
-        {
-          "id": "a90ec005e5e0543595930498a433f7c28905cc37",
-          "title": "世界不再等待美中达成AI协议 - Politico",
-          "url": "https://www.politico.com/news/2026/12/14/us-china-ai-g20-florida-01209156",
-          "source": "www.politico.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-14T11:00:00Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5346,
-      "importance": 0.5346,
-      "importance_score": 0.5346,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9375,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-14T11:00:00Z",
-      "latest_at": "2026-12-14T11:02:47.864000Z",
-      "primary_item": {
-        "id": "f7dac59e5ff8337b848aee67c6d614db1357b8a3",
-        "title": "世界不再等待中美达成AI协议",
-        "url": "https://www.politico.com/news/2026/12/14/us-china-ai-g20-florida-01209156",
-        "source": "www.politico.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_06772aa659e9",
-      "title": "人工智能蓬勃发展——却让经济其他领域喘不过气来",
-      "url": "https://www.businessinsider.com/ai-boom-crushing-us-economy-money-jobs-2026-12",
-      "primary_url": "https://www.businessinsider.com/ai-boom-crushing-us-economy-money-jobs-2026-12",
+      "story_id": "story_51c80eec27b6",
+      "title": "Surge AI 正在逐步停止向中国公司销售 - Business Insider",
+      "url": "https://www.businessinsider.com/surge-ai-scales-back-china-work-us-data-backlash-2026-12",
+      "primary_url": "https://www.businessinsider.com/surge-ai-scales-back-china-work-us-data-backlash-2026-12",
       "source": "www.businessinsider.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "29893a03305885099f19da9ecc5d53cf6166905c",
-          "title": "人工智能蓬勃发展——却让经济其他领域喘不过气来",
-          "url": "https://www.businessinsider.com/ai-boom-crushing-us-economy-money-jobs-2026-12",
+          "id": "c733076adc465aeb737abe77fce67c72120e0f23",
+          "title": "Surge AI 正在逐步停止向中国公司销售 - Business Insider",
+          "url": "https://www.businessinsider.com/surge-ai-scales-back-china-work-us-data-backlash-2026-12",
           "source": "www.businessinsider.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-14T09:42:31.544000Z"
+          "published_at": "2026-12-15T04:38:33.787000Z"
         },
         {
-          "id": "e004eabb5e63d82326347863c4e3e25d13271ade",
-          "title": "人工智能蓬勃发展——却让经济其他领域喘不过气来 / AI is booming — and it's crushing the rest of the economy",
-          "url": "https://www.businessinsider.com/ai-boom-crushing-us-economy-money-jobs-2026-12",
+          "id": "61da656480e6ce65848e8daf1a9abc0f47d53a96",
+          "title": "Surge AI 正在逐步停止向中国公司销售产品",
+          "url": "https://www.businessinsider.com/surge-ai-scales-back-china-work-us-data-backlash-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-15T01:10:42.098000Z"
+        },
+        {
+          "id": "4e7e66b4f022ec78cbd8a54775d54d6da32ec1ad",
+          "title": "Surge AI 正在逐步停止向中国公司销售产品 / Surge AI is winding down its sales to Chinese companies",
+          "url": "https://www.businessinsider.com/surge-ai-scales-back-china-work-us-data-backlash-2026-12",
           "source": "Business Insider",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-14T09:27:01Z"
+          "published_at": "2026-12-15T01:03:11Z"
         }
       ],
-      "source_count": 2,
+      "source_count": 3,
       "source_names": [
         "Business Insider",
         "www.businessinsider.com"
       ],
       "items": [
         {
-          "id": "29893a03305885099f19da9ecc5d53cf6166905c",
-          "title": "人工智能蓬勃发展——却让经济其他领域喘不过气来",
-          "url": "https://www.businessinsider.com/ai-boom-crushing-us-economy-money-jobs-2026-12",
+          "id": "c733076adc465aeb737abe77fce67c72120e0f23",
+          "title": "Surge AI 正在逐步停止向中国公司销售 - Business Insider",
+          "url": "https://www.businessinsider.com/surge-ai-scales-back-china-work-us-data-backlash-2026-12",
           "source": "www.businessinsider.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-14T09:42:31.544000Z"
+          "published_at": "2026-12-15T04:38:33.787000Z"
         },
         {
-          "id": "e004eabb5e63d82326347863c4e3e25d13271ade",
-          "title": "人工智能蓬勃发展——却让经济其他领域喘不过气来 / AI is booming — and it's crushing the rest of the economy",
-          "url": "https://www.businessinsider.com/ai-boom-crushing-us-economy-money-jobs-2026-12",
+          "id": "61da656480e6ce65848e8daf1a9abc0f47d53a96",
+          "title": "Surge AI 正在逐步停止向中国公司销售产品",
+          "url": "https://www.businessinsider.com/surge-ai-scales-back-china-work-us-data-backlash-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-15T01:10:42.098000Z"
+        },
+        {
+          "id": "4e7e66b4f022ec78cbd8a54775d54d6da32ec1ad",
+          "title": "Surge AI 正在逐步停止向中国公司销售产品 / Surge AI is winding down its sales to Chinese companies",
+          "url": "https://www.businessinsider.com/surge-ai-scales-back-china-work-us-data-backlash-2026-12",
           "source": "Business Insider",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-14T09:27:01Z"
+          "published_at": "2026-12-15T01:03:11Z"
         }
       ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5313,
-      "importance": 0.5313,
-      "importance_score": 0.5313,
-      "importance_label": "值得关注",
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5623,
+      "importance": 0.5623,
+      "importance_score": 0.5623,
+      "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9196,
-        "story_heat": 0.25
+        "recency": 0.9526,
+        "story_heat": 0.5
       },
-      "category": "watch",
+      "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-14T09:27:01Z",
-      "latest_at": "2026-12-14T09:42:31.544000Z",
+      "earliest_at": "2026-12-15T01:03:11Z",
+      "latest_at": "2026-12-15T04:38:33.787000Z",
       "primary_item": {
-        "id": "29893a03305885099f19da9ecc5d53cf6166905c",
-        "title": "人工智能蓬勃发展——却让经济其他领域喘不过气来",
-        "url": "https://www.businessinsider.com/ai-boom-crushing-us-economy-money-jobs-2026-12",
+        "id": "c733076adc465aeb737abe77fce67c72120e0f23",
+        "title": "Surge AI 正在逐步停止向中国公司销售 - Business Insider",
+        "url": "https://www.businessinsider.com/surge-ai-scales-back-china-work-us-data-backlash-2026-12",
         "source": "www.businessinsider.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_d56d88630d63",
+      "title": "等着看 AI 将注意力转向人文和社会科学领域的论文",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "primary_url": "https://twitter.com/paulg/status/2132515722815316160",
+      "source": "twitter.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "1f1fa269a8425c4097d74d4ca9211f3ee0fb5d35",
+          "title": "等着看 AI 将注意力转向人文和社会科学领域的论文",
+          "url": "https://twitter.com/paulg/status/2132515722815316160",
+          "source": "twitter.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-15T03:50:48.938000Z"
+        },
+        {
+          "id": "6231ec81433fb2cb34004aca159d9bae25e1464d",
+          "title": "等着看 AI 将注意力转向人文和社会科学领域的论文 / Wait till AI turns its attention to papers in the humanities and social sciences",
+          "url": "https://twitter.com/paulg/status/2132515722815316160",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-14T18:25:33Z"
+        },
+        {
+          "id": "7141c94d0496de7cb4fae09b94748bc6d98f13b7",
+          "title": "等到AI把注意力转向人文社科论文 / Wait till AI turns its attention to papers in the humanities and social sciences",
+          "url": "https://news.ycombinator.com/item?id=50894420",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-14T18:25:33Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "twitter.com"
+      ],
+      "items": [
+        {
+          "id": "1f1fa269a8425c4097d74d4ca9211f3ee0fb5d35",
+          "title": "等着看 AI 将注意力转向人文和社会科学领域的论文",
+          "url": "https://twitter.com/paulg/status/2132515722815316160",
+          "source": "twitter.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-15T03:50:48.938000Z"
+        },
+        {
+          "id": "6231ec81433fb2cb34004aca159d9bae25e1464d",
+          "title": "等着看 AI 将注意力转向人文和社会科学领域的论文 / Wait till AI turns its attention to papers in the humanities and social sciences",
+          "url": "https://twitter.com/paulg/status/2132515722815316160",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-14T18:25:33Z"
+        },
+        {
+          "id": "7141c94d0496de7cb4fae09b94748bc6d98f13b7",
+          "title": "等到AI把注意力转向人文社科论文 / Wait till AI turns its attention to papers in the humanities and social sciences",
+          "url": "https://news.ycombinator.com/item?id=50894420",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-14T18:25:33Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5603,
+      "importance": 0.5603,
+      "importance_score": 0.5603,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9417,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-14T18:25:33Z",
+      "latest_at": "2026-12-15T03:50:48.938000Z",
+      "primary_item": {
+        "id": "1f1fa269a8425c4097d74d4ca9211f3ee0fb5d35",
+        "title": "等着看 AI 将注意力转向人文和社会科学领域的论文",
+        "url": "https://twitter.com/paulg/status/2132515722815316160",
+        "source": "twitter.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_d7f73612d739",
+      "title": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
+      "url": "https://www.aibase.com/news/32907",
+      "primary_url": "https://www.aibase.com/news/32907",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "0c8beac3d29021fb638b0241cf5c793f5a91884a",
+          "title": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
+          "url": "https://www.aibase.com/news/32907",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T08:00:30.608305Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "0c8beac3d29021fb638b0241cf5c793f5a91884a",
+          "title": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
+          "url": "https://www.aibase.com/news/32907",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T08:00:30.608305Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-15T08:00:30.608305Z",
+      "latest_at": "2026-12-15T08:00:30.608305Z",
+      "primary_item": {
+        "id": "0c8beac3d29021fb638b0241cf5c793f5a91884a",
+        "title": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
+        "url": "https://www.aibase.com/news/32907",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_ee9a46c1cdca",
+      "title": "GPT-6.3 Astra 在视频创作和 3D 建模方面表现强悍",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "primary_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "source": "simonwillison.net",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "b11d66b30da73246e5b430b8c676c332c6f6c4fd",
+          "title": "GPT-6.3 Astra 在视频创作和 3D 建模方面表现强悍",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+          "source": "simonwillison.net",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-15T02:30:49.589000Z"
+        },
+        {
+          "id": "55ecee986e1be5597809c96ba8752df4e60efe00",
+          "title": "GPT-6.3 Astra 在视频创作和 3D 建模方面表现强悍 / GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-15T00:41:50Z"
+        },
+        {
+          "id": "ce2856cda178255b333efa8e4b5eec5b31811e99",
+          "title": "GPT-6.3 Astra 是视频创作和 3D 建模领域的野兽 / GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "url": "https://news.ycombinator.com/item?id=50899404",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-15T00:41:50Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "simonwillison.net"
+      ],
+      "items": [
+        {
+          "id": "b11d66b30da73246e5b430b8c676c332c6f6c4fd",
+          "title": "GPT-6.3 Astra 在视频创作和 3D 建模方面表现强悍",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+          "source": "simonwillison.net",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-15T02:30:49.589000Z"
+        },
+        {
+          "id": "55ecee986e1be5597809c96ba8752df4e60efe00",
+          "title": "GPT-6.3 Astra 在视频创作和 3D 建模方面表现强悍 / GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-15T00:41:50Z"
+        },
+        {
+          "id": "ce2856cda178255b333efa8e4b5eec5b31811e99",
+          "title": "GPT-6.3 Astra 是视频创作和 3D 建模领域的野兽 / GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "url": "https://news.ycombinator.com/item?id=50899404",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-15T00:41:50Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5571,
+      "importance": 0.5571,
+      "importance_score": 0.5571,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9237,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-15T00:41:50Z",
+      "latest_at": "2026-12-15T02:30:49.589000Z",
+      "primary_item": {
+        "id": "b11d66b30da73246e5b430b8c676c332c6f6c4fd",
+        "title": "GPT-6.3 Astra 在视频创作和 3D 建模方面表现强悍",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+        "source": "simonwillison.net",
         "source_name": "Buzzing"
       }
     }
