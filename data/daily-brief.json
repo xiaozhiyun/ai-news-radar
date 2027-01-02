@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T03:42:28.864011Z",
+  "generated_at": "2027-01-02T07:39:59.505626Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -128,15 +128,15 @@
       ],
       "item_count": 6,
       "duplicate_count": 6,
-      "score": 0.6282,
-      "importance": 0.6282,
-      "importance_score": 0.6282,
+      "score": 0.6204,
+      "importance": 0.6204,
+      "importance_score": 0.6204,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.7721,
+        "recency": 0.7292,
         "story_heat": 1.0
       },
       "category": "multi_source",
@@ -226,15 +226,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.6271,
-      "importance": 0.6271,
-      "importance_score": 0.6271,
+      "score": 0.6185,
+      "importance": 0.6185,
+      "importance_score": 0.6185,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.5112,
         "source_tier": 0.58,
         "ai_relevance": 0.71,
-        "recency": 0.8561,
+        "recency": 0.8085,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -249,6 +249,104 @@
         "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
         "source": "The Verge",
         "source_name": "Curated Media"
+      }
+    },
+    {
+      "story_id": "story_445010cbbcf8",
+      "title": "LLM 的 2026 年：工具循环之年",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "primary_url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "source": "simonwillison.net",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "d0f9cd16c68807036861cc322c21856f144ea0e2",
+          "title": "LLM 的 2026 年：工具循环之年",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+          "source": "simonwillison.net",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T04:43:52.633000Z"
+        },
+        {
+          "id": "f7be72c75e8cd46185b5d6a82535b532d73edc5b",
+          "title": "LLM 的 2026 年：工具循环之年 / 2026 in LLMs: The year of tools in a loop",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "47b810546aed789c166fc4d48e9cf6727bafc426",
+          "title": "法学硕士 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
+          "url": "https://news.ycombinator.com/item?id=51154827",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-02T01:14:47Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Readhub · AI",
+        "hackernews",
+        "simonwillison.net"
+      ],
+      "items": [
+        {
+          "id": "d0f9cd16c68807036861cc322c21856f144ea0e2",
+          "title": "LLM 的 2026 年：工具循环之年",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+          "source": "simonwillison.net",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T04:43:52.633000Z"
+        },
+        {
+          "id": "f7be72c75e8cd46185b5d6a82535b532d73edc5b",
+          "title": "LLM 的 2026 年：工具循环之年 / 2026 in LLMs: The year of tools in a loop",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "47b810546aed789c166fc4d48e9cf6727bafc426",
+          "title": "法学硕士 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
+          "url": "https://news.ycombinator.com/item?id=51154827",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-02T01:14:47Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5633,
+      "importance": 0.5633,
+      "importance_score": 0.5633,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9585,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-02T01:14:47Z",
+      "latest_at": "2027-01-02T04:43:52.633000Z",
+      "primary_item": {
+        "id": "d0f9cd16c68807036861cc322c21856f144ea0e2",
+        "title": "LLM 的 2026 年：工具循环之年",
+        "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+        "source": "simonwillison.net",
+        "source_name": "Buzzing"
       }
     },
     {
@@ -324,15 +422,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.564,
-      "importance": 0.564,
-      "importance_score": 0.564,
+      "score": 0.5543,
+      "importance": 0.5543,
+      "importance_score": 0.5543,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.962,
+        "recency": 0.9086,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -422,15 +520,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5619,
-      "importance": 0.5619,
-      "importance_score": 0.5619,
+      "score": 0.5524,
+      "importance": 0.5524,
+      "importance_score": 0.5524,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9507,
+        "recency": 0.8979,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -444,6 +542,85 @@
         "title": "仅用 18 KiB 的 C 代码实现无 AI 语音检测",
         "url": "https://arxiv.org/abs/2612.49265",
         "source": "arxiv.org",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_cdf2e25dcc0d",
+      "title": "埃隆·马斯克称，SpaceX不会限制其新款Grok模型用于竞争对手的AI研究 - Business Insider",
+      "url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1",
+      "primary_url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1",
+      "source": "www.businessinsider.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "95695c798f074486f468339b8626f47b310c45f2",
+          "title": "埃隆·马斯克称，SpaceX不会限制其新款Grok模型用于竞争对手的AI研究 - Business Insider",
+          "url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T06:51:37.367000Z"
+        },
+        {
+          "id": "4fc88508de87b9590335ad83f9ab4de00108a229",
+          "title": "埃隆·马斯克称，SpaceX不会限制其新款Grok模型用于竞争对手的AI研究 - Business Insider / Elon Musk says SpaceX won't limit its new Grok model when used in rival AI research",
+          "url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T11:11:52Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Business Insider",
+        "www.businessinsider.com"
+      ],
+      "items": [
+        {
+          "id": "95695c798f074486f468339b8626f47b310c45f2",
+          "title": "埃隆·马斯克称，SpaceX不会限制其新款Grok模型用于竞争对手的AI研究 - Business Insider",
+          "url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T06:51:37.367000Z"
+        },
+        {
+          "id": "4fc88508de87b9590335ad83f9ab4de00108a229",
+          "title": "埃隆·马斯克称，SpaceX不会限制其新款Grok模型用于竞争对手的AI研究 - Business Insider / Elon Musk says SpaceX won't limit its new Grok model when used in rival AI research",
+          "url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T11:11:52Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5437,
+      "importance": 0.5437,
+      "importance_score": 0.5437,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9884,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T11:11:52Z",
+      "latest_at": "2027-01-02T06:51:37.367000Z",
+      "primary_item": {
+        "id": "95695c798f074486f468339b8626f47b310c45f2",
+        "title": "埃隆·马斯克称，SpaceX不会限制其新款Grok模型用于竞争对手的AI研究 - Business Insider",
+        "url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1",
+        "source": "www.businessinsider.com",
         "source_name": "Buzzing"
       }
     },
@@ -520,15 +697,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5499,
-      "importance": 0.5499,
-      "importance_score": 0.5499,
+      "score": 0.541,
+      "importance": 0.541,
+      "importance_score": 0.541,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8836,
+        "recency": 0.8345,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -546,82 +723,81 @@
       }
     },
     {
-      "story_id": "story_445010cbbcf8",
-      "title": "法学硕士 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
-      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
-      "primary_url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
-      "source": "Readhub · AI",
-      "source_name": "TopHub",
+      "story_id": "story_8e82b1e5067f",
+      "title": "Anthropic 就分享 Claude 聊天记录和位置数据道歉 - Bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+      "primary_url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+      "source": "www.bloomberg.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "f7be72c75e8cd46185b5d6a82535b532d73edc5b",
-          "title": "法学硕士 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
-          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
+          "id": "b334fb7dbff1c041556a221b5e6da26832699ba5",
+          "title": "Anthropic 就分享 Claude 聊天记录和位置数据道歉 - Bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T04:43:52.644000Z"
         },
         {
-          "id": "47b810546aed789c166fc4d48e9cf6727bafc426",
-          "title": "法学硕士 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
-          "url": "https://news.ycombinator.com/item?id=51154827",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-02T01:14:47Z"
+          "id": "9f375ebefa20d33f967d64315b8102d7ebe1b809",
+          "title": "Anthropic 就分享 Claude 聊天记录和位置数据道歉",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T20:28:39.657000Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Readhub · AI",
-        "hackernews"
+        "www.bloomberg.com"
       ],
       "items": [
         {
-          "id": "f7be72c75e8cd46185b5d6a82535b532d73edc5b",
-          "title": "法学硕士 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
-          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
+          "id": "b334fb7dbff1c041556a221b5e6da26832699ba5",
+          "title": "Anthropic 就分享 Claude 聊天记录和位置数据道歉 - Bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T04:43:52.644000Z"
         },
         {
-          "id": "47b810546aed789c166fc4d48e9cf6727bafc426",
-          "title": "法学硕士 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
-          "url": "https://news.ycombinator.com/item?id=51154827",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-02T01:14:47Z"
+          "id": "9f375ebefa20d33f967d64315b8102d7ebe1b809",
+          "title": "Anthropic 就分享 Claude 聊天记录和位置数据道歉",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T20:28:39.657000Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5458,
-      "importance": 0.5458,
-      "importance_score": 0.5458,
+      "score": 0.5383,
+      "importance": 0.5383,
+      "importance_score": 0.5383,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.9585,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2027-01-02T01:14:47Z",
-      "latest_at": "2027-01-02T03:42:28.864011Z",
+      "earliest_at": "2027-01-01T20:28:39.657000Z",
+      "latest_at": "2027-01-02T04:43:52.644000Z",
       "primary_item": {
-        "id": "f7be72c75e8cd46185b5d6a82535b532d73edc5b",
-        "title": "法学硕士 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
-        "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
-        "source": "Readhub · AI",
-        "source_name": "TopHub"
+        "id": "b334fb7dbff1c041556a221b5e6da26832699ba5",
+        "title": "Anthropic 就分享 Claude 聊天记录和位置数据道歉 - Bloomberg.com",
+        "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+        "source": "www.bloomberg.com",
+        "source_name": "Buzzing"
       }
     },
     {
@@ -697,15 +873,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5456,
-      "importance": 0.5456,
-      "importance_score": 0.5456,
+      "score": 0.537,
+      "importance": 0.537,
+      "importance_score": 0.537,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8602,
+        "recency": 0.8124,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -795,15 +971,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5438,
-      "importance": 0.5438,
-      "importance_score": 0.5438,
+      "score": 0.5353,
+      "importance": 0.5353,
+      "importance_score": 0.5353,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8502,
+        "recency": 0.803,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -891,15 +1067,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5433,
-      "importance": 0.5433,
-      "importance_score": 0.5433,
+      "score": 0.5348,
+      "importance": 0.5348,
+      "importance_score": 0.5348,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.847,
+        "recency": 0.7999,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -917,30 +1093,30 @@
       }
     },
     {
-      "story_id": "story_758f14e7b1b3",
-      "title": "Gemini 4 Neon 持续削弱 / Gemini 4 Neon is in a sustained nerf",
-      "url": "https://www.nerfcheck.com",
-      "primary_url": "https://www.nerfcheck.com",
+      "story_id": "story_abbfb570ef66",
+      "title": "斯图尔特·布兰德去世 / Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "primary_url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
       "source": "Hacker News · 24h最热",
       "source_name": "Zeli",
       "sources": [
         {
-          "id": "a090454907ec07561c7a65e24833da2fb21b5c28",
-          "title": "Gemini 4 Neon 持续削弱 / Gemini 4 Neon is in a sustained nerf",
-          "url": "https://www.nerfcheck.com",
+          "id": "5ef08a419cd5cad3ede0804deb59c9cb071019ee",
+          "title": "斯图尔特·布兰德去世 / Stewart Brand has died",
+          "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2027-01-02T01:39:18Z"
+          "published_at": "2027-01-02T02:42:33Z"
         },
         {
-          "id": "fb955e7611161c56f012f31f4f6180db0cd359ef",
-          "title": "双子座霓虹灯削弱 / Gemini Neon Nerfed",
-          "url": "https://www.nerfcheck.com",
+          "id": "96b40acf2af838c6d4b10672ae84b7b20ad78b86",
+          "title": "斯图尔特·布兰德去世 / Stewart Brand, Creator of the 'Whole Earth Catalog,' Has Died",
+          "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2027-01-01T05:53:23Z"
+          "published_at": "2027-01-02T02:42:33Z"
         }
       ],
       "source_count": 2,
@@ -949,147 +1125,49 @@
       ],
       "items": [
         {
-          "id": "a090454907ec07561c7a65e24833da2fb21b5c28",
-          "title": "Gemini 4 Neon 持续削弱 / Gemini 4 Neon is in a sustained nerf",
-          "url": "https://www.nerfcheck.com",
+          "id": "5ef08a419cd5cad3ede0804deb59c9cb071019ee",
+          "title": "斯图尔特·布兰德去世 / Stewart Brand has died",
+          "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2027-01-02T01:39:18Z"
+          "published_at": "2027-01-02T02:42:33Z"
         },
         {
-          "id": "fb955e7611161c56f012f31f4f6180db0cd359ef",
-          "title": "双子座霓虹灯削弱 / Gemini Neon Nerfed",
-          "url": "https://www.nerfcheck.com",
+          "id": "96b40acf2af838c6d4b10672ae84b7b20ad78b86",
+          "title": "斯图尔特·布兰德去世 / Stewart Brand, Creator of the 'Whole Earth Catalog,' Has Died",
+          "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2027-01-01T05:53:23Z"
+          "published_at": "2027-01-02T02:42:33Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5405,
-      "importance": 0.5405,
-      "importance_score": 0.5405,
+      "score": 0.5334,
+      "importance": 0.5334,
+      "importance_score": 0.5334,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9708,
+        "recency": 0.9309,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2027-01-01T05:53:23Z",
-      "latest_at": "2027-01-02T01:39:18Z",
+      "earliest_at": "2027-01-02T02:42:33Z",
+      "latest_at": "2027-01-02T02:42:33Z",
       "primary_item": {
-        "id": "a090454907ec07561c7a65e24833da2fb21b5c28",
-        "title": "Gemini 4 Neon 持续削弱 / Gemini 4 Neon is in a sustained nerf",
-        "url": "https://www.nerfcheck.com",
+        "id": "5ef08a419cd5cad3ede0804deb59c9cb071019ee",
+        "title": "斯图尔特·布兰德去世 / Stewart Brand has died",
+        "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_32cc0a7aa8e2",
-      "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-      "url": "https://github.com/openai/codex/issues/71902",
-      "primary_url": "https://github.com/openai/codex/issues/71902",
-      "source": "github.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "d7f26321bef67282024a0b15ced40004481e2356",
-          "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-          "url": "https://github.com/openai/codex/issues/71902",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T09:00:59.493000Z"
-        },
-        {
-          "id": "9a90074e59055d881ac8074360bcd955f32ab5a8",
-          "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统 / Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "url": "https://github.com/openai/codex/issues/71902",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T07:21:10Z"
-        },
-        {
-          "id": "0e6ad8828abae68975c807a73453532e521044f2",
-          "title": "Codex Desktop 在禁用分析的情况下将原始 Git 差异发送到分析 / Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "url": "https://news.ycombinator.com/item?id=51143884",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T07:21:10Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "github.com",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "d7f26321bef67282024a0b15ced40004481e2356",
-          "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-          "url": "https://github.com/openai/codex/issues/71902",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T09:00:59.493000Z"
-        },
-        {
-          "id": "9a90074e59055d881ac8074360bcd955f32ab5a8",
-          "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统 / Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "url": "https://github.com/openai/codex/issues/71902",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T07:21:10Z"
-        },
-        {
-          "id": "0e6ad8828abae68975c807a73453532e521044f2",
-          "title": "Codex Desktop 在禁用分析的情况下将原始 Git 差异发送到分析 / Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "url": "https://news.ycombinator.com/item?id=51143884",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T07:21:10Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5282,
-      "importance": 0.5282,
-      "importance_score": 0.5282,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7634,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T07:21:10Z",
-      "latest_at": "2027-01-01T09:00:59.493000Z",
-      "primary_item": {
-        "id": "d7f26321bef67282024a0b15ced40004481e2356",
-        "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-        "url": "https://github.com/openai/codex/issues/71902",
-        "source": "github.com",
-        "source_name": "Buzzing"
       }
     },
     {
@@ -1145,15 +1223,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5242,
-      "importance": 0.5242,
-      "importance_score": 0.5242,
+      "score": 0.5154,
+      "importance": 0.5154,
+      "importance_score": 0.5154,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8803,
+        "recency": 0.8314,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1224,15 +1302,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5229,
-      "importance": 0.5229,
-      "importance_score": 0.5229,
+      "score": 0.5142,
+      "importance": 0.5142,
+      "importance_score": 0.5142,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8727,
+        "recency": 0.8242,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1247,6 +1325,85 @@
         "url": "https://github.com/huggingface/speech-to-speech",
         "source": "github",
         "source_name": "NewsNow"
+      }
+    },
+    {
+      "story_id": "story_4a1db507098e",
+      "title": "智能体不会产生幻觉",
+      "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
+      "primary_url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
+      "source": "lucumr.pocoo.org",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "d102b51a1252de265c2be72723c891531dcecd5d",
+          "title": "智能体不会产生幻觉",
+          "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
+          "source": "lucumr.pocoo.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T15:24:52.139000Z"
+        },
+        {
+          "id": "ab49310fc9c3678a27b20d05fc061e53e04f721d",
+          "title": "智能体不会产生幻觉 / Agents Don't Hallucinate",
+          "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T13:40:26Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "lucumr.pocoo.org"
+      ],
+      "items": [
+        {
+          "id": "d102b51a1252de265c2be72723c891531dcecd5d",
+          "title": "智能体不会产生幻觉",
+          "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
+          "source": "lucumr.pocoo.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T15:24:52.139000Z"
+        },
+        {
+          "id": "ab49310fc9c3678a27b20d05fc061e53e04f721d",
+          "title": "智能体不会产生幻觉 / Agents Don't Hallucinate",
+          "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T13:40:26Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5081,
+      "importance": 0.5081,
+      "importance_score": 0.5081,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7908,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T13:40:26Z",
+      "latest_at": "2027-01-01T15:24:52.139000Z",
+      "primary_item": {
+        "id": "d102b51a1252de265c2be72723c891531dcecd5d",
+        "title": "智能体不会产生幻觉",
+        "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
+        "source": "lucumr.pocoo.org",
+        "source_name": "Buzzing"
       }
     },
     {
@@ -1303,15 +1460,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5142,
-      "importance": 0.5142,
-      "importance_score": 0.5142,
+      "score": 0.506,
+      "importance": 0.506,
+      "importance_score": 0.506,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8245,
+        "recency": 0.7787,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1382,15 +1539,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5097,
-      "importance": 0.5097,
-      "importance_score": 0.5097,
+      "score": 0.5017,
+      "importance": 0.5017,
+      "importance_score": 0.5017,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7995,
+        "recency": 0.7551,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1460,15 +1617,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5059,
-      "importance": 0.5059,
-      "importance_score": 0.5059,
+      "score": 0.4981,
+      "importance": 0.4981,
+      "importance_score": 0.4981,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7783,
+        "recency": 0.735,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1483,85 +1640,6 @@
         "url": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
         "source": "www.ft.com",
         "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_4a2f56fbcf71",
-      "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
-      "url": "https://news.ycombinator.com/item?id=51142955",
-      "primary_url": "https://news.ycombinator.com/item?id=51142955",
-      "source": "hackernews",
-      "source_name": "NewsNow",
-      "sources": [
-        {
-          "id": "57e9ca412a862fe948633c7e1d10f342c1e8d893",
-          "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
-          "url": "https://news.ycombinator.com/item?id=51142955",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T04:39:29Z"
-        },
-        {
-          "id": "2b848a4f8b864ff1e38b799778d7022bc52040b3",
-          "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
-          "url": "http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T04:39:29Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "57e9ca412a862fe948633c7e1d10f342c1e8d893",
-          "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
-          "url": "https://news.ycombinator.com/item?id=51142955",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T04:39:29Z"
-        },
-        {
-          "id": "2b848a4f8b864ff1e38b799778d7022bc52040b3",
-          "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
-          "url": "http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T04:39:29Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4948,
-      "importance": 0.4948,
-      "importance_score": 0.4948,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7169,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T04:39:29Z",
-      "latest_at": "2027-01-01T04:39:29Z",
-      "primary_item": {
-        "id": "57e9ca412a862fe948633c7e1d10f342c1e8d893",
-        "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
-        "url": "https://news.ycombinator.com/item?id=51142955",
-        "source": "hackernews",
-        "source_name": "NewsNow"
       }
     },
     {
@@ -1617,15 +1695,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5235,
-      "importance": 0.5235,
-      "importance_score": 0.5235,
+      "score": 0.5147,
+      "importance": 0.5147,
+      "importance_score": 0.5147,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.876,
+        "recency": 0.8273,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1696,15 +1774,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5119,
-      "importance": 0.5119,
-      "importance_score": 0.5119,
+      "score": 0.5038,
+      "importance": 0.5038,
+      "importance_score": 0.5038,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8119,
+        "recency": 0.7668,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1719,84 +1797,6 @@
         "url": "https://news.ycombinator.com/item?id=51146328",
         "source": "news.ycombinator.com",
         "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_c4785397a8e1",
-      "title": "我不再推荐朱莉娅 / I no longer recommend Julia",
-      "url": "https://yuri.is/not-julia",
-      "primary_url": "https://yuri.is/not-julia",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "c5cc9919108abf8893311253103d03682d07bd05",
-          "title": "我不再推荐朱莉娅 / I no longer recommend Julia",
-          "url": "https://yuri.is/not-julia",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T12:42:10Z"
-        },
-        {
-          "id": "1a180095de0248b03f9d5ea75acc0e025e77280a",
-          "title": "为什么我不再推荐朱莉娅 (2022) / Why I no longer recommend Julia (2022)",
-          "url": "https://yuri.is/not-julia",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T12:42:10Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "items": [
-        {
-          "id": "c5cc9919108abf8893311253103d03682d07bd05",
-          "title": "我不再推荐朱莉娅 / I no longer recommend Julia",
-          "url": "https://yuri.is/not-julia",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T12:42:10Z"
-        },
-        {
-          "id": "1a180095de0248b03f9d5ea75acc0e025e77280a",
-          "title": "为什么我不再推荐朱莉娅 (2022) / Why I no longer recommend Julia (2022)",
-          "url": "https://yuri.is/not-julia",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T12:42:10Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5107,
-      "importance": 0.5107,
-      "importance_score": 0.5107,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8052,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T12:42:10Z",
-      "latest_at": "2027-01-01T12:42:10Z",
-      "primary_item": {
-        "id": "c5cc9919108abf8893311253103d03682d07bd05",
-        "title": "我不再推荐朱莉娅 / I no longer recommend Julia",
-        "url": "https://yuri.is/not-julia",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
       }
     }
   ]
